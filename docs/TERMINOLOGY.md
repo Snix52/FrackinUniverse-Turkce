@@ -1387,6 +1387,9 @@ Durumlar: PROPOSED, APPROVED, REVIEW, LOCKED.
 | Genesiberry | Hasat ürünü ve ilgili tarifte geçen mahsul adı | Özel ad | Genesiberry | - | LOCKED | Genesiberry Tohumu ve hasat havuzu |
 | Tearnut | Hasat ürünü ve ilgili tarifte geçen mahsul adı | Özel ad | Tearnut | - | LOCKED | Tearnut Ezmesi tarifi ve mevcut katalog adı |
 | Violiroot | Hasat ürünü ve ilgili tarifte geçen mahsul adı | Özel ad | Violiroot | - | LOCKED | Violiroot Tabağı ve hasat havuzu |
+| Turn in the quest! | Görev teslim nesneleri | Tam arayüz metni | Görevi Teslim Et! | - | LOCKED | Görev kimlikleri ve turnInQuests bağlantıları doğrulandı. Yedi türün inceleme repliği kendi sesiyle değerlendirildi. |
+| Strange Map | Görev haritaları ve Zeldia portresi | Tam arayüz metni | Tuhaf Harita | - | LOCKED | Haritaların offeredQuests bağlantıları doğrulandı. Zeldia portresi ve yedi türün yorumları kendi bağlamında okundu. |
+| Smartbox | Akıllı Kutu aygıtları | Tam arayüz metni | Akıllı Kutu | - | LOCKED | Karşılaştırma çıkışı, yığın bölme betikleri ve Eşya Ağı araştırma bağlantısı okundu. Smart Box aktarım kategorisi teknik kimlik olarak korundu. |
 
 ## Kural
 

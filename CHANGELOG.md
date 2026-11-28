@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v0.110.0 Beta — On nesne ailesi
+
+135 nesneye 564 Türkçe ad, açıklama ve inceleme metni eklendi. Görev haritaları, teslim nesneleri, evcil hayvan çağırıcıları, müzik çalarlar, kapılar, koloni eklentileri, istasyon terminalleri, ışınlayıcılar ve Akıllı Kutu aygıtları aynı pakette. Akıllı Kutuların aktarımda kullanılan dört kategori alanı kapsam dışında. [İnceleme](docs/reviews/object-families-20261128.json) · [Oyun kontrolü](docs/lqa/LQA_V110_20261128.md)
+
 ## v0.109.0 Beta — Mahsuller ve tüketilebilir eşyalar
 
 113 mahsul, malzeme ve tüketilebilir eşyaya 225 Türkçe ad ve açıklama eklendi. Kristal bitki açıklaması ile Kristal Brokoli adı ekstraksiyon ve sepet tariflerine göre eşleştirildi. v0.106–v0.108 içerik manifestleriyle birlikte 567 alan bu birleşik v0.109 paketinde yayımlanıyor. Toplam 21.273 katalog alanı. Üç Frogg yüz ifadesi kaynak biçimiyle korunuyor. [İnceleme](docs/reviews/produce-items-20261107.json) · [Oyun kontrolü](docs/lqa/LQA_V109_20261107.md)
