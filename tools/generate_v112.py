@@ -51,6 +51,8 @@ def validate_manifest(manifest, catalog, review):
         key = (row['asset'], row['pointer'])
         expected_qa = (dict(layered_source=True, source_patch=row['asset'] + '.patch')
                        if key in LAYERED_FIELDS else None)
+        if key == ('objects/kheAA/kheAA_containerLink/kheAA_containerLink2.object', '/description'):
+            expected_qa = {'source_newline_pattern': 'CLCL'}
         if row.get('qa') != expected_qa:
             raise ValueError('v0.112 source provenance mismatch: ' + repr(key))
         current = index.get(key)
