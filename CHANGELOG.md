@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v0.111.0 Beta — Karakol, Protectorate ve teknolojiler
+
+On ailede 597 Türkçe ad, açıklama ve inceleme metni eklendi. Karakol ve görev nesneleri, Protectorate eşyaları, hareket teknolojileri, güçlendirme çıkarıcıları ve jeneratörler bu pakette. [İnceleme](docs/reviews/outpost-protectorate-tech-20261128.json) · [Oyun kontrolü](docs/lqa/LQA_V111_20261128.md)
+
 ## v0.110.0 Beta — On nesne ailesi
 
 135 nesneye 564 Türkçe ad, açıklama ve inceleme metni eklendi. Görev haritaları, teslim nesneleri, evcil hayvan çağırıcıları, müzik çalarlar, kapılar, koloni eklentileri, istasyon terminalleri, ışınlayıcılar ve Akıllı Kutu aygıtları aynı pakette. Akıllı Kutuların aktarımda kullanılan dört kategori alanı kapsam dışında. [İnceleme](docs/reviews/object-families-20261128.json) · [Oyun kontrolü](docs/lqa/LQA_V110_20261128.md)

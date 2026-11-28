@@ -239,6 +239,18 @@ class PlanningTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'unchanged'):
             planner.check_packet(packet, copy.deepcopy(packet), catalog)
 
+    def test_padded_merchant_title_preserves_only_the_reviewed_display_field(self):
+        name = 'Forum Decorum'
+        words = '  ' + name
+        occurrence = dict(asset='objects/outpost/forumdecorum/forumdecorum.object',
+                          pointer='/interactData/paneLayoutOverride/windowtitle/title')
+        unit = dict(en=words, tr=words, occurrences=[occurrence])
+        self.assertTrue(planner.preserved_name(unit))
+        self.assertFalse(planner.preserved_name(dict(unit, tr=name)))
+        self.assertFalse(planner.preserved_name(dict(unit, occurrences=[dict(occurrence, pointer='/description')])))
+        self.assertFalse(planner.preserved_name(dict(unit, occurrences=[dict(occurrence, asset='other.object')])))
+        self.assertFalse(planner.preserved_name(dict(unit, en='Ordinary English', tr='Ordinary English')))
+
     def test_scripted_farmable_example_is_excluded_but_normal_wheat_remains(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

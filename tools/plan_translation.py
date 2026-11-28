@@ -309,12 +309,13 @@ def preserved_name(unit, tools=TOOLS):
     policy = read(tools / 'locked_terms.json')
     name_fields = {'/shortdescription', '/title', '/displayName', '/speciesName'}
     if not unit['occurrences'] or any(o['pointer'] not in name_fields for o in unit['occurrences']):
-        # Greg's authored name-only speech is not ordinary English prose.
-        # Every occurrence and its full text must have an explicit reviewed binding.
+        # Reviewed dialogue sounds and nonstandard display fields require a full binding.
         locked = {term['source'] for term in policy['terms']
                   if term.get('status') == 'LOCKED' and term.get('mode') == 'preserve'}
         return bool(unit['occurrences']) and unit['tr'] == unit['en'] and all(
-            any(x.get('preserve_utterance') is True and x.get('term_source') in locked
+            any((x.get('preserve_utterance') is True
+                 or (x.get('preserve_display_name') is True and unit['en'].strip() == x.get('term_source')))
+                and x.get('term_source') in locked
                 and x.get('reason', '').strip()
                 and all(x.get(k) == row[k] for k in ('asset', 'pointer', 'en', 'tr'))
                 for x in policy.get('context_exceptions', []))

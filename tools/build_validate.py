@@ -258,6 +258,11 @@ V110_OBJECT_FAMILIES_FIELDS = {(row['asset'], row['pointer']) for row in _V110_M
 if len(V110_OBJECT_FAMILIES_FIELDS) != 564 or len(_V110_MANIFEST['translations']) != 564:
     raise ValueError('v0.110 field inventory drift')
 
+_V111_MANIFEST = json.loads(Path(__file__).with_name('v111_translations.json').read_text(encoding='utf-8'))
+V111_OUTPOST_PROTECTORATE_TECH_FIELDS = {(row['asset'], row['pointer']) for row in _V111_MANIFEST['translations']}
+if len(V111_OUTPOST_PROTECTORATE_TECH_FIELDS) != 597 or len(_V111_MANIFEST['translations']) != 597:
+    raise ValueError('v0.111 field inventory drift')
+
 # Aktif fu_warcraft ağacındaki bonegear, irongear, telebriumgear ve
 # tungstengear düğümlerinin açtığı; gerçek üretim tarifi bulunan v0.21
 # erken oyun silahları. Önceden kapsanan 3 asset kendi eski allowlist'inde
@@ -900,6 +905,8 @@ if len(V0652_SHIP_DIALOG_FIELDS) != 23:
     raise ValueError('v0.65.2 ship dialogue field inventory drift')
 
 def allowed(a,p):
+    if (a,p) in V111_OUTPOST_PROTECTORATE_TECH_FIELDS:
+        return True
     if (a,p) in V110_OBJECT_FAMILIES_FIELDS:
         return True
     if (a,p) in V109_PRODUCE_ITEMS_FIELDS:

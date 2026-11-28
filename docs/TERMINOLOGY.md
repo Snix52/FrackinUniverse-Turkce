@@ -1390,6 +1390,18 @@ Durumlar: PROPOSED, APPROVED, REVIEW, LOCKED.
 | Turn in the quest! | Görev teslim nesneleri | Tam arayüz metni | Görevi Teslim Et! | - | LOCKED | Görev kimlikleri ve turnInQuests bağlantıları doğrulandı. Yedi türün inceleme repliği kendi sesiyle değerlendirildi. |
 | Strange Map | Görev haritaları ve Zeldia portresi | Tam arayüz metni | Tuhaf Harita | - | LOCKED | Haritaların offeredQuests bağlantıları doğrulandı. Zeldia portresi ve yedi türün yorumları kendi bağlamında okundu. |
 | Smartbox | Akıllı Kutu aygıtları | Tam arayüz metni | Akıllı Kutu | - | LOCKED | Karşılaştırma çıkışı, yığın bölme betikleri ve Eşya Ağı araştırma bağlantısı okundu. Smart Box aktarım kategorisi teknik kimlik olarak korundu. |
+| Bar Table | Karakol nesneleri | Tam oyuncu metni | Bar Masası | - | LOCKED | Aynı kaynak metnin birden çok seçili kullanımındaki ortak karşılık. |
+| Mining Impact Crusher | Görev nesneleri | Tam oyuncu metni | Darbeli Maden Kırıcısı | - | LOCKED | Aynı kaynak metnin birden çok seçili kullanımındaki ortak karşılık. |
+| A duct for transporting rocks. | Görev nesneleri | Tam oyuncu metni | Kayaları taşımaya yarayan bir kanal. | - | LOCKED | Aynı kaynak metnin birden çok seçili kullanımındaki ortak karşılık. |
+| A spaceship hatch. | Protectorate nesneleri | Tam oyuncu metni | Bir uzay gemisi kapağı. | - | LOCKED | Aynı kaynak metnin birden çok seçili kullanımındaki ortak karşılık. |
+| Avali Glide | Diğer teknoloji aileleri | Tam oyuncu metni | Avali Süzülüşü | - | LOCKED | Aynı kaynak metnin birden çok seçili kullanımındaki ortak karşılık. |
+| Moogle Glide | Diğer teknoloji aileleri | Tam oyuncu metni | Moogle Süzülüşü | - | LOCKED | Aynı kaynak metnin birden çok seçili kullanımındaki ortak karşılık. |
+| Physics Field | Diğer teknoloji aileleri | Tam oyuncu metni | Fizik Alanı | - | LOCKED | Aynı kaynak metnin birden çok seçili kullanımındaki ortak karşılık. |
+| Forum Decorum | Karakol nesneleri | Özel ad | Forum Decorum | - | LOCKED | FU kaynak bağlamında özgün biçim korunur. |
+| Roger Repairo | Karakol nesneleri | Özel ad | Roger Repairo | - | LOCKED | FU kaynak bağlamında özgün biçim korunur. |
+| Ixix negat. | Protectorate nesneleri | Kurmaca ses | Ixix negat. | - | LOCKED | FU kaynak bağlamında özgün biçim korunur. |
+| Tktktktk | Protectorate nesneleri | Kurmaca ses | Tktktktk | - | LOCKED | FU kaynak bağlamında özgün biçim korunur. |
+| Nightar Conshak | Diğer teknoloji aileleri | Özel ad | Nightar Conshak | - | LOCKED | FU kaynak bağlamında özgün biçim korunur. |
 
 ## Kural
 
