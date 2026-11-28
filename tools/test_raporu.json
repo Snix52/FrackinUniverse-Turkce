@@ -1,31 +1,31 @@
 {
   "schema_version": 2,
-  "generated_at_utc": "2026-11-28T15:34:51.718654+00:00",
-  "workflow_run_id": "46159737966",
-  "source_commit": "375ffe39c72a4b3de499383112bfe2fd84951aaf",
-  "translation_source_commit": "375ffe39c72a4b3de499383112bfe2fd84951aaf",
-  "translation_version": "0.110.0-beta",
+  "generated_at_utc": "2026-11-28T19:01:23.251666+00:00",
+  "workflow_run_id": "46177827377",
+  "source_commit": "5e6d9d9e655387979727ac50c2c739a02ae8a5de",
+  "translation_source_commit": "5e6d9d9e655387979727ac50c2c739a02ae8a5de",
+  "translation_version": "0.111.0-beta",
   "custom_game_assets": 14,
   "upstream_repository": "sayterdarkwynd/FrackinUniverse",
   "upstream_commit": "bb58383c0d16c1152e3439e606b39ff82288b586",
   "upstream_declared_version": "6.5.8",
   "localized_units": {
-    "structured_fields": 21837,
-    "patch_assets": 5429,
+    "structured_fields": 22434,
+    "patch_assets": 5643,
     "raw_override_assets": 10,
     "raw_script_strings": 126
   },
   "package": {
-    "path": "dist/FU_Turkce_v0.110.0_Beta.zip",
-    "bytes": 3180794,
-    "sha256": "318bbbf974f675f0c4d2c3fd3f0c1bd61eff4b0217717eff4b0dcf4853ec4fa7",
-    "git_blob_sha": "5dbeb567aca19bca447e8fedd907d7e2c2c05bd0",
+    "path": "dist/FU_Turkce_v0.111.0_Beta.zip",
+    "bytes": 3279590,
+    "sha256": "099ae2b04e4cbb7c83df095b238e388028b2feeccbe5ca013714f71cb956903d",
+    "git_blob_sha": "05a26bf44a059379d11301b289fb5c8adc7f5b90",
     "zip_integrity": "PASS",
     "root_install_tree_parity": "PASS"
   },
-  "install_tree_sha256": "275d51ef91f61465b9e8398807f556fd20a72d29c78415a6ddf6212e62a0d841",
-  "build_inputs_sha256": "37bbd4b5069b55ff5737ad6c44702b3e3dd5dd46ce5636e4fcfb0e77b132d6f5",
-  "catalog_sha256": "4d06f678465dbc99a53bd373072cda3a22186e111a64ede54990f2ca94d63917",
+  "install_tree_sha256": "bc23396607cb6530d5f9df1619d675f23c45d3639e776995ace7dc5115e716a1",
+  "build_inputs_sha256": "ecb5c019891edc836dca583823ac686b2a867aacd7159afc3c1aec662d8fef12",
+  "catalog_sha256": "22990c73dcdd67015fa8d8c1dff94499cd597b2ddae9d77c9970a6390971de3c",
   "static_qa": "PASS",
   "source_validation": {
     "status": "PASS",
@@ -34,12 +34,12 @@
     "layered_external_policy": "Existing ledger provenance retained; not an independent vanilla runtime test."
   },
   "in_game_lqa": "NOT TESTED",
-  "translated_display_fields": 21837,
-  "patched_assets": 5429,
+  "translated_display_fields": 22434,
+  "patched_assets": 5643,
   "raw_override_assets": 10,
   "raw_script_display_strings": 126,
-  "total_localized_display_units": 21963,
-  "target_assets_total": 5453,
+  "total_localized_display_units": 22560,
+  "target_assets_total": 5667,
   "categories": {
     "Araştırma arayüzü": 11,
     "Jeoloji": 84,
@@ -191,7 +191,17 @@
     "v0.110 Kapılar ve raylı kapaklar": 30,
     "v0.110 Uzay istasyonu terminalleri": 20,
     "v0.110 Kişisel ışınlayıcılar": 10,
-    "v0.110 Akıllı Kutu aygıtları": 12
+    "v0.110 Akıllı Kutu aygıtları": 12,
+    "v0.111 Karakol nesneleri": 118,
+    "v0.111 Görev nesneleri": 97,
+    "v0.111 Protectorate nesneleri": 94,
+    "v0.111 Protectorate mobilyaları": 101,
+    "v0.111 Atılma teknolojileri": 44,
+    "v0.111 Zıplama teknolojileri": 36,
+    "v0.111 Küre teknolojileri": 22,
+    "v0.111 Diğer teknoloji aileleri": 66,
+    "v0.111 Güçlendirme çıkarıcıları": 10,
+    "v0.111 Jeneratörler": 9
   },
   "checks": {
     "static_qa": "PASS",
@@ -22267,6 +22277,710 @@
       "qa": {
         "layered_source": true,
         "source_patch": "items/generic/produce/crystalplant.item.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/2stopteleshop/2stoptele.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/2stopteleshop/2stoptele.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/bathroomsink/bathroomsink.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/bathroomsink/bathroomsink.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/bathroomstall/bathroomstall.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/bathroomstall/bathroomstall.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/bathroomurinal/bathroomurinal.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/bathroomurinal/bathroomurinal.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/coffeemachine/coffeemachine.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/coffeemachine/coffeemachine.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/floor/floor.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/floor/floor.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/hangingbooster/hangingbooster.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/hangingbooster/hangingbooster.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/infinityexpress/infinityexpress.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/infinityexpress/infinityexpress.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/number0/number0.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/number0/number0.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/number2/number2.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/number2/number2.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/number4/number4.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/number4/number4.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/outpostgenerator/outpostgenerator.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/outpostgenerator/outpostgenerator.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/outpoststandingdesk/outpoststandingdesk.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/outpoststandingdesk/outpoststandingdesk.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/penguinbay/penguinbay.object",
+      "pointer": "/interactData/paneLayoutOverride/windowtitle/subtitle",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/penguinbay/penguinbay.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/repairo/repairo.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/repairo/repairo.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/shipyardcaptain/shipyardcaptain.object",
+      "pointer": "/interactData/paneLayoutOverride/windowtitle/title",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/shipyardcaptain/shipyardcaptain.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/shipyardwelding/shipyardwelding.object",
+      "pointer": "/interactData/paneLayoutOverride/windowtitle/subtitle",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/shipyardwelding/shipyardwelding.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/shipyardwelding/shipyardwelding.object",
+      "pointer": "/interactData/paneLayoutOverride/windowtitle/title",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/shipyardwelding/shipyardwelding.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/signstore/signdispenser.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/signstore/signdispenser.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/signstore/signstore.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/signstore/signstore.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/signstore/signstoreclosed.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/signstore/signstoreclosed.object.patch"
+      }
+    },
+    {
+      "asset": "objects/outpost/ursaminer/ursaminer.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/outpost/ursaminer/ursaminer.object.patch"
+      }
+    },
+    {
+      "asset": "objects/mission/bossdoor/bossdoor.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/mission/bossdoor/bossdoor.object.patch"
+      }
+    },
+    {
+      "asset": "objects/mission/graffiti-thewayisblocked/thewayisblocked.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/mission/graffiti-thewayisblocked/thewayisblocked.object.patch"
+      }
+    },
+    {
+      "asset": "objects/mission/hangingguardian/hangingguardian.object",
+      "pointer": "/description",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/mission/hangingguardian/hangingguardian.object.patch"
+      }
+    },
+    {
+      "asset": "objects/mission/hylotlmission/librarybookcaseHUGEdamage/librarybookcaseHUGEdamage.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/mission/hylotlmission/librarybookcaseHUGEdamage/librarybookcaseHUGEdamage.object.patch"
+      }
+    },
+    {
+      "asset": "objects/mission/hylotlmission/librarybookcaseL2damage/librarybookcaseL2damage.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/mission/hylotlmission/librarybookcaseL2damage/librarybookcaseL2damage.object.patch"
+      }
+    },
+    {
+      "asset": "objects/mission/lunarbasebunk/lunarbasebunk.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/mission/lunarbasebunk/lunarbasebunk.object.patch"
+      }
+    },
+    {
+      "asset": "objects/mission/lunarbaselaser/lunarbaselaser.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/mission/lunarbaselaser/lunarbaselaser.object.patch"
+      }
+    },
+    {
+      "asset": "objects/mission/mechplatform/mechplatform.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/mission/mechplatform/mechplatform.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateamp/protectorateamp.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateamp/protectorateamp.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratebeamaxe/protectoratebeamaxe.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratebeamaxe/protectoratebeamaxe.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratebookcabinet/protectoratebookcabinet.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratebookcabinet/protectoratebookcabinet.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratebooks/protectoratebooks.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratebooks/protectoratebooks.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratebooks2/protectoratebooks2.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratebooks2/protectoratebooks2.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratebrokendisplay1/protectoratebrokendisplay1.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratebrokendisplay1/protectoratebrokendisplay1.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratebrokenportrait5/protectoratebrokenportrait5.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratebrokenportrait5/protectoratebrokenportrait5.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratebrokenvending/protectoratebrokenvending.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratebrokenvending/protectoratebrokenvending.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratecape/protectoratecape.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratecape/protectoratecape.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateclock/protectorateclock.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateclock/protectorateclock.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratedormbed/protectoratedormbed.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratedormbed/protectoratedormbed.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorategamesconsole/protectorategamesconsole.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorategamesconsole/protectorategamesconsole.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorategardenbench/protectorategardenbench.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorategardenbench/protectorategardenbench.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateguidelines/protectorateguidelines.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateguidelines/protectorateguidelines.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateguitar/protectorateguitar.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateguitar/protectorateguitar.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratehologlobe/protectoratehologlobe.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratehologlobe/protectoratehologlobe.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap1/protectorateincap1.object",
+      "pointer": "/description",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap1/protectorateincap1.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap1/protectorateincap1.object",
+      "pointer": "/feneroxDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap1/protectorateincap1.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap1/protectorateincap1.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap1/protectorateincap1.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap1/protectorateincap1.object",
+      "pointer": "/thelusianDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap1/protectorateincap1.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap2/protectorateincap2.object",
+      "pointer": "/description",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap2/protectorateincap2.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap2/protectorateincap2.object",
+      "pointer": "/feneroxDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap2/protectorateincap2.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap2/protectorateincap2.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap2/protectorateincap2.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap2/protectorateincap2.object",
+      "pointer": "/thelusianDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap2/protectorateincap2.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap3/protectorateincap3.object",
+      "pointer": "/description",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap3/protectorateincap3.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap3/protectorateincap3.object",
+      "pointer": "/feneroxDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap3/protectorateincap3.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap3/protectorateincap3.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap3/protectorateincap3.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap3/protectorateincap3.object",
+      "pointer": "/thelusianDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap3/protectorateincap3.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap4/protectorateincap4.object",
+      "pointer": "/description",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap4/protectorateincap4.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap4/protectorateincap4.object",
+      "pointer": "/feneroxDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap4/protectorateincap4.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap4/protectorateincap4.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap4/protectorateincap4.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap4/protectorateincap4.object",
+      "pointer": "/thelusianDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap4/protectorateincap4.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap5/protectorateincap5.object",
+      "pointer": "/description",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap5/protectorateincap5.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap5/protectorateincap5.object",
+      "pointer": "/feneroxDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap5/protectorateincap5.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap5/protectorateincap5.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap5/protectorateincap5.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap5/protectorateincap5.object",
+      "pointer": "/thelusianDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap5/protectorateincap5.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap6/protectorateincap6.object",
+      "pointer": "/description",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap6/protectorateincap6.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap6/protectorateincap6.object",
+      "pointer": "/feneroxDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap6/protectorateincap6.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateincap6/protectorateincap6.object",
+      "pointer": "/thelusianDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateincap6/protectorateincap6.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateinfobooth/protectorateinfobooth.object",
+      "pointer": "/chatOptions/0",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateinfobooth/protectorateinfobooth.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateinfobooth/protectorateinfobooth.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateinfobooth/protectorateinfobooth.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratelobbychair/protectoratelobbychair.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratelobbychair/protectoratelobbychair.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratelobbylockers/protectoratelobbylockers.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratelobbylockers/protectoratelobbylockers.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratelobbylockers/protectoratelobbylockers2.object",
+      "pointer": "/description",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratelobbylockers/protectoratelobbylockers2.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratelobbylockers2/protectoratelobbylockers2.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratelobbylockers2/protectoratelobbylockers2.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratelobbyplant/protectoratelobbyplant.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratelobbyplant/protectoratelobbyplant.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratelobbyracebanners/protectoratelobbyracebanners.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratelobbyracebanners/protectoratelobbyracebanners.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratelobbytable/protectoratelobbytable.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratelobbytable/protectoratelobbytable.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratelobbytv/protectoratelobbytv.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratelobbytv/protectoratelobbytv.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratelobbyvending/protectoratelobbyvending.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratelobbyvending/protectoratelobbyvending.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateportrait3/protectorateportrait3.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateportrait3/protectorateportrait3.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateposter1/protectorateposter1.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateposter1/protectorateposter1.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectorateship/protectorateship.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectorateship/protectorateship.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratestorage1/protectoratestorage1.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratestorage1/protectoratestorage1.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratestorage3/protectoratestorage3.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratestorage3/protectoratestorage3.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratestorage4/protectoratestorage4.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratestorage4/protectoratestorage4.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratestorage5/protectoratestorage5.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratestorage5/protectoratestorage5.object.patch"
+      }
+    },
+    {
+      "asset": "objects/protectorate/objects/protectoratewaterdispenser/protectoratewaterdispenser.object",
+      "pointer": "/slimepersonDescription",
+      "qa": {
+        "layered_source": true,
+        "source_patch": "objects/protectorate/objects/protectoratewaterdispenser/protectoratewaterdispenser.object.patch"
       }
     }
   ]
