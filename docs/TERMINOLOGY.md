@@ -1402,6 +1402,18 @@ Durumlar: PROPOSED, APPROVED, REVIEW, LOCKED.
 | Ixix negat. | Protectorate nesneleri | Kurmaca ses | Ixix negat. | - | LOCKED | FU kaynak bağlamında özgün biçim korunur. |
 | Tktktktk | Protectorate nesneleri | Kurmaca ses | Tktktktk | - | LOCKED | FU kaynak bağlamında özgün biçim korunur. |
 | Nightar Conshak | Diğer teknoloji aileleri | Özel ad | Nightar Conshak | - | LOCKED | FU kaynak bağlamında özgün biçim korunur. |
+| Turret for harvesting plants automatically. Doesn't actually pick up plants. | kheAA aktarım aygıtları | Tam oyuncu metni | Bitkileri otomatik olarak hasat eden taret. Hasat edilen ürünleri yerden toplamaz. | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
+| Automatic Harvesting | kheAA aktarım aygıtları | Tam oyuncu metni | Otomatik Hasat | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
+| Pirate Flag | Bayrak direkleri | Tam oyuncu metni | Korsan Bayrağı | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
+| The flag of the Protectorate. Use [E] to bookmark a teleportation location. | Bayrak direkleri | Tam oyuncu metni | Protectorate bayrağı. Işınlanma konumunu kaydetmek için [E] tuşunu kullan. | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
+| Glitch Prison Wagon. | Pixel Goods nesneleri | Tam oyuncu metni | Glitch Mahkûm Arabası. | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
+| A hi-tech bookcase. | Pixel Goods nesneleri | Tam oyuncu metni | Yüksek teknolojili bir kitaplık. | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
+| Hi-tech Cabinet. | Pixel Goods nesneleri | Tam oyuncu metni | Yüksek Teknolojili Çekmeceli Dolap. | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
+| Hi-tech Force Door. | Pixel Goods nesneleri | Tam oyuncu metni | Yüksek Teknolojili Kuvvet Alanı Kapısı. | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
+| Hi-tech Lamp | Pixel Goods nesneleri | Tam oyuncu metni | Yüksek Teknolojili Lamba | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
+| A restaurant-grade kitchen countertop. The surface is nonstick and easy to clean! | Endüstriyel mutfak | Tam oyuncu metni | Restoran tipi bir mutfak tezgâhı. Yüzeyine yiyecek yapışmaz, temizlemesi de kolaydır! | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
+| Industrial Kitchen Counter | Endüstriyel mutfak | Tam oyuncu metni | Endüstriyel Mutfak Tezgâhı | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
+| Acutaque | Tatlılar | Özel ad | Acutaque | - | LOCKED | FU kaynak bağlamında özgün biçim korunur. |
 
 ## Kural
 

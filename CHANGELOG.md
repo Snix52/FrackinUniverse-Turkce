@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v0.112.0 Beta — Üretim, mutfak ve ticaret
+
+On ailede 620 Türkçe ad, açıklama ve inceleme metni eklendi. Aktarım aygıtları, bayraklar, mobilyalar, mutfak ve ticaret eşyaları bu pakette. [İnceleme](docs/reviews/automation-kitchen-trade-20261128.json) · [Oyun kontrolü](docs/lqa/LQA_V112_20261128.md)
+
 ## v0.111.0 Beta — Karakol, Protectorate ve teknolojiler
 
 On ailede 597 Türkçe ad, açıklama ve inceleme metni eklendi. Karakol ve görev nesneleri, Protectorate eşyaları, hareket teknolojileri, güçlendirme çıkarıcıları ve jeneratörler bu pakette. [İnceleme](docs/reviews/outpost-protectorate-tech-20261128.json) · [Oyun kontrolü](docs/lqa/LQA_V111_20261128.md)
