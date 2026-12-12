@@ -156,6 +156,13 @@ def enrich(units, catalog, terms):
     by_source = defaultdict(list)
     for row in catalog:
         by_source[row['en']].append(row)
+    # Compile once per batch. The locked vocabulary exceeds re's built-in cache.
+    matchers = []
+    for term in terms['terms']:
+        if term.get('status') == 'LOCKED':
+            aliases = term['source'].split(' / ') + [f['en'] for f in term.get('forms', [])]
+            matchers.append((term, [re.compile(r'(?<!\w)' + re.escape(a) + r'(?!\w)', re.I)
+                                    for a in aliases if a]))
     for unit in units:
         variants = defaultdict(list)
         for row in by_source[unit['en']]:
@@ -165,14 +172,8 @@ def enrich(units, catalog, terms):
                                    'examples': sorted(refs, key=lambda r: not r['same_context'])[:5]}
                                   for tr, refs in sorted(variants.items())]
         unit['tm_conflict'] = len(variants) > 1
-        unit['locked_terms'] = []
-        for term in terms['terms']:
-            if term.get('status') != 'LOCKED':
-                continue
-            aliases = term['source'].split(' / ') + [f['en'] for f in term.get('forms', [])]
-            if any(re.search(r'(?<!\w)' + re.escape(alias) + r'(?!\w)', unit['en'], re.I)
-                   for alias in aliases if alias):
-                unit['locked_terms'].append(term)
+        unit['locked_terms'] = [term for term, patterns in matchers
+                                if any(pattern.search(unit['en']) for pattern in patterns)]
 
 
 def choose(rows, requested, max_fields, max_units, tm_policy):
@@ -232,6 +233,15 @@ def dependencies(source, units):
 
 
 def prepare(source, requested=None, max_fields=500, max_units=350):
+    report, rows, packets = prepare_many(source, [(requested, max_fields, max_units)])
+    return report, rows, packets[0]
+
+
+def prepare_many(source, selections):
+    """Build independent packet bases from one fresh audit of the pinned checkout."""
+    if not selections or len({s[0] for s in selections}) != len(selections):
+        raise ValueError('Select each family once')
+    inputs = fingerprints()
     validation = verify_source(source)
     report = audit(source, TOOLS / 'ceviriler.json', include_rows=True)
     if report['inventory']['parse_failures']:
@@ -240,17 +250,30 @@ def prepare(source, requested=None, max_fields=500, max_units=350):
     hints = asset_role_hints(source, (r['asset'] for r in report['remaining_rows']))
     rows = queue_rows(report, policy, hints)
     tm_policy = read(TOOLS / 'translation_memory_exceptions.json')
-    fam, units, family_fields, family_units = choose(rows, requested, max_fields, max_units, tm_policy)
     catalog = read(TOOLS / 'ceviriler.json')
-    enrich(units, catalog['translations'], read(TOOLS / 'locked_terms.json'))
+    groups = [choose(rows, fam, fields, limit, tm_policy) for fam, fields, limit in selections]
+    enrich([u for _, units, _, _ in groups for u in units],
+           catalog['translations'], read(TOOLS / 'locked_terms.json'))
+    packets = []
+    for (_, fields, limit), (fam, units, total, contexts) in zip(selections, groups):
+        selection = {'family': fam, 'max_fields': fields, 'max_units': limit}
+        packets.append(make_packet(source, validation, rows, hints, inputs, catalog['translation_version'],
+                                   selection, units, total, contexts))
+    if inputs != fingerprints():
+        raise ValueError('Planning inputs changed during audit')
+    return report, rows, packets
+
+
+def make_packet(source, validation, rows, hints, inputs, version, selection, units,
+                family_fields, family_units):
+    fam = selection['family']
     deps = dependencies(source, units)
     dep_assets = {r['asset'] for r in deps}
     related = [r for r in rows if r['pool'] != 'confirmed' and
                (r['family'] == fam or r['asset'] in dep_assets)]
-    selection = {'family': fam, 'max_fields': max_fields, 'max_units': max_units}
     packet = {'schema': 1, 'status': 'DRAFT_CONTEXT_REVIEW_REQUIRED',
-              'source_validation': validation, 'catalog_version': catalog['translation_version'],
-              'inputs': fingerprints(), 'selection': selection,
+              'source_validation': validation, 'catalog_version': version,
+              'inputs': inputs, 'selection': selection,
               'family_fields': family_fields, 'family_context_units': family_units,
               'field_count': sum(len(u['occurrences']) for u in units),
               'context_unit_count': len(units), 'units': units,
@@ -264,7 +287,7 @@ def prepare(source, requested=None, max_fields=500, max_units=350):
                                'lqa_status': 'NOT TESTED'}}
     # Only the documented editable fields may change before preflight.
     packet['basis_sha256'] = digest(immutable_packet(packet))
-    return report, rows, packet
+    return packet
 
 
 def immutable_packet(packet):
@@ -276,6 +299,26 @@ def immutable_packet(packet):
 
 
 def check_packet(packet, expected, catalog, tools=TOOLS):
+    return check_packets([packet], [expected], catalog, tools)
+
+
+def check_packets(packets, expected, catalog, tools=TOOLS):
+    if not packets or len(packets) != len(expected):
+        raise ValueError('Packet count mismatch')
+    added = [row for packet, basis in zip(packets, expected)
+             for row in checked_rows(packet, basis, tools)]
+    if len({(r['asset'], r['pointer']) for r in added}) != len(added):
+        raise ValueError('Overlapping packet fields')
+    existing = {(r['asset'], r['pointer']) for r in catalog}
+    if any((r['asset'], r['pointer']) in existing for r in added):
+        raise ValueError('Packet overlaps current catalog')
+    qa = validate_project(catalog + added, tools)
+    return {'status': 'TECHNICAL_PREFLIGHT_PASS_LANGUAGE_REVIEW_REQUIRED',
+            'fields': len(added), 'context_units': sum(len(p['units']) for p in packets), 'qa': qa,
+            'note': 'Runtime evidence is human-attested, not automatically proven. Existing exact-source manifests, allowlists, build, CI and LQA remain required.'}
+
+
+def checked_rows(packet, expected, tools):
     if digest(immutable_packet(packet)) != expected['basis_sha256']:
         raise ValueError('Packet source, context, rules, TM or field membership is stale/modified; regenerate')
     if packet.get('basis_sha256') != expected['basis_sha256']:
@@ -295,13 +338,7 @@ def check_packet(packet, expected, catalog, tools=TOOLS):
         for occurrence in unit['occurrences']:
             added.append({k: occurrence[k] for k in ('asset', 'pointer')} |
                          {'en': unit['en'], 'tr': unit['tr']})
-    existing = {(r['asset'], r['pointer']) for r in catalog}
-    if any((r['asset'], r['pointer']) in existing for r in added):
-        raise ValueError('Packet overlaps current catalog')
-    qa = validate_project(catalog + added, tools)
-    return {'status': 'TECHNICAL_PREFLIGHT_PASS_LANGUAGE_REVIEW_REQUIRED',
-            'fields': len(added), 'context_units': len(packet['units']), 'qa': qa,
-            'note': 'Runtime evidence is human-attested, not automatically proven. Existing exact-source manifests, allowlists, build, CI and LQA remain required.'}
+    return added
 
 
 def preserved_name(unit, tools=TOOLS):
@@ -372,19 +409,20 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--source', required=True, type=Path)
     parser.add_argument('--output', type=Path, default=ROOT / 'planning_output')
-    parser.add_argument('--family')
+    parser.add_argument('--family', action='append')
     parser.add_argument('--max-fields', type=int, default=500)
     parser.add_argument('--max-units', type=int, default=350)
-    parser.add_argument('--check-packet', type=Path)
+    parser.add_argument('--check-packet', type=Path, action='append')
     args = parser.parse_args()
     if args.check_packet:
-        packet = read(args.check_packet)
-        if packet.get('inputs') != fingerprints():
+        packets = [read(path) for path in args.check_packet]
+        inputs = fingerprints()
+        if any(p.get('inputs') != inputs for p in packets):
             raise ValueError('Packet inputs changed; regenerate against current source/catalog/rules')
-        selection = packet['selection']
-        _, _, expected = prepare(args.source.resolve(), selection['family'],
-                                 selection['max_fields'], selection['max_units'])
-        result = check_packet(packet, expected, read(TOOLS / 'ceviriler.json')['translations'])
+        selections = [(s['family'], s['max_fields'], s['max_units'])
+                      for s in (p['selection'] for p in packets)]
+        _, _, expected = prepare_many(args.source.resolve(), selections)
+        result = check_packets(packets, expected, read(TOOLS / 'ceviriler.json')['translations'])
         print(json.dumps(result, ensure_ascii=False))
     else:
         if args.max_fields < 1 or args.max_units < 1:
@@ -394,8 +432,15 @@ def main():
             parser.error('Output must be outside source, tools and published package trees')
         if any((args.output / name).exists() for name in ('packet.json', 'queue.json', 'summary.md')):
             parser.error('Output already exists; choose a fresh --output to preserve work')
-        report, rows, packet = prepare(args.source.resolve(), args.family, args.max_fields, args.max_units)
-        write_outputs(args.output, report, rows, packet)
+        selections = [(family, args.max_fields, args.max_units) for family in args.family or [None]]
+        if len(selections) > 1 and args.output.exists():
+            parser.error('Batch output requires a new directory')
+        report, rows, packets = prepare_many(args.source.resolve(), selections)
+        write_outputs(args.output, report, rows, packets[0])
+        for index, packet in enumerate(packets[1:], start=2):
+            path = args.output / f'packet-{index:02}.json'
+            path.write_text(json.dumps(packet, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+            print(path.name, packet['selection']['family'], packet['field_count'])
         print((args.output / 'summary.md').read_text(encoding='utf-8'))
 
 

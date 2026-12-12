@@ -19,6 +19,18 @@ python tools/plan_translation.py --source fu_source --family objects/crafting --
 
 Çıktıda `packet.json`, inceleme tablosu ve öncelik kuyruğu bulunur. Mevcut bir taslak klasörünün üzerine yazılmaz. Kaynak, katalog veya kurallar değiştiyse yeni klasöre taslak hazırla.
 
+Yakın temalı birden fazla aile için aynı komutta `--family` seçeneğini tekrarla. Kaynak bir kez taranır. Alan ve bağlam sınırları her aileye ayrı uygulanır. Yeni klasörde ilk aile `packet.json`, sonrakiler sırasıyla `packet-02.json`, `packet-03.json` olarak kaydedilir. `queue.json` ortaktır. `summary.md` ilk taslağın ayrıntılarını ve genel sırayı gösterir.
+
+```text
+python tools/plan_translation.py --source fu_source --family objects/carbon --family objects/lunari --output planning_output/furniture
+```
+
+Her taslağı inceledikten sonra aynı komutta her dosya için bir `--check-packet` kullan. Ön kontrol güncel kaynağı yeniden tarar, her taslağı kendi alan listesiyle karşılaştırır ve çeviri belleğini tüm aileler için birlikte denetler.
+
+```text
+python tools/plan_translation.py --source fu_source --check-packet planning_output/furniture/packet.json --check-packet planning_output/furniture/packet-02.json
+```
+
 ## Öncelikler
 
 `tools/translation_priorities.json` görev ve uyarıları P0; diyalog, üretim ve diğer içerikleri ilgili önceliklerine ayırır. Bu kurallar karşılaşma sıklığı ölçümü değildir; oyundaki kullanıma göre kontrol edilir.

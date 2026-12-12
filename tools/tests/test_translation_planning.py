@@ -4,10 +4,12 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import audit_remaining as audit
 import plan_translation as planner
+from qa_integrity import validate_translation_memory
 
 
 def candidate(asset, pointer='/description', en='Example text', pool='confirmed'):
@@ -16,6 +18,47 @@ def candidate(asset, pointer='/description', en='Example text', pool='confirmed'
 
 
 class PlanningTests(unittest.TestCase):
+    def test_batch_uses_one_audit_and_keeps_individual_packet_bases(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for family in ('carbon', 'lunari'):
+                asset = root / 'objects' / family / 'fixture.object'
+                asset.parent.mkdir(parents=True)
+                asset.write_text(json.dumps({'objectName': family + 'fixture',
+                                             'description': 'A fixture made from Lunari.'}))
+            choices = [('objects/carbon', 50, 25), ('objects/lunari', 50, 25)]
+            with patch.object(planner, 'verify_source', return_value={}), \
+                    patch.object(planner, 'audit', wraps=planner.audit) as audit_call:
+                _, _, packets = planner.prepare_many(root, choices)
+                audit_call.assert_called_once()
+                for choice, packet in zip(choices, packets, strict=True):
+                    self.assertEqual(packet, planner.prepare(root, *choice)[2])
+                    self.assertEqual(packet['field_count'], 1)
+                    self.assertTrue(packet['units'][0]['locked_terms'])
+                with self.assertRaisesRegex(ValueError, 'once'):
+                    planner.prepare_many(root, choices * 2)
+
+    def test_batch_preflight_rejects_duplicate_fields_and_incomplete_sets(self):
+        packet, expected = self.make_packet()
+        with self.assertRaisesRegex(ValueError, 'Overlapping'):
+            planner.check_packets([packet, packet], [expected, expected], [])
+        with self.assertRaisesRegex(ValueError, 'count mismatch'):
+            planner.check_packets([packet], [], [])
+
+    def test_batch_preflight_checks_translation_memory_across_families(self):
+        first, expected = self.make_packet()
+        second = copy.deepcopy(first)
+        for ref in second['units'][0]['occurrences']:
+            ref['asset'] = ref['asset'].replace('crafting', 'ship')
+        second['units'][0]['tr'] = 'Hazırlık aracı 12 birim harcar.\nHazır.'
+        second['basis_sha256'] = planner.digest(planner.immutable_packet(second))
+        with patch.object(planner, 'validate_project', return_value={}) as validate:
+            result = planner.check_packets([first, second], [expected, copy.deepcopy(second)], [])
+            self.assertEqual(result['fields'], 4)
+            validate.assert_called_once()
+            with self.assertRaisesRegex(ValueError, 'Translation memory drift'):
+                validate_translation_memory(validate.call_args.args[0], {})
+
     def test_context_does_not_merge_speakers_or_inspection_voices(self):
         rows = [candidate('objects/crafting/a/a.object'), candidate('objects/crafting/b/b.object'),
                 candidate('objects/crafting/a/a.object', '/floranDescription'),
