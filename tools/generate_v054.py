@@ -27,7 +27,8 @@ def source_candidates(source: Path) -> dict[tuple[str, str], audit.Candidate]:
     target_keys = {(row["asset"], row["pointer"]) for row in target_rows}
     translated.difference_update(target_keys)
     candidates: dict[tuple[str, str], audit.Candidate] = {}
-    for path in sorted(source.rglob("*")):
+    # FU patches live beside their targets. Keep the same asset filters below.
+    for path in sorted((source / "tiles/materials").rglob("*")):
         if not path.is_file():
             continue
         rel = PurePosixPath(path.relative_to(source).as_posix())
