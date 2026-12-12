@@ -13,6 +13,7 @@ from qa_integrity import validate_project
 from qa_raw import verify_source_blob, validate_manifest_pin
 from write_build_evidence import verify_source, record_validation
 from custom_assets import load_custom_assets
+from item_tooltips import V114_MANIFEST, V114_TOOLTIPS, tooltip_batch
 
 COLOR=re.compile(r'\^[^;\s]*;')
 CONTROL=re.compile(r'\[(?![^\]]*\^)[^\]]+\]|<[^>]+>')
@@ -272,6 +273,10 @@ _V113_MANIFEST = json.loads(Path(__file__).with_name('v113_translations.json').r
 V113_FURNITURE_FIELDS = {(row['asset'], row['pointer']) for row in _V113_MANIFEST['translations']}
 if len(V113_FURNITURE_FIELDS) != 2394 or len(_V113_MANIFEST['translations']) != 2394:
     raise ValueError('v0.113 field inventory drift')
+
+V114_ITEM_FIELDS = {(r['asset'], r['pointer']) for r in V114_MANIFEST['translations']}
+if len(V114_ITEM_FIELDS) != 10 or len(V114_TOOLTIPS) != 270:
+    raise ValueError('v0.114 inventory drift')
 
 # Aktif fu_warcraft ağacındaki bonegear, irongear, telebriumgear ve
 # tungstengear düğümlerinin açtığı; gerçek üretim tarifi bulunan v0.21
@@ -767,9 +772,14 @@ def simulate(root,patch):
             candidate=copy.deepcopy(r)
             for op in batch:
                 if op['op']=='test':
+                    if op.get('inverse') and op['path']=='/tooltipFields' and 'value' not in op:
+                        if 'tooltipFields' in candidate: break
+                        continue
                     try: matched=read_at(candidate,op['path'])==op['value']
                     except (KeyError,IndexError,TypeError):matched=False
                     if not matched:break
+                elif op['op']=='add' and op['path']=='/tooltipFields':
+                    candidate['tooltipFields']=copy.deepcopy(op['value'])
                 elif op['op']=='replace':replace_at(candidate,op['path'],op['value'])
                 else:raise ValueError('Desteklenmeyen patch işlemi')
             else:
@@ -808,6 +818,8 @@ def translation_patch(asset, rows):
         for value in dict.fromkeys(values):
             batches.append([{'op':'test','path':r['pointer'],'value':value},
                             {'op':'replace','path':r['pointer'],'value':r['tr']}])
+    if batches and asset in V114_TOOLTIPS:
+        batches.append(tooltip_batch(asset))
     return batches
 
 def source_patch_operations(operations, source_patch):
@@ -921,6 +933,8 @@ if len(V0652_SHIP_DIALOG_FIELDS) != 23:
     raise ValueError('v0.65.2 ship dialogue field inventory drift')
 
 def allowed(a,p):
+    if (a,p) in V114_ITEM_FIELDS:
+        return True
     if (a,p) in V113_FURNITURE_FIELDS:
         return True
     if (a,p) in V112_AUTOMATION_KITCHEN_TRADE_FIELDS:

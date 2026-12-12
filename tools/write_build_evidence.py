@@ -12,6 +12,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from custom_assets import load_custom_assets
+from item_tooltips import V114_TOOLTIPS, tooltip_batch
 from rule_data import transfer_category
 
 TOOLS = Path(__file__).resolve().parent
@@ -124,6 +125,12 @@ def deterministic_zip(path: Path, files: dict[str, bytes]) -> None:
 def verified_patch_fields(name: str, operations: list) -> int:
     if not isinstance(operations, list) or not operations:
         raise ValueError('Invalid patch operations: ' + name)
+    asset = name.removesuffix('.patch')
+    if asset in V114_TOOLTIPS:
+        if len(operations) < 2 or operations[-1] != tooltip_batch(asset):
+            raise ValueError('Missing or modified item tooltip: ' + name)
+        # Generated labels are independent of the catalog field count.
+        operations = operations[:-1]
     if all(isinstance(batch, list) for batch in operations):
         seen = {}
         for batch in operations:

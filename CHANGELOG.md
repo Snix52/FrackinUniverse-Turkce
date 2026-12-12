@@ -1,5 +1,11 @@
 # Sürüm notları
 
+## v0.114.0 Beta — Başlangıç eşyaları ve bilgi kutuları
+
+Şema Denetleyicisi, Codex Günlüğü, Yapışkan Balçık ve Kişisel Tricorder adları ve açıklamaları Türkçeleştirildi. Şema Denetleyicisi sonuçları da Türkçe gösteriyor. Konsol etiketinde eşyanın kategori kimliği korundu.
+
+Bu dört eşya ve önceki sürümdeki 266 mobilya için nadirlik, depolama eşyalarında da yuva sayısı Türkçe gösteriliyor. Başka bir mod bilgi kutusu tanımlamışsa veya kaynak değerleri değişmişse özel etiketler uygulanmıyor.
+
 ## v0.113.0 Beta — Mobilya ve aydınlatma
 
 14 setteki 266 nesnenin adı, açıklaması ve yedi ırka özgü inceleme metinleri Türkçeleştirildi. Toplam 2.394 yeni alan eklendi. Irradium sandığı ve aynı İngilizce adı taşıyan göğüslük ayrı çevrildi. [İnceleme](docs/reviews/furniture-20261213.json) · [Oyun kontrolü](docs/lqa/LQA_V113_20261213.md)
