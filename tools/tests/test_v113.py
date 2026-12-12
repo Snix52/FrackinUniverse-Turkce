@@ -11,6 +11,19 @@ from qa_integrity import validate_translation_memory
 
 
 class FurnitureTests(unittest.TestCase):
+    def test_fu_category_keys_survive_while_display_text_changes(self):
+        for key in ('seed', 'craftingMaterial', 'farmBeastEgg', 'block',
+                    'Matter Manipulator', '^orange;Extraction Device^reset;'):
+            rows = [dict(pointer=path, en=key, tr='Çeviri')
+                    for path in ('/category', '/shortdescription')]
+            fixture = dict(category=key, shortdescription=key)
+            patch = gate.build.translation_patch('test.object', rows)
+            self.assertEqual(gate.build.simulate(fixture, patch),
+                             dict(category=key, shortdescription='Çeviri'))
+            self.assertEqual(gate.build.translation_patch('test.object', rows[:1]), [])
+        custom = dict(pointer='/category', en='Unmapped Display Label', tr='Etiket')
+        self.assertEqual(gate.build.runtime_text(custom), 'Etiket')
+
     def test_review_binds_both_text_and_pointer(self):
         manifest = read(TOOLS / 'v113_translations.json')
         catalog = read(TOOLS / 'ceviriler.json')

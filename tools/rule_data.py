@@ -26,6 +26,11 @@ def rule(name: str):
     raise ValueError('Missing validation rule: ' + name)
 
 
+def transfer_category(pointer: str, source: str) -> bool:
+    """Match the root item key used by transferUtil.getType and getCategory."""
+    return pointer == '/category' and source.lower() in rule('FU_TRANSFER_CATEGORY_KEYS')
+
+
 def render_terminology(policy: dict) -> str:
     lines = ['# FU TÜRKÇE Terminoloji Sözlüğü', '',
              '<!-- GENERATED: tools/locked_terms.json; python tools/qa_integrity.py --write-docs -->',

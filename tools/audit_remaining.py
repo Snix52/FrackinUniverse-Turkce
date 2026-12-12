@@ -22,7 +22,7 @@ from typing import Any, Iterable
 
 
 from write_build_evidence import verify_source
-from rule_data import rule as load_rule
+from rule_data import rule as load_rule, transfer_category
 from qa_raw import lua_parts, replacement_rows
 
 PINNED_COMMIT = json.loads(Path(__file__).with_name('kaynaklar.json').read_text(encoding='utf-8'))['commit']
@@ -598,6 +598,10 @@ def audit(source: Path, catalog_path: Path, *, include_rows: bool = False) -> di
                     or (previous.confidence == "review" and candidate.confidence == "confirmed")):
                 candidates[key] = candidate
 
+    # Apply the effective category after FU patch precedence. Historical
+    # manifests still need access to their original candidate inventories.
+    candidates = {key: row for key, row in candidates.items()
+                  if not transfer_category(row.pointer, row.value)}
     confirmed = {key: row for key, row in candidates.items() if row.confidence == "confirmed"}
     review = {key: row for key, row in candidates.items() if row.confidence == "review"}
     remaining_confirmed = {key: row for key, row in confirmed.items() if key not in translated}

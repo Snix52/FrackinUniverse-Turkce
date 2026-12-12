@@ -8,7 +8,7 @@ from __future__ import annotations
 import argparse, copy, json, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path, PurePosixPath
-from rule_data import rule as load_rule
+from rule_data import rule as load_rule, transfer_category
 from qa_integrity import validate_project
 from qa_raw import verify_source_blob, validate_manifest_pin
 from write_build_evidence import verify_source, record_validation
@@ -782,11 +782,17 @@ def simulate(root,patch):
         else: raise ValueError('Desteklenmeyen patch işlemi')
     return r
 
+def runtime_text(row):
+    return row['en'] if transfer_category(row['pointer'], row['en']) else row['tr']
+
+
 def translation_patch(asset, rows):
     # A source mismatch must only skip its own field. Steam FU also retains
     # CRLF inside many multiline strings whereas the pinned Git blobs use LF.
     batches=[]
     for r in rows:
+        if transfer_category(r['pointer'], r['en']):
+            continue
         values=[r['en']]
         if '\n' in r['en'] and '\r' not in r['en']:
             values.append(r['en'].replace('\n','\r\n'))
@@ -1342,14 +1348,22 @@ def main():
         if len(translations)>1 and source_text not in tm_exceptions:
             raise ValueError('Çeviri belleği tutarsızlığı: '+source_text+' -> '+repr(sorted(translations)))
 
+    if args.source_dir:
+        config = args.source_dir / 'scripts/kheAA/transferconfig.config'
+        if set(parse_jsonc(config.read_text(encoding='utf-8-sig'))['categories']) != load_rule('FU_TRANSFER_CATEGORY_KEYS'):
+            raise ValueError('Transfer category rules differ from pinned FU')
+    # Keep validating historical translations against their pinned source, but
+    # never substitute an identifier consumed by FU's sorting and selling code.
     patches={}
+    emitted = []
     for a,rs in sorted(groups.items()):
+        emitted.extend(r for r in rs if not transfer_category(r['pointer'], r['en']))
         patch=translation_patch(a,rs)
         fixture={'__qa_sentinel__':{'id':'unchanged_internal_id','cost':12345,'script':'/unchanged.lua'}}
         for r in rs:seed(fixture,r['pointer'],r['en'])
         result=simulate(fixture,patch)
         for r in rs:
-            if read_at(result,r['pointer'])!=r['tr']:raise AssertionError(a+r['pointer'])
+            if read_at(result,r['pointer']) != runtime_text(r):raise AssertionError(a+r['pointer'])
         if args.source_dir:
             source=args.source_dir/a
             direct_rows = [r for r in rs if not r.get('qa',{}).get('layered_source')]
@@ -1367,7 +1381,7 @@ def main():
                         raise ValueError('Direct source mismatch: ' + a + row['pointer'])
                 applied = simulate(data, patch)
                 for row in direct_rows:
-                    if read_at(applied, row['pointer']) != row['tr']:
+                    if read_at(applied, row['pointer']) != runtime_text(row):
                         raise ValueError('Runtime source patch did not translate: ' + a + row['pointer'])
             patch_cache = {}
             if (args.source_dir/(a+'.patch')).is_file():
@@ -1385,11 +1399,12 @@ def main():
                     actual = verify_layered_row(row, args.source_dir, patch_cache)
                     layered_fixture = {}
                     seed(layered_fixture, row['pointer'], actual)
-                    if read_at(simulate(layered_fixture, patch), row['pointer']) != row['tr']:
+                    if read_at(simulate(layered_fixture, patch), row['pointer']) != runtime_text(row):
                         raise ValueError('Runtime layered patch did not translate: ' + a + row['pointer'])
                 elif not qa.get('external_base_verified'):
                     raise ValueError('Missing external source provenance: ' + a + row['pointer'])
-        patches[a]=patch
+        if patch:
+            patches[a]=patch
 
     # Lua gibi JSON Patch uygulanamayan görünür metinler için kaynak-kilitli ham override.
     raw_assets={};raw_string_count=0
@@ -1481,16 +1496,16 @@ def main():
     for asset, content in custom_assets.items():
         target=mod/asset;target.parent.mkdir(parents=True,exist_ok=True)
         target.write_bytes(content)
-    stats={'fields':len(rows),'patch_assets':len(patches),'raw_assets':len(raw_assets),
+    stats={'fields':len(emitted),'preserved_transfer_keys':len(rows)-len(emitted),'patch_assets':len(patches),'raw_assets':len(raw_assets),
            'custom_assets':len(custom_assets),'assets':len(patches)+len(raw_assets)+len(custom_assets),
            'raw_strings':raw_string_count,'color_fixes':colorfix,'static_qa':'PASS',
            'in_game_lqa':'NOT TESTED',**integrity}
     if args.source_dir:
         stats['source_field_coverage'] = {
-            'direct': sum(not r.get('qa', {}).get('layered_source') for r in rows),
-            'fu_patch': sum(bool(r.get('qa', {}).get('source_patch')) for r in rows),
+            'direct': sum(not r.get('qa', {}).get('layered_source') for r in emitted),
+            'fu_patch': sum(bool(r.get('qa', {}).get('source_patch')) for r in emitted),
             'external_ledger_only': sum(bool(r.get('qa', {}).get('layered_source'))
-                                        and not r.get('qa', {}).get('source_patch') for r in rows),
+                                        and not r.get('qa', {}).get('source_patch') for r in emitted),
         }
     result=record_validation(args.output,stats,args.catalog,source_validation)
     print(json.dumps(result,ensure_ascii=False))

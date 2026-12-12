@@ -12,6 +12,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from custom_assets import load_custom_assets
+from rule_data import transfer_category
 
 TOOLS = Path(__file__).resolve().parent
 
@@ -277,7 +278,8 @@ def refresh_tracked(evidence: dict) -> None:
                   total_localized_display_units=units['structured_fields'] + units['raw_script_strings'],
                   target_assets_total=units['patch_assets'] + units['raw_override_assets']
                                       + evidence.get('custom_game_assets', 0),
-                  categories=dict(Counter(r.get('section', 'Uncategorized') for r in catalog['translations'])),
+                  categories=dict(Counter(r.get('section', 'Uncategorized') for r in catalog['translations']
+                                          if not transfer_category(r['pointer'], r['en']))),
                   checks={'static_qa': evidence['static_qa'], 'source_validation': evidence['source_validation'],
                           'zip_integrity': evidence['package']['zip_integrity'], 'root_install_tree_parity': 'PASS'},
                   documented_source_fixes=[{'asset': r['asset'], 'pointer': r['pointer'], 'qa': r['qa']}

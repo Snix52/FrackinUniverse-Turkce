@@ -4,6 +4,8 @@
 
 14 setteki 266 nesnenin adı, açıklaması ve yedi ırka özgü inceleme metinleri Türkçeleştirildi. Toplam 2.394 yeni alan eklendi. Irradium sandığı ve aynı İngilizce adı taşıyan göğüslük ayrı çevrildi. [İnceleme](docs/reviews/furniture-20261213.json) · [Oyun kontrolü](docs/lqa/LQA_V113_20261213.md)
 
+FU'nun satış ve aktarım için kullandığı 321 kategori alanı artık özgün değerini koruyor. Önceki çeviri kayıtları sürüm geçmişinde duruyor. Bu alanlar paketin çeviri sayısına dahil edilmiyor.
+
 ## v0.112.0 Beta — Üretim, mutfak ve ticaret
 
 On ailede 620 Türkçe ad, açıklama ve inceleme metni eklendi. Aktarım aygıtları, bayraklar, mobilyalar, mutfak ve ticaret eşyaları bu pakette. [İnceleme](docs/reviews/automation-kitchen-trade-20261128.json) · [Oyun kontrolü](docs/lqa/LQA_V112_20261128.md)
