@@ -1490,6 +1490,20 @@ def main():
     for asset in custom_assets:
         if asset in raw_assets or asset.endswith('.patch') and asset[:-6] in patches:
             raise ValueError('Custom asset collides with a translated asset: ' + asset)
+        # Starbound stacks .patch files from different mods. Our category
+        # patch may add the missing Console display label only.
+        if asset == 'items/categories.config.patch':
+            label = '/labels/Console'
+            if json.loads(custom_assets[asset]) != [
+                [{'op': 'test', 'path': label, 'inverse': True},
+                 {'op': 'add', 'path': label, 'value': 'Konsol'}],
+                [{'op': 'test', 'path': label, 'value': 'Console'},
+                 {'op': 'replace', 'path': label, 'value': 'Konsol'}],
+            ]:
+                raise ValueError('Unexpected Console label patch')
+            if args.source_dir and label in (args.source_dir / asset).read_text(encoding='utf-8-sig'):
+                raise ValueError('FU already supplies the Console category label')
+            continue
         if args.source_dir and asset != 'player.config.patch' and (args.source_dir / asset).exists():
             raise ValueError('Custom asset collides with pinned FU source: ' + asset)
 
