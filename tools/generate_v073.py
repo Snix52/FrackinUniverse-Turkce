@@ -7,6 +7,7 @@ from pathlib import Path
 import build_validate as build
 from plan_translation import digest, read
 from write_build_evidence import verify_source
+from reviewed_text import restore_review_copy
 
 TOOLS = Path(__file__).resolve().parent
 APPROVED_ROWS_SHA256 = '2a410eafda6d4adce27850264641ad1b6ab6de22c06510c3eabb9b95582fc6b8'
@@ -20,6 +21,7 @@ def validate_manifest(manifest, catalog, review):
         raise ValueError('v0.73 scope/count drift')
     core = sorted([{k: r[k] for k in ('asset', 'pointer', 'en', 'tr')} for r in rows],
                   key=lambda r: (r['asset'], r['pointer']))
+    restore_review_copy('073', core)
     if digest(core) != APPROVED_ROWS_SHA256:
         raise ValueError('v0.73 approved translation membership/content drift')
     if (review['status'] != 'APPROVED_LANGUAGE_AND_SOURCE_PREFLIGHT'

@@ -7,6 +7,7 @@ from pathlib import Path
 import build_validate as build
 from plan_translation import digest, read
 from write_build_evidence import verify_source
+from reviewed_text import restore_review_copy
 
 TOOLS = Path(__file__).resolve().parent
 APPROVED_ROWS_SHA256 = 'fd0037a0baf0a4b50b66480e3fc1d192a368f2fa1f18ea95f2b74591f18771c5'
@@ -20,6 +21,7 @@ def validate_manifest(manifest, catalog, review):
         raise ValueError('v0.80 scope/count drift')
     core = sorted([{k: r[k] for k in ('asset', 'pointer', 'en', 'tr')} for r in rows],
                   key=lambda r: (r['asset'], r['pointer']))
+    restore_review_copy('080', core)
     # Verify the exact terminology revision, then recover the previously
     # reviewed packet and check its original digest without changing it.
     revision = read(TOOLS.parent / 'docs/reviews/v115-radio-080.json')

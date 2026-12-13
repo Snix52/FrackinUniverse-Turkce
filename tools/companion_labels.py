@@ -1,5 +1,18 @@
 """Exact inventory names from Workshop 2854928268, 2534863247 and Steam FU 6.5.8."""
 
+import hashlib
+import json
+from pathlib import Path
+
+
+_costs = json.loads(Path(__file__).with_name('research_requirements_translations.json').read_bytes())
+if hashlib.sha256(json.dumps(_costs, ensure_ascii=False, sort_keys=True,
+                             separators=(',', ':')).encode('utf8')).hexdigest() != 'ec8c99250431fd97b26eb663bfcfa8141deaf6d5c6908d4f18da79746b522854':
+    raise ValueError('Research inventory revision drift')
+COST_IDS = _costs['ids']
+COST_FIELDS = {(row['asset'], row['pointer']): (row['en'], row['tr'])
+               for row in _costs['translations']}
+
 # Asset -> (upstream name, catalog name, companion localization).
 LABELS = {
     'items/generic/crafting/durasteelore.item': ('Durasteel Ore', 'Durasteel Cevheri', 'Çelik Cevheri'),
@@ -80,6 +93,8 @@ STAGE_LABELS = {
 
 
 def companion_labels(asset, path, source, translation):
+    if path == '/shortdescription' and COST_FIELDS.get((asset, path)) == (source, translation):
+        return tuple(_costs['aliases'].get(asset, ()))
     entries = [STAGE_LABELS.get((asset, path))]
     if path == '/shortdescription':
         entries.append(LABELS.get(asset))

@@ -3,7 +3,7 @@ import re
 from collections import defaultdict
 
 COLOR = re.compile(r'\^[^;\n]+;')
-MARKED = re.compile(r'\^(?:orange|green|yellow|cyan|blue|#\w+);([^^\n]+)\^reset;')
+MARKED = re.compile(r'\^(?:orange|green|yellow|cyan|blue|#\w+);([^^\n]+)\^(?:reset|white);')
 # Also check uncoloured agriculture and construction names in research prose.
 PLANTS = re.compile(r'\b(gold shroom|aquapod|blister pod|energiflower|algae|energy ?wood)s?\b', re.I)
 QUEST = 'quests/fu_questlines/'
@@ -35,6 +35,9 @@ BOARD = QUEST + 'science/electronics/create_circuitboard.questtemplate'
 OVERRIDES[BOARD, '/text', 'matter assembler'] = 'İmalat Tezgâhı'
 OVERRIDES[BOARD, '/text', 'copper wire'] = 'Bakır Kablo'
 OVERRIDES[QUEST + 'science/physics/create_tritium.questtemplate', '/text', 'power station'] = 'Trityum Çubuğu'
+# The extractor tutorial only tests research currency. The obsolete English
+# instruction asks for a plant and a delivery that the game never checks.
+OVERRIDES[QUEST + 'tutorial/extractor/extractor4.questtemplate', '/text', 'plant fibre'] = 'Araştırma'
 # This is the command to research other uses for wood, not the currency.
 OVERRIDES[('radiomessages/exploration.radiomessages', '/pickupWood/text', 'research')] = 'Araştır'
 # Corruption here is a biome, not the material with the same English name.
@@ -104,6 +107,7 @@ def check_targets(source, parse, rows):
         return parse((source / path).read_text(encoding='utf-8-sig'))
 
     check_quest_hints(load, rows)
+    check_research_costs(load, rows)
     check_placer(load, rows)
     check_guide_names(rows)
     geology = load('zb/researchTree/fu_geology.config')['researchTree']['fu_geology']
@@ -325,3 +329,31 @@ def check_guide_names(rows):
     for key, label in checks.items():
         if label not in names or not occurs(label, normalize(texts.get(key, ''))):
             raise ValueError(f'Guide inventory mismatch: {key} {label}')
+
+
+def check_research_costs(load, rows):
+    from companion_labels import COST_FIELDS, COST_IDS
+
+    by_key = {(r['asset'], r['pointer']): (r['en'], r['tr']) for r in rows}
+    for key, expected in COST_FIELDS.items():
+        if by_key.get(key) != expected:
+            raise ValueError('Research inventory field mismatch: ' + repr(key))
+    costs = []
+    for asset in sorted({r['asset'] for r in rows if r['asset'].startswith('zb/researchTree/')
+                         and r['pointer'].startswith('/strings/research/')}):
+        for tree in load(asset)['researchTree'].values():
+            for node, info in tree.items():
+                if (asset, f'/strings/research/{node}/0') not in by_key:
+                    raise ValueError('Missing research title: ' + node)
+                costs.extend(info.get('price', []))
+    ids = {item for item, quantity in costs}
+    if len(costs) != 911 or len(ids) != 239 or not set(COST_IDS.values()) <= ids:
+        raise ValueError('Research cost scope changed')
+    for row in rows:
+        asset = row['asset']
+        if (asset in COST_IDS and row['pointer'] == '/shortdescription'
+                and not row.get('qa', {}).get('layered_source')):
+            config = load(asset)
+            if config.get('itemName', config.get('objectName')) != COST_IDS[asset]:
+                raise ValueError('Research inventory ID mismatch: ' + asset)
+    return len(costs)

@@ -7,6 +7,7 @@ from pathlib import Path
 import build_validate as build
 from plan_translation import digest, read
 from write_build_evidence import verify_source
+from reviewed_text import restore_review_copy
 
 TOOLS = Path(__file__).resolve().parent
 REVIEW = 'docs/reviews/furniture-20261213.json'
@@ -22,6 +23,7 @@ def validate_manifest(manifest, catalog, review):
         raise ValueError('v0.113 scope/count drift')
     core = sorted(({k: r[k] for k in ('asset', 'pointer', 'en', 'tr')} for r in rows),
                   key=lambda r: (r['asset'], r['pointer']))
+    restore_review_copy('113', core)
     # Verify the exact Floran revision, then recover the previously
     # reviewed packet and check its original digest without changing it.
     revision = read(TOOLS.parent / 'docs/reviews/v115-floran-113.json')

@@ -5,7 +5,7 @@ Python 3.11+, yalnızca standart kütüphane.
 Türkçe Unicode zorunludur; ASCII yedek sürüm bilinçli olarak desteklenmez.
 """
 from __future__ import annotations
-from companion_labels import companion_labels
+from companion_labels import companion_labels, COST_FIELDS
 import argparse, copy, hashlib, json, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path, PurePosixPath
@@ -936,7 +936,7 @@ if len(V0652_SHIP_DIALOG_FIELDS) != 23:
     raise ValueError('v0.65.2 ship dialogue field inventory drift')
 
 _V115_MANIFEST = json.loads(Path(__file__).with_name('v115_translations.json').read_text(encoding='utf-8'))
-V115_SHA256 = 'f11a1eea52e6074a68cd8d92c9fea70087482f37a8bd8577f77fba1989ecc266'
+V115_SHA256 = '5c0749d542075660b783481bcd8dd2d03bd751114519c6ab815d5748d616d13d'
 if hashlib.sha256(json.dumps(_V115_MANIFEST['translations'], ensure_ascii=False, sort_keys=True,
                              separators=(',', ':')).encode('utf8')).hexdigest() != V115_SHA256:
     raise ValueError('v0.115 manifest changed')
@@ -962,6 +962,8 @@ REQUIREMENT_INVENTORY = {
 
 
 def allowed(a,p):
+    if (a, p) in COST_FIELDS:
+        return True
     if p == '/shortdescription' and a in REQUIREMENT_INVENTORY:
         return True
     if (a,p) in V115_FIELDS:

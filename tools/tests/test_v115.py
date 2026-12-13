@@ -114,6 +114,28 @@ class InventoryTests(unittest.TestCase):
             button = captions[f'/gui/{slot}/caption']
             self.assertTrue(any(text.startswith(button + ':') for text in help_text))
 
+    def test_research_cost_aliases_are_guarded(self):
+        from companion_labels import COST_IDS, COST_FIELDS, companion_labels
+        from write_build_evidence import verified_patch_fields
+        self.assertEqual(len(COST_IDS), 59)
+        for (asset, path), (source, name) in COST_FIELDS.items():
+            row = dict(pointer=path, en=source, tr=name)
+            patch = gate.build.translation_patch(asset, [row])
+            self.assertEqual(verified_patch_fields(asset + '.patch', patch), 1)
+            for before in (source, *companion_labels(asset, path, source, name), 'Özel ad'):
+                root = {path[1:]: before}
+                result = gate.build.simulate(root, patch)
+                self.assertEqual(result[path[1:]], before if before == 'Özel ad' else name)
+
+    def test_searchable_resource_names_in_dialogue(self):
+        for current, obsolete in [('Yalağa', 'Yemliğe'), ('Antik Öz', 'Kadim Öz'),
+                                  ('Durasteel Külçesi', 'Çelik Külçesi')]:
+            rows = [dict(row, tr=row['tr'].replace(current, obsolete))
+                    if row['asset'].startswith(('quests/', 'radiomessages/')) else row
+                    for row in self.rows]
+            with self.subTest(current=current), self.assertRaisesRegex(ValueError, 'Inventory reference'):
+                check_references(rows)
+
     def test_pinned_inventory(self):
         manifest = gate.read(TOOLS / 'v115_translations.json')
         gate.validate_manifest(manifest, self.catalog)
