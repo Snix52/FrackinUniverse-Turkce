@@ -15,6 +15,32 @@ class InventoryTests(unittest.TestCase):
         cls.catalog = gate.read(TOOLS / 'ceviriler.json')
         cls.rows = cls.catalog['translations']
 
+    def test_oil_compatibility_does_not_change_tar_or_custom_names(self):
+        from write_build_evidence import verified_patch_fields
+        asset = 'items/liquids/oil.liqitem'
+        row = dict(pointer='/shortdescription', en='Oil', tr='Yağ')
+        patch = gate.build.translation_patch(asset, [row])
+        self.assertEqual(verified_patch_fields(asset + '.patch', patch), 1)
+        for name in ('Oil', 'Katran', 'Özel Ad'):
+            expected = name if name == 'Özel Ad' else 'Yağ'
+            self.assertEqual(gate.build.simulate(dict(shortdescription=name), patch)['shortdescription'], expected)
+        for wrong in (patch + [patch[-1]], patch[::-1]):
+            with self.assertRaises(ValueError):
+                verified_patch_fields(asset + '.patch', wrong)
+        with self.assertRaises(ValueError):
+            verified_patch_fields('other.liqitem.patch', patch)
+
+    def test_id_requires_the_inventory_name_even_in_plain_text(self):
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as folder:
+            source = Path(folder)
+            path = 'example.questtemplate'
+            (source / path).write_text('{"scriptConfig":{"conditions":[{"itemName":"wire"}]}}')
+            row = dict(asset=path, pointer='/text', tr='9 Bakır Kablo üret.')
+            self.assertEqual(gate.check_gather_items(source, gate.build.parse_jsonc, [row]), 1)
+            with self.assertRaisesRegex(ValueError, 'Quest target name mismatch'):
+                gate.check_gather_items(source, gate.build.parse_jsonc, [dict(row, tr='9 Kablo üret.')])
+
     def test_pinned_inventory(self):
         manifest = gate.read(TOOLS / 'v115_translations.json')
         gate.validate_manifest(manifest, self.catalog)

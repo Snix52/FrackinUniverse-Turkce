@@ -4,7 +4,7 @@
 
 1.842 dosyada 7.553 yeni metin Türkçeleştirildi. Bunlar arasında makineler, devreler, malzemeler, gemi sistemleri, nesne incelemeleri ve Bilim Karakolu satıcılarındaki eşyalar var.
 
-Silisyum Devre Kartı görevi artık FU tarifindeki malzemeleri ve ilk uygun tezgâhı gösteriyor. Sığır Yemi, Böcek İlacı ve Manyezit adları ilgili görev, araştırma ve telsiz metinlerinde eşleştirildi.
+Boş Şişe, Bakır Kablo ve mayşe çeşitleri görevlerde tam adlarıyla geçiyor. Temel oyunun Türkçe yamasıyla birlikte kullanıldığında Yağ ile Katran birbirinden ayrılıyor. Silisyum Devre Kartı görevi artık FU tarifindeki malzemeleri ve ilk uygun tezgâhı gösteriyor. Sığır Yemi, Böcek İlacı ve Manyezit adları ilgili görev, araştırma ve telsiz metinlerinde eşleştirildi.
 
 ## v0.114.1 Beta — Karakter oluşturma
 

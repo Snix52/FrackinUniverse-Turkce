@@ -145,6 +145,11 @@ def verified_patch_fields(name: str, operations: list) -> int:
             source, translation = batch[0]['value'], batch[1]['value']
             if path in seen:
                 previous_source, previous_translation, variants = seen[path]
+                if ((asset, path, previous_source, previous_translation, source, translation) ==
+                        ('items/liquids/oil.liqitem', '/shortdescription', 'Oil', 'Yağ', 'Katran', 'Yağ')
+                        and source not in variants):
+                    variants.add(source)
+                    continue
                 if ('\n' not in previous_source or '\r' in previous_source
                         or source.replace('\r\n', '\n') != previous_source
                         or source in variants or translation != previous_translation):

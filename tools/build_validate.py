@@ -805,6 +805,9 @@ def translation_patch(asset, rows):
         if transfer_category(r['pointer'], r['en']):
             continue
         values=[r['en']]
+        # Workshop 2854928268 translates both Oil and Tar as Katran.
+        if (asset, r['pointer'], r['en'], r['tr']) == ('items/liquids/oil.liqitem', '/shortdescription', 'Oil', 'Yağ'):
+            values.append('Katran')
         if '\n' in r['en'] and '\r' not in r['en']:
             values.append(r['en'].replace('\n','\r\n'))
         pattern=r.get('qa',{}).get('source_newline_pattern')

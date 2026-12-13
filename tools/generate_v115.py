@@ -3,7 +3,7 @@ import argparse
 from pathlib import Path
 
 import build_validate as build
-from item_references import check_references, check_targets
+from item_references import check_gather_items, check_references, check_targets
 from plan_translation import digest, read
 from write_build_evidence import verify_source
 
@@ -51,8 +51,11 @@ def main():
     validate_manifest(manifest, catalog)
     validate_source(manifest['translations'], source)
     check_targets(source, build.parse_jsonc, catalog['translations'])
+    targets = check_gather_items(source, build.parse_jsonc, catalog['translations'])
+    if targets < 144:
+        raise ValueError('Unexpected loss of quest target coverage')
     refs = check_references(catalog['translations'])
-    print(f'v0.115 source gate PASS: 7553 fields, 1842 assets, {refs} references')
+    print(f'v0.115 source gate PASS: 7553 fields, 1842 assets, {refs} references, {targets} quest targets')
 
 
 if __name__ == '__main__':

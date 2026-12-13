@@ -122,3 +122,46 @@ def check_targets(source, parse, rows):
                       and normalize(r['tr']) == normalize(label) and r['asset'].endswith('.object')]
         if not any(load(r['asset']).get('objectName') == item for r in candidates):
             raise ValueError('Quest inventory target missing: ' + item)
+
+
+# Vanilla IDs and names used by FU quests, including the companion TR patch.
+EXTERNAL_NAMES = {
+    'wire': 'Bakır Kablo', 'potato': 'Patates', 'cookedalienmeat': 'Pişmiş Biftek',
+    'liquidoil': 'Yağ', 'fuscienceresource': 'Araştırma', 'blackglass': 'Siyah Cam',
+    'flowerred': 'Kırmızı Çiçek',
+}
+
+
+def check_gather_items(source, parse, rows):
+    names = dict(EXTERNAL_NAMES)
+    quests = defaultdict(list)
+    for row in rows:
+        path = row['asset']
+        if path.endswith('.questtemplate'):
+            quests[path].append(row['tr'])
+        if row['pointer'] != '/shortdescription' or not path.startswith(('items/', 'objects/', 'bees/')):
+            continue
+        file = source / path
+        item = parse(file.read_text(encoding='utf-8-sig')) if file.is_file() else {}
+        key = item.get('itemName') or item.get('objectName')
+        if not key and path.endswith('.item'):
+            key = file.stem
+        if key:
+            names[key] = row['tr']
+    checked = 0
+    for path, messages in quests.items():
+        file = source / path
+        if not file.is_file():
+            continue
+        config = parse(file.read_text(encoding='utf-8-sig')).get('scriptConfig', {})
+        for condition in config.get('conditions', []):
+            if not isinstance(condition, dict) or not condition.get('itemName'):
+                continue
+            key = condition['itemName']
+            # The hidden objective in this story quest would reveal the boss.
+            if path.endswith('/shoggoth_defeat.questtemplate') and key == 'shoggothflesh':
+                continue
+            if key not in names or not occurs(names[key], normalize(' '.join(messages))):
+                raise ValueError(f'Quest target name mismatch: {path} {key} {names.get(key)}')
+            checked += 1
+    return checked

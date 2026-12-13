@@ -33,3 +33,5 @@ Yeni metinlerde Türkçe harfleri, taşmaları, görevdeki eşya adlarını, kon
 Görev, araştırma, telsiz, üretim ve satış metinlerinde aynı nesnenin envanter adını koru. Önce hedefin kimliğini ve görünen adını doğrula. Üretim ipuçlarında temel tarife FU yamalarını uygula ve istasyonun kademe filtresini kontrol et. Metin uzadığında önce çevresindeki cümleyi kısalt. Aynı İngilizce ad iki farklı nesneyi gösteriyorsa ayrımı kimlikle belgele.
 
 Her derlemede item_references.py, envanterle eşleştirdiği renkli adları Türkçe çekimleriyle denetler. Kaynak kontrolü ayrıca bilinen yanlış yönlendirmelerde hedef kimliklerini ve tarifleri doğrular. İşaretsiz ifadeler, kısaltmalar ve yeni tarifler için elle karşılaştırma ve oyun içi deneme gerekir.
+
+Görev koşullarındaki eşya kimliklerini eşya dosyasındaki adlarla karşılaştır. Temel oyundan gelen adlarda birlikte kullanılan Türkçe yamayı da kontrol et. Gizli hikâye hedeflerinin adını görev metnine ekleme. Her yeni istisnayı ilgili görev ve eşya kimliğiyle sınırla.
