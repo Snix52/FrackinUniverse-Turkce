@@ -962,6 +962,9 @@ REQUIREMENT_INVENTORY = {
 
 
 def allowed(a,p):
+    if (a == 'interface/objectcrafting/fu_racializer/fu_racializer.config'
+            and p in {'/gui/races1Label/value', '/gui/preview_lbl2/value', '/gui/lblCost/value'}):
+        return True
     if (a, p) in COST_FIELDS:
         return True
     if p == '/shortdescription' and a in REQUIREMENT_INVENTORY:

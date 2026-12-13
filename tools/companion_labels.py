@@ -1,4 +1,4 @@
-"""Exact inventory names from Workshop 2854928268, 2534863247 and Steam FU 6.5.8."""
+"""Exact localized variants from Workshop 2854928268, 2534863247 and Steam FU 6.5.8."""
 
 import hashlib
 import json
@@ -92,7 +92,17 @@ STAGE_LABELS = {
 }
 
 
+_texts = json.loads(Path(__file__).with_name('companion_texts.json').read_bytes())
+if hashlib.sha256(json.dumps(_texts, ensure_ascii=False, sort_keys=True,
+                             separators=(',', ':')).encode('utf8')).hexdigest() != 'fb5cccf846703d019d92e96de77b0dc81a7d4fc81914e8de0cc13b8a93a1bb4c':
+    raise ValueError('Companion text revision drift')
+TEXT_ALIASES = {(a, p, en, tr): alias for a, p, en, tr, alias in _texts}
+
+
 def companion_labels(asset, path, source, translation):
+    alias = TEXT_ALIASES.get((asset, path, source, translation))
+    if alias is not None:
+        return (alias,)
     if path == '/shortdescription' and COST_FIELDS.get((asset, path)) == (source, translation):
         return tuple(_costs['aliases'].get(asset, ()))
     entries = [STAGE_LABELS.get((asset, path))]

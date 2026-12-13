@@ -1,4 +1,4 @@
-"""Presentation-only patches for FU's character creator."""
+"""Guarded presentation patches for FU screens."""
 import json
 from pathlib import Path
 
@@ -59,7 +59,31 @@ def creator_layout():
                  'Yemek gerekir. Ölünce eşyaların düşer.')]
 
 
+COCKPIT = 'interface/cockpit/cockpit.config'
+RACIALIZER = 'interface/objectcrafting/fu_racializer/fu_racializer.config'
+ROUTER = 'interface/kheAA/kheAA_router/kheAA_routerGui.config'
+
+
 def layout_batches(asset, patch):
+    if asset == COCKPIT:
+        # Workshop 2854928268 replaces the whole array and drops level six.
+        path = '/objectThreatText/available'
+        original = ['None', 'Moderate', 'Risky', 'Dangerous', 'Extreme', 'Lethal']
+        labels = ['Yok', 'Orta', 'Riskli', 'Tehlikeli', 'Aşırı', 'Ölümcül']
+        if not all(pair(f'{path}/{i}', key, labels[i]) in patch for i, key in enumerate(original)):
+            raise ValueError('Unexpected FU threat labels')
+        return [pair(path, ['Yok <T3', 'Düşük T3', 'Orta T4', 'Tehlikeli T5', 'Ekstrem T6'], labels)]
+    if asset == RACIALIZER:
+        return [pair('/gui/lblCost/position', [112, 38], [108, 38])]
+    if asset == ROUTER:
+        # Leave a margin for the locked caption in both button states.
+        root = '/gui/roundRobinSlotMode/'
+        batch = [{'op': 'test', 'path': root + 'caption', 'value': 'Yuvaya Böl'}]
+        for key in ('base', 'baseImage', 'baseImageChecked'):
+            state = 'Checked' if key == 'baseImageChecked' else ''
+            image = '/interface/kheAA/kheAA_router/slotItemGrey' + state + '.png'
+            batch.extend(pair(root + key, image, image + '?scalenearest=1.14;1'))
+        return [batch]
     if asset == CREATOR:
         return creator_layout()
     if asset not in LABELS:
@@ -87,7 +111,7 @@ def layout_batches(asset, patch):
 
 def strip_layout(asset, operations):
     """Verify the exact presentation suffix before counting catalog fields."""
-    if asset not in LABELS and asset != CREATOR:
+    if asset not in LABELS and asset not in (CREATOR, COCKPIT, RACIALIZER, ROUTER):
         return operations
     suffix = layout_batches(asset, operations)
     if operations[-len(suffix):] != suffix:
