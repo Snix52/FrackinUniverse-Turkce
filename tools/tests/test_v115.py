@@ -41,6 +41,17 @@ class InventoryTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'Quest target name mismatch'):
                 gate.check_gather_items(source, gate.build.parse_jsonc, [dict(row, tr='9 Kablo üret.')])
 
+    def test_known_companion_names_follow_inventory(self):
+        from companion_labels import LABELS
+        from write_build_evidence import verified_patch_fields
+        for asset, (source, translation, alt) in LABELS.items():
+            row = next(r for r in self.rows if r['asset'] == asset and r['pointer'] == '/shortdescription')
+            self.assertEqual((row['en'], row['tr']), (source, translation))
+            patch = gate.build.translation_patch(asset, [row])
+            self.assertEqual(verified_patch_fields(asset + '.patch', patch), 1)
+            self.assertEqual(gate.build.simulate(dict(shortdescription=alt), patch)['shortdescription'], translation)
+            self.assertEqual(gate.build.simulate(dict(shortdescription='Özel'), patch)['shortdescription'], 'Özel')
+
     def test_pinned_inventory(self):
         manifest = gate.read(TOOLS / 'v115_translations.json')
         gate.validate_manifest(manifest, self.catalog)

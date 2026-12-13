@@ -2,9 +2,9 @@
 
 ## v0.115.0 Beta — İmalat, eşyalar ve gemi sistemleri
 
-1.842 dosyada 7.553 yeni metin Türkçeleştirildi. Bunlar arasında makineler, devreler, malzemeler, gemi sistemleri, nesne incelemeleri ve Bilim Karakolu satıcılarındaki eşyalar var.
+1.843 dosyada 7.555 yeni metin Türkçeleştirildi. Bunlar arasında makineler, devreler, malzemeler, gemi sistemleri, nesne incelemeleri ve Bilim Karakolu satıcılarındaki eşyalar var.
 
-Boş Şişe, Bakır Kablo ve mayşe çeşitleri görevlerde tam adlarıyla geçiyor. Temel oyunun Türkçe yamasıyla birlikte kullanıldığında Yağ ile Katran birbirinden ayrılıyor. Silisyum Devre Kartı görevi artık FU tarifindeki malzemeleri ve ilk uygun tezgâhı gösteriyor. Sığır Yemi, Böcek İlacı ve Manyezit adları ilgili görev, araştırma ve telsiz metinlerinde eşleştirildi.
+Boş Şişe, Bakır Kablo ve mayşe çeşitleri görevlerde tam adlarıyla geçiyor. Temel oyunun Türkçe yamasıyla birlikte kullanılan 14 eşya için ad uyumluluğu eklendi. Araştırma puanının adı ve açıklaması Türkçeleştirildi. Silisyum Devre Kartı görevi artık FU tarifindeki malzemeleri ve ilk uygun tezgâhı gösteriyor. Sığır Yemi, Böcek İlacı ve Manyezit adları ilgili görev, araştırma ve telsiz metinlerinde eşleştirildi.
 
 ## v0.114.1 Beta — Karakter oluşturma
 

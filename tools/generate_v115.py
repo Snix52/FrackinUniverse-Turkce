@@ -13,8 +13,8 @@ TOOLS = Path(__file__).resolve().parent
 def validate_manifest(manifest, catalog):
     rows = manifest['translations']
     keys = {(r['asset'], r['pointer']) for r in rows}
-    if (manifest['translation_version'] != '0.115.0-beta' or len(rows) != 7553
-            or len(keys) != 7553 or len({r['asset'] for r in rows}) != 1842
+    if (manifest['translation_version'] != '0.115.0-beta' or len(rows) != 7555
+            or len(keys) != 7555 or len({r['asset'] for r in rows}) != 1843
             or digest(rows) != build.V115_SHA256):
         raise ValueError('v0.115 field or translation drift')
     index = {(r['asset'], r['pointer']): r for r in catalog['translations']}
@@ -55,7 +55,7 @@ def main():
     if targets < 144:
         raise ValueError('Unexpected loss of quest target coverage')
     refs = check_references(catalog['translations'])
-    print(f'v0.115 source gate PASS: 7553 fields, 1842 assets, {refs} references, {targets} quest targets')
+    print(f'v0.115 source gate PASS: 7555 fields, 1843 assets, {refs} references, {targets} quest targets')
 
 
 if __name__ == '__main__':

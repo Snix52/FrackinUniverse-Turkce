@@ -5,6 +5,7 @@ Python 3.11+, yalnızca standart kütüphane.
 Türkçe Unicode zorunludur; ASCII yedek sürüm bilinçli olarak desteklenmez.
 """
 from __future__ import annotations
+from companion_labels import companion_label
 import argparse, copy, hashlib, json, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path, PurePosixPath
@@ -805,9 +806,9 @@ def translation_patch(asset, rows):
         if transfer_category(r['pointer'], r['en']):
             continue
         values=[r['en']]
-        # Workshop 2854928268 translates both Oil and Tar as Katran.
-        if (asset, r['pointer'], r['en'], r['tr']) == ('items/liquids/oil.liqitem', '/shortdescription', 'Oil', 'Yağ'):
-            values.append('Katran')
+        alternate = companion_label(asset, r['pointer'], r['en'], r['tr'])
+        if alternate is not None:
+            values.append(alternate)
         if '\n' in r['en'] and '\r' not in r['en']:
             values.append(r['en'].replace('\n','\r\n'))
         pattern=r.get('qa',{}).get('source_newline_pattern')
@@ -937,12 +938,12 @@ if len(V0652_SHIP_DIALOG_FIELDS) != 23:
     raise ValueError('v0.65.2 ship dialogue field inventory drift')
 
 _V115_MANIFEST = json.loads(Path(__file__).with_name('v115_translations.json').read_text(encoding='utf-8'))
-V115_SHA256 = 'c8d0f15df10a8ae5b0209e21eb14f6f2b6a6fbab405707e0a6ba9660d06599e7'
+V115_SHA256 = 'f11a1eea52e6074a68cd8d92c9fea70087482f37a8bd8577f77fba1989ecc266'
 if hashlib.sha256(json.dumps(_V115_MANIFEST['translations'], ensure_ascii=False, sort_keys=True,
                              separators=(',', ':')).encode('utf8')).hexdigest() != V115_SHA256:
     raise ValueError('v0.115 manifest changed')
 V115_FIELDS = {(r['asset'], r['pointer']) for r in _V115_MANIFEST['translations']}
-if len(V115_FIELDS) != 7553 or len(_V115_MANIFEST['translations']) != len(V115_FIELDS):
+if len(V115_FIELDS) != 7555 or len(_V115_MANIFEST['translations']) != len(V115_FIELDS):
     raise ValueError('v0.115 inventory drift')
 
 

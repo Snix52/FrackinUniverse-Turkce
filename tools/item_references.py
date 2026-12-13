@@ -32,6 +32,8 @@ BOARD = QUEST + 'science/electronics/create_circuitboard.questtemplate'
 OVERRIDES[BOARD, '/text', 'matter assembler'] = 'İmalat Tezgâhı'
 OVERRIDES[BOARD, '/text', 'copper wire'] = 'Bakır Kablo'
 OVERRIDES[QUEST + 'science/physics/create_tritium.questtemplate', '/text', 'power station'] = 'Trityum Çubuğu'
+# This is the command to research other uses for wood, not the currency.
+OVERRIDES[('radiomessages/exploration.radiomessages', '/pickupWood/text', 'research')] = 'Araştır'
 # Corruption here is a biome, not the material with the same English name.
 OVERRIDES[('zb/researchTree/fu_geology.config', '/strings/research/metals_lasombrium/1', 'corruption')] = 'Yozlaşma'
 
