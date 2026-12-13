@@ -362,34 +362,6 @@
       "reason": "Existing documented source correction: {\"allow_number_fix\": true, \"semantic_override\": \"Türkçe hedef, gerçek gatherItem adetini oyuncuya açıkça gösterir.\"}"
     },
     {
-      "asset": "quests/fu_questlines/tutorial/extractor/extractor2.questtemplate",
-      "pointer": "/scriptConfig/turnInDescription",
-      "en": "Gather ^green;Research^reset; from ^orange;Extraction^reset;",
-      "tr": "^orange;Çıkarma^reset; işlemlerinden ^green;5 Araştırma^reset; elde et.",
-      "reason": "Existing documented source correction: {\"allow_number_fix\": true, \"semantic_override\": \"Türkçe hedef, gerçek gatherItem adetini oyuncuya açıkça gösterir.\"}"
-    },
-    {
-      "asset": "quests/fu_questlines/tutorial/extractor/extractor3.questtemplate",
-      "pointer": "/scriptConfig/turnInDescription",
-      "en": "Collect ^green;Research^reset;",
-      "tr": "^green;5 Araştırma^reset; elde et.",
-      "reason": "Existing documented source correction: {\"allow_number_fix\": true, \"semantic_override\": \"Türkçe hedef, gerçek gatherItem adetini oyuncuya açıkça gösterir.\"}"
-    },
-    {
-      "asset": "quests/fu_questlines/tutorial/extractor/extractor4.questtemplate",
-      "pointer": "/scriptConfig/turnInDescription",
-      "en": "Bring the ^green;Tissue Culture^reset; to me at the ^orange;Science Outpost^reset;",
-      "tr": "5 ^green;Araştırmayı^reset; ^orange;Bilim Karakolunda^reset; bana getir.",
-      "reason": "Existing documented source correction: {\"semantic_override\": \"Kaynak Plant Fibre/Tissue Culture anlatımı güncel extraction çıktılarıyla uyuşmuyor; gerçek görev koşulu 5 fuscienceresource. Türkçe hedef, gerçek gatherItem adetini oyuncuya açıkça gösterir.\", \"allow_number_fix\": true}"
-    },
-    {
-      "asset": "quests/fu_questlines/tutorial/extractor/extractor5.questtemplate",
-      "pointer": "/scriptConfig/turnInDescription",
-      "en": "Bring the ^orange;Genetic Material^reset; to me at the ^orange;Science Outpost^reset;",
-      "tr": "5 ^orange;Araştırmayı^reset; ^orange;Bilim Karakolunda^reset; bana getir.",
-      "reason": "Existing documented source correction: {\"semantic_override\": \"Kaynak Meat/Genetic Material anlatımı güncel extraction çıktılarıyla uyuşmuyor; gerçek görev koşulu 5 fuscienceresource. Türkçe hedef, gerçek gatherItem adetini oyuncuya açıkça gösterir.\", \"allow_number_fix\": true}"
-    },
-    {
       "asset": "quests/fu_questlines/tutorial/extractor/extractor6.questtemplate",
       "pointer": "/scriptConfig/turnInDescription",
       "en": "Bring the ^green;Hydrogen^reset; to the purple Thelusian at the ^orange;Science Outpost^reset;",
@@ -467,11 +439,53 @@
       "reason": "Existing documented source correction: {\"allow_number_fix\": true, \"semantic_override\": \"Kaynak metin en az 2 Şerbetçiotu diyor; gerçek gatherItem koşulu 1 hops istiyor.\"}"
     },
     {
+      "asset": "quests/fu_questlines/tutorial/vinj/fuquest_xeno.questtemplate",
+      "pointer": "/text",
+      "en": "So you've built a ^orange;Sprouting Table^reset;? Why are you looking so clueless? It's simple: Toss in a ^orange;Potato Seed^reset; and wait about 60 seconds. You'll get a useful ^green;Gene^reset; for your botany research, or other goods",
+      "tr": "Demek ^orange;Filizlendirme Tezgâhını^reset; yaptın! Ne duruyorsun? İçine bir ^orange;Patates Tohumu^reset; koy. İşlem bitince ^green;Genler^reset; adlı kaynağı al. Botanik araştırmalarında işine yarayacak.",
+      "reason": "xenostation_recipes.config içinde bir potatoseed bir fugeneticmaterial verir. Betik süreyi cihaz ayarlarından hesaplar. Sabit 60 saniye talimatı kaldırıldı."
+    },
+    {
+      "asset": "quests/fu_questlines/tutorial/extractor/extractor1.questtemplate",
+      "pointer": "/text",
+      "en": "So you now have a ^orange;Hand Mill^reset; or ^orange;Extraction Lab^reset;, but aren't sure what to do with it? It's simple, really. Go place it somewhere, and toss a bunch of ^green;logs^reset; in there. 10 should do. Create 10 ^orange;Methanol^reset; with them.",
+      "tr": "^orange;El Değirmenini^reset; ya da ^orange;Çıkarma Laboratuvarını^reset; yerleştir. İçine 20 ^green;Kütük^reset; koy ve 10 ^orange;Metanol^reset; elde et.",
+      "reason": "extractionlab_recipes.config içinde ilk kademede iki logblock bir methanol verir. İki cihaz da ilk kademededir. Görev on methanol istiyor."
+    },
+    {
+      "asset": "quests/fu_questlines/tutorial/extractor/extractor2.questtemplate",
+      "pointer": "/scriptConfig/turnInDescription",
+      "en": "Gather ^green;Research^reset; from ^orange;Extraction^reset;",
+      "tr": "^orange;Araştırma^reset; puanın ^green;en az 5^reset; olsun.",
+      "reason": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez."
+    },
+    {
+      "asset": "quests/fu_questlines/tutorial/extractor/extractor3.questtemplate",
+      "pointer": "/scriptConfig/turnInDescription",
+      "en": "Collect ^green;Research^reset;",
+      "tr": "^green;En az 5 Araştırma puanın olsun.^reset;",
+      "reason": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez."
+    },
+    {
+      "asset": "quests/fu_questlines/tutorial/extractor/extractor4.questtemplate",
+      "pointer": "/scriptConfig/turnInDescription",
+      "en": "Bring the ^green;Tissue Culture^reset; to me at the ^orange;Science Outpost^reset;",
+      "tr": "^green;Araştırma^reset; puanın ^orange;en az 5^reset; olsun.",
+      "reason": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez."
+    },
+    {
+      "asset": "quests/fu_questlines/tutorial/extractor/extractor5.questtemplate",
+      "pointer": "/scriptConfig/turnInDescription",
+      "en": "Bring the ^orange;Genetic Material^reset; to me at the ^orange;Science Outpost^reset;",
+      "tr": "^orange;Araştırma^reset; puanın ^orange;en az 5^reset; olsun.",
+      "reason": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez."
+    },
+    {
       "asset": "quests/fu_questlines/outpost/booze/6beer.questtemplate",
       "pointer": "/text",
       "en": "It's ^blue;beer time^reset;! Go to your ^orange;Fermenter^reset; to make 3 ^green;Beer^reset;. You'll need ^orange;Wort^reset;, ^orange;Hops^reset;, ^orange;Carbon Dioxide^reset;, and ^orange;Yeast Water^reset;, plus an ^orange;Empty Bottle^reset;.",
-      "tr": "^blue;Bira zamanı^reset;! ^orange;Fermentörde^reset; ^green;Buğday Birası^reset; üret. Bunun için ^orange;Şıra^reset;, ^orange;Şerbetçiotu^reset;, ^orange;Karbondioksit^reset;, ^orange;Maya Suyu^reset; ve ^orange;Boş Şişe^reset; gerekiyor.",
-      "reason": "Existing documented source correction: {\"allow_number_fix\": true, \"semantic_override\": \"Kaynak metin 3 bira diyor; gerçek gatherItem koşulu 1 beer istiyor. Beer tarifi tek üretimde 2 verir.\"}"
+      "tr": "^blue;Bira zamanı!^reset; ^orange;Fermentörde^reset; ^green;Buğday Birası^reset; yap. Bir ^orange;Şıra^reset;, bir ^orange;Maya Suyu^reset;, iki ^orange;Şerbetçiotu^reset;, iki ^orange;Karbondioksit^reset; ve iki ^orange;Boş Şişe^reset; kullan.",
+      "reason": "beer.recipe gereğince malzeme sayıları belirtildi."
     }
   ]
 }

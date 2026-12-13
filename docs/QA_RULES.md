@@ -35,3 +35,5 @@ Görev, araştırma, telsiz, üretim ve satış metinlerinde aynı nesnenin enva
 Her derlemede item_references.py, envanterle eşleştirdiği renkli adları Türkçe çekimleriyle denetler. Kaynak kontrolü ayrıca bilinen yanlış yönlendirmelerde hedef kimliklerini ve tarifleri doğrular. İşaretsiz ifadeler, kısaltmalar ve yeni tarifler için elle karşılaştırma ve oyun içi deneme gerekir.
 
 Görev koşullarındaki eşya kimliklerini eşya dosyasındaki adlarla karşılaştır. Temel oyundan gelen adlarda birlikte kullanılan Türkçe yamayı da kontrol et. Gizli hikâye hedeflerinin adını görev metnine ekleme. Her yeni istisnayı ilgili görev ve eşya kimliğiyle sınırla.
+
+Görev teklifinde aranan eşya adını göster. Teslim gereken görevlerde teslim satırı da denetlenir. Tamamlama metnindeki veya devre dışı bir teslim satırındaki ad tek başına yeterli sayılmaz. Otomatik biten görevlerde oyuncuyu teslim için geri çağırma. Tarifin dosya adı yanıltıcı olabilir. Malzeme adedi ve çıktı miktarı için etkin tarife, en erken üretim kademesi için istasyonun filtrelerine bak.

@@ -1338,8 +1338,11 @@
       "asset": "zb/researchTree/fu_agriculture.config",
       "pointer": "/strings/research/crops1/1",
       "en": "^orange;Tier 1^reset;\n\nThough the universe is filled with many strange plants, the Protectorate academy taught you about quite a few. You've learned to start culvtivating these plants for yourself at a ^orange;Greenhouse^reset; which can be made at your ^orange;Machining Table^reset;. You can also (crudely) extract genetic material from plants for use in the creation of more complex plants at a ^cyan;Sprouting Table^reset;, also made at your Machining Table.\n\n^yellow;Tip:^reset; Grow lots of corn! Corn is an incredibly versatile crop, being a source of oil, cattle feed, and the basis of many more complex plants.",
-      "tr": "^orange;Kademe 1^reset;\n\nEvren tuhaf bitkilerle dolu olsa da Protectorate Akademisi sana epey tür öğretti. Artık bu bitkileri ^orange;İmalat Tezgâhında^reset; üretebileceğin bir ^orange;Serada^reset; kendin yetiştirebilirsin. Daha karmaşık bitkiler oluşturmak için gereken genetik materyali de yine İmalat Tezgâhında üretilen ^cyan;Filizlendirme Tezgâhında^reset; bitkilerden ilkel yöntemlerle çıkarabilirsin.\n\n^yellow;İpucu:^reset; Bol bol mısır yetiştir! Mısırdan yağ ve Sığır Yemi elde edebilir, daha karmaşık bitkiler yetiştirebilirsin.",
-      "section": "Tarım"
+      "tr": "^orange;Kademe 1^reset;\n\nEvren tuhaf bitkilerle dolu olsa da Protectorate Akademisi sana epey tür öğretti. Artık bu bitkileri ^orange;İmalat Tezgâhında^reset; üretebileceğin bir ^orange;Serada^reset; kendin yetiştirebilirsin. Daha karmaşık bitkiler yetiştirmek için Genler adlı kaynak gerekir. İmalat Tezgâhında bir ^cyan;Filizlendirme Tezgâhı^reset; üret ve içinde tohum işle.\n\n^yellow;İpucu:^reset; Bol bol mısır yetiştir! El Değirmeninde Mısır öğüterek Yağ ve Sığır Yemi elde edebilirsin.",
+      "section": "Tarım",
+      "qa": {
+        "semantic_override": "Genler ile fugeneticmaterial, Yağ ile liquidoil eşleştirildi."
+      }
     },
     {
       "asset": "zb/researchTree/fu_agriculture.config",
@@ -2480,8 +2483,12 @@
       "asset": "quests/fu_questlines/tutorial/vinj/fuquest_xeno.questtemplate",
       "pointer": "/text",
       "en": "So you've built a ^orange;Sprouting Table^reset;? Why are you looking so clueless? It's simple: Toss in a ^orange;Potato Seed^reset; and wait about 60 seconds. You'll get a useful ^green;Gene^reset; for your botany research, or other goods",
-      "tr": "Demek bir ^orange;Filizlendirme Tezgâhı^reset; yaptın? Neden öyle boş boş bakıyorsun? Basit: İçine bir ^orange;Patates Tohumu^reset; at ve yaklaşık 60 saniye bekle. Botanik araştırmalarında kullanabileceğin bir ^green;Gen^reset; veya başka ürünler elde edersin.",
-      "section": "Tarım görevleri"
+      "tr": "Demek ^orange;Filizlendirme Tezgâhını^reset; yaptın! Ne duruyorsun? İçine bir ^orange;Patates Tohumu^reset; koy. İşlem bitince ^green;Genler^reset; adlı kaynağı al. Botanik araştırmalarında işine yarayacak.",
+      "section": "Tarım görevleri",
+      "qa": {
+        "semantic_override": "xenostation_recipes.config içinde bir potatoseed bir fugeneticmaterial verir. Betik süreyi cihaz ayarlarından hesaplar. Sabit 60 saniye talimatı kaldırıldı.",
+        "allow_number_fix": true
+      }
     },
     {
       "asset": "quests/fu_questlines/tutorial/vinj/fuquest_xeno.questtemplate",
@@ -10048,8 +10055,11 @@
       "asset": "quests/fu_questlines/tutorial/start_basics3.questtemplate",
       "pointer": "/text",
       "en": "Ya ever come across ^orange;Oil^reset;? It's quite rare round these 'ere parts. I hear ye kin get some without much hassle by tossin ^orange;Corn^reset; or ^orange;Bone^reset; in a ^orange;Hand Mill^reset;.",
-      "tr": "Hiç ^orange;Yağ^reset; buldun mu? Buralarda epey nadirdir. Duyduğuma göre ^orange;Mısır^reset; ya da ^orange;Kemik^reset; malzemesini ^orange;El Değirmenine^reset; atarsan pek uğraşmadan elde edebilirsin.",
-      "section": "v0.9 Tutorial Görevleri"
+      "tr": "Buralarda ^orange;Yağ^reset; bulmak zor. En kolayı ^orange;El Değirmeninde^reset; beş ^orange;Mısır^reset; öğütmek. Elinde mısır yoksa ^orange;Kemik^reset; de kullanabilirsin. Bana beş birim Yağ lazım.",
+      "section": "v0.9 Tutorial Görevleri",
+      "qa": {
+        "semantic_override": "El Değirmeninde bir corn bir liquidoil verir. Hedef beş liquidoil."
+      }
     },
     {
       "asset": "quests/fu_questlines/tutorial/start_basics3.questtemplate",
@@ -10168,8 +10178,12 @@
       "asset": "quests/fu_questlines/tutorial/extractor/extractor1.questtemplate",
       "pointer": "/text",
       "en": "So you now have a ^orange;Hand Mill^reset; or ^orange;Extraction Lab^reset;, but aren't sure what to do with it? It's simple, really. Go place it somewhere, and toss a bunch of ^green;logs^reset; in there. 10 should do. Create 10 ^orange;Methanol^reset; with them.",
-      "tr": "Artık bir ^orange;El Değirmenin^reset; veya ^orange;Çıkarma Laboratuvarın^reset; var ama ne yapacağını bilmiyor musun? Aslında basit. Bir yere yerleştir ve içine bir deste ^green;odun^reset; at. 10 tane yeter. Bunlardan 10 ^orange;Metanol^reset; üret.",
-      "section": "v0.9 Tutorial Görevleri"
+      "tr": "^orange;El Değirmenini^reset; ya da ^orange;Çıkarma Laboratuvarını^reset; yerleştir. İçine 20 ^green;Kütük^reset; koy ve 10 ^orange;Metanol^reset; elde et.",
+      "section": "v0.9 Tutorial Görevleri",
+      "qa": {
+        "semantic_override": "extractionlab_recipes.config içinde ilk kademede iki logblock bir methanol verir. İki cihaz da ilk kademededir. Görev on methanol istiyor.",
+        "allow_number_fix": true
+      }
     },
     {
       "asset": "quests/fu_questlines/tutorial/extractor/extractor1.questtemplate",
@@ -10196,25 +10210,31 @@
       "asset": "quests/fu_questlines/tutorial/extractor/extractor2.questtemplate",
       "pointer": "/text",
       "en": "Next, why don't you go and fetch 50 ^green;of nearly any natural tile^reset; and toss it in your extractor. ^orange;Research^reset; should be produced.",
-      "tr": "Şimdi gidip ^green;neredeyse herhangi bir doğal bloktan 50 tane^reset; topla ve çıkarıcına at. Sonuçta ^orange;Araştırma^reset; elde etmelisin.",
-      "section": "v0.9 Tutorial Görevleri"
+      "tr": "Çıkarıcını denemek için ^green;50 doğal blok^reset; işle. Çıktı bloğa göre değişir. Görevi tamamlamak için ^orange;Araştırma^reset; puanın en az beş olmalı. Keşif yaparken puan kazanırsın.",
+      "section": "v0.9 Tutorial Görevleri",
+      "qa": {
+        "semantic_override": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez."
+      }
     },
     {
       "asset": "quests/fu_questlines/tutorial/extractor/extractor2.questtemplate",
       "pointer": "/completionText",
       "en": "I think maybe you're starting to see how this works. Depending on the resource you input, the outcome will vary. ^orange;Research^reset; is common, and can be stockpiled as a currency.",
-      "tr": "Sanırım sistemin nasıl çalıştığını anlamaya başladın. İçeri koyduğun kaynağa göre çıktı değişir. ^orange;Araştırma^reset; sık elde edilir ve para birimi gibi biriktirilebilir.",
-      "section": "v0.9 Tutorial Görevleri"
+      "tr": "Çıkarıcının nasıl çalıştığını anlamaya başladın. İşlediğin malzemeye göre farklı ürünler alırsın. ^orange;Araştırma^reset; puanlarını da biriktirip yeni şeyler öğrenmek için harcayabilirsin.",
+      "section": "v0.9 Tutorial Görevleri",
+      "qa": {
+        "semantic_override": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez."
+      }
     },
     {
       "asset": "quests/fu_questlines/tutorial/extractor/extractor2.questtemplate",
       "pointer": "/scriptConfig/turnInDescription",
       "en": "Gather ^green;Research^reset; from ^orange;Extraction^reset;",
-      "tr": "^orange;Çıkarma^reset; işlemlerinden ^green;5 Araştırma^reset; elde et.",
+      "tr": "^orange;Araştırma^reset; puanın ^green;en az 5^reset; olsun.",
       "section": "v0.9 Tutorial Görevleri",
       "qa": {
         "allow_number_fix": true,
-        "semantic_override": "Türkçe hedef, gerçek gatherItem adetini oyuncuya açıkça gösterir."
+        "semantic_override": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez."
       }
     },
     {
@@ -10228,8 +10248,11 @@
       "asset": "quests/fu_questlines/tutorial/extractor/extractor3.questtemplate",
       "pointer": "/text",
       "en": "If you have spare ^orange;Dirt^reset;...and you certainly will...^green;why not extract it^reset;? You'll get something useful for 50 ^orange;Dirt^reset;.",
-      "tr": "Elinde fazladan ^orange;Toprak^reset; varsa... ki kesin vardır... ^green;neden çıkarıcıda işlemeyesin^reset;? ^orange;50 Toprak^reset; karşılığında işe yarar bir şeyler elde edebilirsin.",
-      "section": "v0.9 Tutorial Görevleri"
+      "tr": "Fazla ^orange;Toprak^reset; mutlaka vardır. Çıkarıcıda ^orange;50 Toprak^reset; işlersen Azot elde edersin. Görev içinse ^green;en az beş Araştırma puanın^reset; olmalı.",
+      "section": "v0.9 Tutorial Görevleri",
+      "qa": {
+        "semantic_override": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez. 50 dirtmaterial bir fu_nitrogen verir."
+      }
     },
     {
       "asset": "quests/fu_questlines/tutorial/extractor/extractor3.questtemplate",
@@ -10242,11 +10265,11 @@
       "asset": "quests/fu_questlines/tutorial/extractor/extractor3.questtemplate",
       "pointer": "/scriptConfig/turnInDescription",
       "en": "Collect ^green;Research^reset;",
-      "tr": "^green;5 Araştırma^reset; elde et.",
+      "tr": "^green;En az 5 Araştırma puanın olsun.^reset;",
       "section": "v0.9 Tutorial Görevleri",
       "qa": {
         "allow_number_fix": true,
-        "semantic_override": "Türkçe hedef, gerçek gatherItem adetini oyuncuya açıkça gösterir."
+        "semantic_override": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez."
       }
     },
     {
@@ -10263,10 +10286,10 @@
       "asset": "quests/fu_questlines/tutorial/extractor/extractor4.questtemplate",
       "pointer": "/text",
       "en": "^orange;Plant Fibre^reset; is plentiful enough that extracting some for a little ^green;tissue culture^reset; won't hurt. Bring me 5.",
-      "tr": "Biraz daha pratik yapalım. Çıkarıcıda ^orange;farklı malzemeleri^reset; işleyerek ^green;Araştırma^reset; elde et. Bana 5 tane getir.",
+      "tr": "Çıkarıcıda ^orange;farklı malzemeler^reset; işlemeyi dene. Bu aşamayı geçmek için en az 5 ^green;Araştırma^reset; puanın olmalı.",
       "section": "v0.9 Tutorial Görevleri",
       "qa": {
-        "semantic_override": "Kaynak Plant Fibre/Tissue Culture anlatımı güncel extraction çıktılarıyla uyuşmuyor; gerçek görev koşulu 5 fuscienceresource."
+        "semantic_override": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez."
       }
     },
     {
@@ -10283,10 +10306,10 @@
       "asset": "quests/fu_questlines/tutorial/extractor/extractor4.questtemplate",
       "pointer": "/scriptConfig/turnInDescription",
       "en": "Bring the ^green;Tissue Culture^reset; to me at the ^orange;Science Outpost^reset;",
-      "tr": "5 ^green;Araştırmayı^reset; ^orange;Bilim Karakolunda^reset; bana getir.",
+      "tr": "^green;Araştırma^reset; puanın ^orange;en az 5^reset; olsun.",
       "section": "v0.9 Tutorial Görevleri",
       "qa": {
-        "semantic_override": "Kaynak Plant Fibre/Tissue Culture anlatımı güncel extraction çıktılarıyla uyuşmuyor; gerçek görev koşulu 5 fuscienceresource. Türkçe hedef, gerçek gatherItem adetini oyuncuya açıkça gösterir.",
+        "semantic_override": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez.",
         "allow_number_fix": true
       }
     },
@@ -10304,10 +10327,10 @@
       "asset": "quests/fu_questlines/tutorial/extractor/extractor5.questtemplate",
       "pointer": "/text",
       "en": "^green;Meat^reset; is both delicious and useful. Extract some ^green;meat^reset; and bring me 5 of the results.",
-      "tr": "Son bir kez daha ^green;çıkarma işlemi^reset; yapalım. 5 ^green;Araştırma^reset; daha elde edip bana getir.",
+      "tr": "Son bir deneme! ^green;Çıkarıcıda^reset; bu kez et işlemeyi dene. Görev için en az 5 ^green;Araştırma^reset; puanın olmalı.",
       "section": "v0.9 Tutorial Görevleri",
       "qa": {
-        "semantic_override": "Kaynak Meat/Genetic Material anlatımı güncel extraction çıktılarıyla uyuşmuyor; gerçek görev koşulu 5 fuscienceresource."
+        "semantic_override": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez."
       }
     },
     {
@@ -10324,10 +10347,10 @@
       "asset": "quests/fu_questlines/tutorial/extractor/extractor5.questtemplate",
       "pointer": "/scriptConfig/turnInDescription",
       "en": "Bring the ^orange;Genetic Material^reset; to me at the ^orange;Science Outpost^reset;",
-      "tr": "5 ^orange;Araştırmayı^reset; ^orange;Bilim Karakolunda^reset; bana getir.",
+      "tr": "^orange;Araştırma^reset; puanın ^orange;en az 5^reset; olsun.",
       "section": "v0.9 Tutorial Görevleri",
       "qa": {
-        "semantic_override": "Kaynak Meat/Genetic Material anlatımı güncel extraction çıktılarıyla uyuşmuyor; gerçek görev koşulu 5 fuscienceresource. Türkçe hedef, gerçek gatherItem adetini oyuncuya açıkça gösterir.",
+        "semantic_override": "Görev koşulu 5 fuscienceresource bakiyesidir. main.lua otomatik tamamlar. gather.lua para birimi için bakiyeyi kontrol eder. Toprak ve sıradan doğal bloklar Araştırma üretmez.",
         "allow_number_fix": true
       }
     },
@@ -10342,8 +10365,11 @@
       "asset": "quests/fu_questlines/tutorial/extractor/extractor6.questtemplate",
       "pointer": "/text",
       "en": "^orange;Water^reset; is never in short supply. If you have upgraded your ^orange;Matter Manipulator^reset; to pick up liquids...^green;extract some^reset;, ^yellow;come to the Science Outpost^reset; and bring me 5 ^orange;Hydrogen^reset; if you don't mind?",
-      "tr": "^orange;Su^reset; bulmak genellikle sorun değildir. ^orange;Madde Manipülatörünü^reset; sıvıları toplayacak şekilde yükselttiysen biraz suyu ^green;çıkarıcıda işle^reset;. Sonra ^yellow;Bilim Karakoluna gel^reset; ve bana 5 ^orange;Hidrojen^reset; getirir misin?",
-      "section": "v0.9 Tutorial Görevleri"
+      "tr": "^orange;Madde Manipülatörünü^reset; sıvı toplayacak şekilde yükselttiysen otuz birim ^orange;Su^reset; topla. Suyu ^green;El Değirmeninde işle^reset;. Sonra ^yellow;Bilim Karakoluna gel^reset; ve bana 5 ^orange;Hidrojen^reset; getir.",
+      "section": "v0.9 Tutorial Görevleri",
+      "qa": {
+        "semantic_override": "İlk kademede on liquidwater iki fu_hydrogen verir. Beş Hidrojen için üç parti gerekir. Bu görevde teslim zorunludur."
+      }
     },
     {
       "asset": "quests/fu_questlines/tutorial/extractor/extractor6.questtemplate",
@@ -10571,8 +10597,11 @@
       "asset": "quests/fu_questlines/tutorial/vinj/fuquest_extractor.questtemplate",
       "pointer": "/completionText",
       "en": "You can also place food, seeds, meats and numerous other goods into extractors. ^green;Try everything you can^reset;. You never know what you'll discover! Upgrading to an ^orange;Extraction Lab^reset; will allow you to work ^green;much^reset; faster.",
-      "tr": "Çıkarıcılara yiyecek, tohum, et ve daha birçok şeyi de koyabilirsin. ^green;Elindeki her şeyi dene^reset;. Ne bulacağını bilemezsin! ^orange;Çıkarma Laboratuvarına^reset; yükseltmek işlemleri ^green;çok^reset; hızlandırır.",
-      "section": "v0.9 Tutorial Görevleri"
+      "tr": "Çıkarıcıda yiyecek, tohum, et ve daha pek çok şeyi işleyebilirsin. ^green;Elindekileri dene^reset;, bakalım ne çıkacak! Daha hızlı çalışmak istersen Elektronik Merkezinde bir ^orange;Çıkarma Laboratuvarı^reset; üret. İşler ^green;çok^reset; hızlanır.",
+      "section": "v0.9 Tutorial Görevleri",
+      "qa": {
+        "semantic_override": "Tarifteki powerstation1 filtresi ilk kademedeki Elektronik Merkezinde bulunur. El Değirmeninde yükseltme seçeneği yok."
+      }
     },
     {
       "asset": "quests/fu_questlines/tutorial/vinj/fuquest_powergeneration1.questtemplate",
@@ -11162,8 +11191,11 @@
       "asset": "quests/fu_questlines/science/chemistry/create_icecrystal.questtemplate",
       "pointer": "/text",
       "en": "I've heard of ^orange;Ice Crystals^reset; before, but I have yet to actually see one. Can you bring me one? I have no idea where they even come from!",
-      "tr": "Daha önce ^orange;Buz Kristallerini^reset; duydum ama bugüne kadar hiç görmedim. Bana bir tane getirebilir misin? Nereden çıktıkları hakkında hiçbir fikrim yok!",
-      "section": "v0.10 Science - Chemistry"
+      "tr": "^orange;Buz Kristali^reset; diye bir şey duydum ama hiç görmedim. Bir tane bulabilir misin? Nerede bulunur, hiç fikrim yok!",
+      "section": "v0.10 Science - Chemistry",
+      "qa": {
+        "semantic_override": "FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
+      }
     },
     {
       "asset": "quests/fu_questlines/science/chemistry/create_icecrystal.questtemplate",
@@ -11190,8 +11222,11 @@
       "asset": "quests/fu_questlines/science/chemistry/create_iodine.questtemplate",
       "pointer": "/text",
       "en": "You'll need to find some ^orange;Caliche Stone^reset; if you want to get ^orange;Iodine^reset;. Throw batches of ^orange;Caliche Stone^reset; into your ^green;extraction lab^reset; and bring me some! You'll find them in ^orange;Desert^reset; biomes.",
-      "tr": "Biraz ^orange;Kaliş Taşı^reset; bulman gerek; ^orange;İyot^reset; elde etmenin yolu bu. ^orange;Kaliş Taşını^reset; gruplar hâlinde ^green;Çıkarma Laboratuvarına^reset; atıp bana biraz İyot getir! Kaliş Taşını ^orange;Çöl^reset; biyomlarında bulabilirsin.",
-      "section": "v0.10 Science - Chemistry"
+      "tr": "^orange;Çöl^reset; biyomunda ^orange;Kaliş Taşı^reset; ara. ^green;Çıkarma Laboratuvarında^reset; altı ^orange;Kaliş Taşı^reset; işleyerek ^orange;İyot^reset; elde et. Bir tanesi yeter.",
+      "section": "v0.10 Science - Chemistry",
+      "qa": {
+        "semantic_override": "FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter. extractionlab_recipes.config içinde altı calichewall bir iodine verir."
+      }
     },
     {
       "asset": "quests/fu_questlines/science/chemistry/create_iodine.questtemplate",
@@ -11274,11 +11309,12 @@
       "asset": "quests/fu_questlines/science/chemistry/create_plastic.questtemplate",
       "pointer": "/text",
       "en": "If you're going to make it as a scientist, you are going to need ^orange;Advanced Plastic^reset;. Find some ^orange;Oil^reset; from a ^green;Desert^reset; or from ^orange;Bonemeal^reset; and then head to your ^orange;Bio Lab^reset;. Bring me back one single piece!",
-      "tr": "İyi bir bilim insanı olacaksan ^orange;Gelişmiş Plastik^reset; şart. ^green;Çöl^reset; biyomlarında ^orange;Yağ^reset; bulabilir, ^orange;Kemik Ununu^reset; santrifüjde işleyerek de Yağ elde edebilirsin. Ardından ^orange;Kimya Laboratuvarında^reset; Gelişmiş Plastik üret ve bana bir parça getir!",
+      "tr": "İyi bir bilim insanı olacaksan ^orange;Gelişmiş Plastik^reset; şart. ^green;Çöl^reset; biyomlarında ^orange;Yağ^reset; bulabilir, ^orange;Kemik Ununu^reset; santrifüjde işleyerek de Yağ elde edebilirsin. Ardından ^orange;Kimya Laboratuvarında^reset; bir parça Gelişmiş Plastik üret!",
       "section": "v0.10 Science - Chemistry",
       "qa": {
         "source_correction": true,
-        "reason": "Kaynak 'Bio Lab' diyor; pinned FU 6.5.8 plastic recipes ff_plastic'i chemlab2/Kimya Laboratuvarında üretir. Bonemeal ise santrifüjde yağ verebilir."
+        "reason": "Kaynak 'Bio Lab' diyor; pinned FU 6.5.8 plastic recipes ff_plastic'i chemlab2/Kimya Laboratuvarında üretir. Bonemeal ise santrifüjde yağ verebilir.",
+        "semantic_override": "FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
       }
     },
     {
@@ -11507,8 +11543,11 @@
       "asset": "quests/fu_questlines/science/electronics/create_centrifuge.questtemplate",
       "pointer": "/text",
       "en": "If you want to advance your lab, you are going to want ^orange;Lab Centrifuge^reset;. Without one, you can't get ^green;an advanced centrifuge^reset; to produce high-end fissionable materials. Make a ^orange;Lab Centrifuge^reset; in a ^orange;Power Station^reset; and bring it to me.",
-      "tr": "Laboratuvarını geliştireceksen bir ^orange;Laboratuvar Santrifüjüne^reset; ihtiyacın olacak. O olmadan ^green;gelişmiş bir santrifüje^reset; geçemez ve üst düzey bölünebilir malzemeler üretemezsin. ^orange;Güç İstasyonunda^reset; bir ^orange;Laboratuvar Santrifüjü^reset; üret ve bana getir.",
-      "section": "v0.10 Science - Electronics"
+      "tr": "Laboratuvarını geliştireceksen bir ^orange;Laboratuvar Santrifüjüne^reset; ihtiyacın olacak. O olmadan ^green;gelişmiş bir santrifüje^reset; geçemez ve üst düzey bölünebilir malzemeler üretemezsin. ^orange;Güç İstasyonunda^reset; bir ^orange;Laboratuvar Santrifüjü^reset; üret.",
+      "section": "v0.10 Science - Electronics",
+      "qa": {
+        "semantic_override": "FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
+      }
     },
     {
       "asset": "quests/fu_questlines/science/electronics/create_centrifuge.questtemplate",
@@ -11571,8 +11610,11 @@
       "asset": "quests/fu_questlines/science/electronics/create_powdersifter.questtemplate",
       "pointer": "/text",
       "en": "I've heard of ^orange;Powder Sifters^reset; before but have never seen one in action. Build one in a ^orange;Power Station^reset; and bring it to me, and maybe I'll help you out.",
-      "tr": "^orange;Toz Eleği^reset; diye bir şey duydum ama çalışırken hiç görmedim. ^orange;Güç İstasyonunda^reset; bir tane üretip bana getir; belki ben de sana yardım ederim.",
-      "section": "v0.10 Science - Electronics"
+      "tr": "^orange;Toz Eleği^reset; diye bir şey duydum ama hiç çalışırken görmedim. ^orange;Güç İstasyonunda^reset; bir tane üretirsen belki ben de sana yardım edebilirim.",
+      "section": "v0.10 Science - Electronics",
+      "qa": {
+        "semantic_override": "FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
+      }
     },
     {
       "asset": "quests/fu_questlines/science/electronics/create_powdersifter.questtemplate",
@@ -11599,8 +11641,11 @@
       "asset": "quests/fu_questlines/science/electronics/create_solarpanel.questtemplate",
       "pointer": "/text",
       "en": "Powered stations are a ^green;huge productivity booster^reset;. To start with, you'll need a ^orange;Solar Panel^reset; to produce energy. Build one on a ^orange;Power Station^reset;.",
-      "tr": "Elektrikle çalışan istasyonlar ^green;üretkenliği ciddi biçimde artırır^reset;. Başlangıç için enerji üretecek bir ^orange;Güneş Paneline^reset; ihtiyacın var. ^orange;Güç İstasyonunda^reset; bir tane üret.",
-      "section": "v0.10 Science - Electronics"
+      "tr": "Elektrikle çalışan istasyonlar ^green;üretkenliği epey artırır^reset;. İlk işin enerji sağlamak. ^orange;Elektronik Merkezinde^reset; bir ^orange;Güneş Paneli^reset; üret.",
+      "section": "v0.10 Science - Electronics",
+      "qa": {
+        "semantic_override": "Tarifteki powerstation1 filtresi ilk kademedeki Elektronik Merkezinde bulunur. recipes/powerstation/power/isn_solarpanel.recipe"
+      }
     },
     {
       "asset": "quests/fu_questlines/science/electronics/create_solarpanel.questtemplate",
@@ -11648,8 +11693,11 @@
       "asset": "quests/fu_questlines/science/electronics/create_watcher.questtemplate",
       "pointer": "/text",
       "en": "Powered stations are a ^green;huge productivity booster^reset;. With a ^orange;Watcher^reset; they are even more versatile! Try crafting a ^orange;Watcher^reset; in your ^orange;Power Station^reset; and bring it to me.",
-      "tr": "Elektrikle çalışan istasyonlar ^green;üretkenliği ciddi biçimde artırır^reset;. Bir ^orange;Gözcü^reset; ile çok daha kullanışlı hâle gelirler! ^orange;Güç İstasyonunda^reset; bir ^orange;Gözcü^reset; üretip bana getir.",
-      "section": "v0.10 Science - Electronics"
+      "tr": "Elektrikle çalışan istasyonlar ^green;üretkenliği epey artırır^reset;. Bir ^orange;Gözcü^reset; ile daha da kullanışlı olurlar. ^orange;Elektronik Merkezinde^reset; bir ^orange;Gözcü^reset; üret.",
+      "section": "v0.10 Science - Electronics",
+      "qa": {
+        "semantic_override": "Tarifteki powerstation1 filtresi ilk kademedeki Elektronik Merkezinde bulunur. recipes/powerstation/tool/fu_watcher.recipe FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
+      }
     },
     {
       "asset": "quests/fu_questlines/science/electronics/create_watcher.questtemplate",
@@ -11755,11 +11803,12 @@
       "asset": "quests/fu_questlines/science/genetics/create_miraclegrass.questtemplate",
       "pointer": "/text",
       "en": "I am in need of 3 ^orange;Miracle Grass^reset; seeds to try a new regeneration experiment. You'll find them at your ^orange;Gene Design Lab^reset;. Can you fetch me some?",
-      "tr": "Yeni bir yenilenme deneyi için 3 ^orange;Mucize Otu Tohumuna^reset; ihtiyacım var. Bunları ^orange;Serada^reset; üretebilirsin. Bana getirir misin?",
+      "tr": "Yeni bir deneyde yenilenmeyi inceleyeceğim. ^orange;Serada^reset; 3 ^orange;Mucize Otu Tohumu^reset; üretebilir misin?",
       "section": "v0.10 Science - Genetics",
       "qa": {
         "source_correction": true,
-        "reason": "Pinned miraclegrassseed tarifi designlab1 grubunda; Sera yeterli. Kaynak gereksiz yere Gene Design Lab istiyor."
+        "reason": "Pinned miraclegrassseed tarifi designlab1 grubunda; Sera yeterli. Kaynak gereksiz yere Gene Design Lab istiyor.",
+        "semantic_override": "FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
       }
     },
     {
@@ -12185,8 +12234,11 @@
       "asset": "quests/fu_questlines/science/mechanical/create_extractor.questtemplate",
       "pointer": "/text",
       "en": "Any self-respecting scientist has an ^orange;Extraction Lab^reset;. It's like sorcery! Stuff goes in, better stuff comes out! Make one in your ^orange;Auto-Assembler^reset;.",
-      "tr": "Kendine saygısı olan her bilim insanının bir ^orange;Çıkarma Laboratuvarı^reset; vardır. Neredeyse sihir gibi: bir şey girer, daha iyisi çıkar! ^orange;Otomatik Birleştiricide^reset; bir tane üret.",
-      "section": "v0.10 Science - Mechanical"
+      "tr": "Her bilim insanının bir ^orange;Çıkarma Laboratuvarı^reset; olmalı. Sihir gibi bir şey! İçine bir şey koyuyorsun, daha iyisi çıkıyor. ^orange;Elektronik Merkezinde^reset; bir tane üret.",
+      "section": "v0.10 Science - Mechanical",
+      "qa": {
+        "semantic_override": "Tarifteki powerstation1 filtresi ilk kademedeki Elektronik Merkezinde bulunur. recipes/prototyper/labs/extractors/extractionlab.recipe"
+      }
     },
     {
       "asset": "quests/fu_questlines/science/mechanical/create_extractor.questtemplate",
@@ -12213,8 +12265,11 @@
       "asset": "quests/fu_questlines/science/mechanical/create_advxeno.questtemplate",
       "pointer": "/text",
       "en": "Can you out-science me? I doubt it. If you think you can, prove it by bringing me a completed ^orange;Advanced Xeno Lab^reset;!",
-      "tr": "Bilimde beni geçebilir misin? Sanmıyorum. Yapabileceğini düşünüyorsan bir ^orange;Gelişmiş Xeno Laboratuvarı^reset; üretip bana getirerek kanıtla!",
-      "section": "v0.10 Science - Mechanical"
+      "tr": "Bilimde beni geçebilir misin? Sanmıyorum. Yapabileceğini düşünüyorsan bir ^orange;Gelişmiş Xeno Laboratuvarı^reset; üreterek kanıtla!",
+      "section": "v0.10 Science - Mechanical",
+      "qa": {
+        "semantic_override": "FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
+      }
     },
     {
       "asset": "quests/fu_questlines/science/mechanical/create_advxeno.questtemplate",
@@ -12241,8 +12296,11 @@
       "asset": "quests/fu_questlines/science/mechanical/create_blastfurnace.questtemplate",
       "pointer": "/text",
       "en": "If you can build a ^orange;Blast Furnace^reset; with a ^orange;Power Station^reset; and bring it here, so I can analyze it, I would prove most grateful and perhaps reward you.",
-      "tr": "^orange;Güç İstasyonunda^reset; bir ^orange;Yüksek Fırın^reset; üretip incelemem için buraya getirirsen çok minnettar kalırım. Belki karşılığını da veririm.",
-      "section": "v0.10 Science - Mechanical"
+      "tr": "^orange;Güç İstasyonunda^reset; bir ^orange;Yüksek Fırın^reset; üretirsen çok sevinirim. Belki emeğinin karşılığını da veririm.",
+      "section": "v0.10 Science - Mechanical",
+      "qa": {
+        "semantic_override": "FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
+      }
     },
     {
       "asset": "quests/fu_questlines/science/mechanical/create_blastfurnace.questtemplate",
@@ -12329,8 +12387,11 @@
       "asset": "quests/fu_questlines/science/mechanical/create_augment.questtemplate",
       "pointer": "/text",
       "en": "You're probably starting to have some issues surviving by now in different biomes. So let's get you building ^green;augments^reset;! Show me an ^orange;Acid Shield^reset; augment made by your own two hands!",
-      "tr": "Farklı biyomlarda hayatta kalmak artık zorlaşıyor olmalı. O zaman ^green;eklentiler^reset; üretmeye başlayalım! Kendi ellerinle bir ^orange;Asit Kalkanı^reset; eklentisi üret ve bana göster.",
-      "section": "v0.10 Science - Mechanical"
+      "tr": "Farklı biyomlarda hayatta kalmak artık zorlaşıyor olmalı. O zaman ^green;eklentiler^reset; üretmeye başlayalım! Kendi ellerinle bir ^orange;Asit Kalkanı^reset; eklentisi üret.",
+      "section": "v0.10 Science - Mechanical",
+      "qa": {
+        "semantic_override": "FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
+      }
     },
     {
       "asset": "quests/fu_questlines/science/mechanical/create_augment.questtemplate",
@@ -12357,11 +12418,12 @@
       "asset": "quests/fu_questlines/science/mechanical/create_blackglass.questtemplate",
       "pointer": "/text",
       "en": "Do you have a ^orange;Blast Furnace^reset; yet? If so, try to smelt ^orange;Obsidian^reset; and bring me the results. I will be most grateful for your assistance.",
-      "tr": "Bir ^orange;Yüksek Fırının^reset; var mı? Varsa içinde ^orange;Obsidiyen^reset; erit ve çıkan Siyah Camı bana getir. Yardımın için minnettar kalırım.",
+      "tr": "Bir ^orange;Yüksek Fırının^reset; var mı? Varsa içinde ^orange;Obsidiyen^reset; erit ve Siyah Cam elde et. Yardımın için minnettar kalırım.",
       "section": "v0.10 Science - Mechanical",
       "qa": {
         "source_clarification": true,
-        "reason": "Quest condition gerçek çıktı itemi blackglass; hedef metinde ad açık yazmıyor."
+        "reason": "Quest condition gerçek çıktı itemi blackglass; hedef metinde ad açık yazmıyor.",
+        "semantic_override": "FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
       }
     },
     {
@@ -12582,11 +12644,12 @@
       "asset": "quests/fu_questlines/science/physics/create_tritium.questtemplate",
       "pointer": "/text",
       "en": "You can generate a lot of power with a ^orange;Fission Reactor^reset; in your lab. Show you can make one using your ^orange;Power Station^reset; and bring me some ^orange;Tritium^reset;.",
-      "tr": "Bir ^orange;Atomik Fırında^reset; ^orange;Trityum Çubuğu^reset; üret ve bana ^orange;bir tane^reset; getir.",
+      "tr": "^orange;Atomik Fırında^reset; ^orange;bir tane^reset; ^orange;Trityum Çubuğu^reset; üret.",
       "section": "v0.10 Science - Physics",
       "qa": {
         "source_correction": true,
-        "reason": "Gerçek quest koşulu yalnız 1 tritium ister; pinned tritium tarifi craftingfurnace3/Atomic Furnace grubundadır. Kaynaktaki Fission Reactor hedefi koşulda yok."
+        "reason": "Gerçek quest koşulu yalnız 1 tritium ister; pinned tritium tarifi craftingfurnace3/Atomic Furnace grubundadır. Kaynaktaki Fission Reactor hedefi koşulda yok.",
+        "semantic_override": "FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
       }
     },
     {
@@ -12726,8 +12789,11 @@
       "asset": "quests/fu_questlines/outpost/booze/2brew_b.questtemplate",
       "pointer": "/text",
       "en": "Next, you'll need to make ^orange;Yeast Water^reset;. Use ^orange;Water^reset; and ^orange;Wheat^reset; in the ^orange;Mashing Tun^reset; to make 3 ^orange;Grain Water^reset;. Use ^orange;Sugar^reset; with the ^orange;Grain Water^reset; in the ^orange;Mashing Tun^reset; to make ^orange;Yeast Water^reset;.",
-      "tr": "Sırada ^orange;Maya Suyu^reset; var. ^orange;Mayşeleme Kazanında^reset; ^orange;Su^reset; ile ^orange;Buğdayı^reset; kullanarak 3 ^orange;Tahıl Suyu^reset; üret. Ardından ^orange;Tahıl Suyunu^reset; ve ^orange;Şekeri^reset; yine ^orange;Mayşeleme Kazanında^reset; kullanarak ^orange;Maya Suyu^reset; üret.",
-      "section": "v0.11 Outpost - İçki"
+      "tr": "Sırada ^orange;Maya Suyu^reset; var. Önce ^orange;Mayşeleme Kazanında^reset; üç ölçü ^orange;Su^reset; ve bir ^orange;Buğday^reset; kullanarak 3 ^orange;Tahıl Suyu^reset; üret. Sonra ^orange;Mayşeleme Kazanında^reset; bir ^orange;Tahıl Suyu^reset; ile bir ^orange;Şekeri^reset; karıştırıp ^orange;Maya Suyu^reset; yap.",
+      "section": "v0.11 Outpost - İçki",
+      "qa": {
+        "semantic_override": "grainwater.recipe ve yeastwater.recipe girdileri ile çıktıları."
+      }
     },
     {
       "asset": "quests/fu_questlines/outpost/booze/2brew_b.questtemplate",
@@ -12747,8 +12813,11 @@
       "asset": "quests/fu_questlines/outpost/booze/2brew_c.questtemplate",
       "pointer": "/text",
       "en": "Use some ^orange;Grapes^reset; and a ^orange;Bottle^reset; in the ^orange;Fruit Press^reset; to make ^orange;Grape Mash^reset;. You'll want two units of it for the wine you'll be making.",
-      "tr": "^orange;Meyve Presinde^reset; biraz ^orange;Üzüm^reset; ve bir ^orange;Boş Şişe^reset; kullanarak ^orange;Üzüm Mayşesi^reset; yap. Görev için bir tane yeterli ama birazdan şarap yaparken iki tane gerekecek.",
-      "section": "v0.11 Outpost - İçki"
+      "tr": "^orange;Meyve Presinde^reset; bir ^orange;Üzüm^reset;, bir ^orange;Kereste^reset; ve bir Su kullanarak ^orange;Üzüm Mayşesi^reset; yap. Bu görev için bir tane yeter. Şarap için iki tane gerekecek.",
+      "section": "v0.11 Outpost - İçki",
+      "qa": {
+        "semantic_override": "grapemash.recipe birer grapes, darkwoodmaterial ve liquidwater ister. Şişe sonraki wartwine tarifinde kullanılır."
+      }
     },
     {
       "asset": "quests/fu_questlines/outpost/booze/2brew_c.questtemplate",
@@ -12821,15 +12890,21 @@
       "asset": "quests/fu_questlines/outpost/booze/4malt.questtemplate",
       "pointer": "/text",
       "en": "Time to use some new stations. First, put one piece of ^orange;Wheat^reset; into the ^orange;Rain Barrel^reset;. Once it's soaked, put it into the ^orange;Sprouting Table^reset;. Then take your sprouted wheat and place it into a ^orange;Campfire^reset;.",
-      "tr": "Şimdi yeni istasyonları kullanalım. Önce bir ^orange;Buğdayı^reset; ^orange;Yağmur Variline^reset; koy. Islanınca ^orange;Filizlendirme Tezgâhına^reset; aktar. Filizlenmiş buğdayı da ^orange;Kamp Ateşinde^reset; kavur.",
-      "section": "v0.11 Outpost - İçki"
+      "tr": "^orange;Yağmur Variline^reset; bir ^orange;Buğday^reset; koy. Çıkan Islatılmış Buğday Tohumunu ^orange;Filizlendirme Tezgâhında^reset; işle. Sonra Filizlenmiş Buğday Tohumunu ^orange;Kamp Ateşinde^reset; kavurup Malt yap.",
+      "section": "v0.11 Outpost - İçki",
+      "qa": {
+        "semantic_override": "soakedwheat, wheatsprout ve malt tariflerinin girdi ve çıktıları."
+      }
     },
     {
       "asset": "quests/fu_questlines/outpost/booze/4malt.questtemplate",
       "pointer": "/completionText",
       "en": "Nice. Note that if you need dark malt, you just need to put back your malt into the ^orange;Furnace^reset; and cook it some more.",
-      "tr": "Güzel. Koyu malt gerekirse maltı tekrar ^orange;Fırına^reset; koyup biraz daha kavurman yeterli.",
-      "section": "v0.11 Outpost - İçki"
+      "tr": "Güzel. Koyu Malt gerekirse Maltı ^orange;Kamp Ateşinde^reset; biraz daha kavurman yeterli.",
+      "section": "v0.11 Outpost - İçki",
+      "qa": {
+        "semantic_override": "darkmalt.recipe yalnızca campfire grubunu kullanır."
+      }
     },
     {
       "asset": "quests/fu_questlines/outpost/booze/4malt.questtemplate",
@@ -12877,11 +12952,11 @@
       "asset": "quests/fu_questlines/outpost/booze/6beer.questtemplate",
       "pointer": "/text",
       "en": "It's ^blue;beer time^reset;! Go to your ^orange;Fermenter^reset; to make 3 ^green;Beer^reset;. You'll need ^orange;Wort^reset;, ^orange;Hops^reset;, ^orange;Carbon Dioxide^reset;, and ^orange;Yeast Water^reset;, plus an ^orange;Empty Bottle^reset;.",
-      "tr": "^blue;Bira zamanı^reset;! ^orange;Fermentörde^reset; ^green;Buğday Birası^reset; üret. Bunun için ^orange;Şıra^reset;, ^orange;Şerbetçiotu^reset;, ^orange;Karbondioksit^reset;, ^orange;Maya Suyu^reset; ve ^orange;Boş Şişe^reset; gerekiyor.",
+      "tr": "^blue;Bira zamanı!^reset; ^orange;Fermentörde^reset; ^green;Buğday Birası^reset; yap. Bir ^orange;Şıra^reset;, bir ^orange;Maya Suyu^reset;, iki ^orange;Şerbetçiotu^reset;, iki ^orange;Karbondioksit^reset; ve iki ^orange;Boş Şişe^reset; kullan.",
       "section": "v0.11 Outpost - İçki",
       "qa": {
         "allow_number_fix": true,
-        "semantic_override": "Kaynak metin 3 bira diyor; gerçek gatherItem koşulu 1 beer istiyor. Beer tarifi tek üretimde 2 verir."
+        "semantic_override": "beer.recipe gereğince malzeme sayıları belirtildi."
       }
     },
     {
@@ -12909,8 +12984,11 @@
       "asset": "quests/fu_questlines/outpost/booze/7distill.questtemplate",
       "pointer": "/text",
       "en": "Let's get what we need for our next beverage. Mash some ^green;apples, pears, grapes and peaches^reset;.",
-      "tr": "Sıradaki içki için ^green;Elma Mayşesi, Armut Mayşesi, Üzüm Mayşesi ve Şeftali Mayşesi^reset; hazırla.",
-      "section": "v0.11 Outpost - İçki"
+      "tr": "Meyve Presinde birer ^green;Elma Mayşesi, Armut Mayşesi, Üzüm Mayşesi ve Şeftali Mayşesi^reset; yap. Her meyve için bir Kereste ve bir Su da lazım.",
+      "section": "v0.11 Outpost - İçki",
+      "qa": {
+        "semantic_override": "applemash, pearmash, grapemash ve peachmash tarifleri winepress grubunda."
+      }
     },
     {
       "asset": "quests/fu_questlines/outpost/booze/7distill.questtemplate",
@@ -12937,8 +13015,11 @@
       "asset": "quests/fu_questlines/outpost/booze/8spirits.questtemplate",
       "pointer": "/text",
       "en": "So *hic* with all these mashed fruits we're ready to make some ^green;shpirits^white;. You'll need some ^orange;Yeast Water^reset; and ^orange;Water^reset; too. Bring all to the ^green;distiller^reset; and do yer magic! *hic*",
-      "tr": "Şimdi *hık* bu meyve mayşeleriyle ^green;damıtılmış içki^white; yapmaya hazırız. Biraz ^orange;Maya Suyu^reset; ve ^orange;Su^reset; da lazım. Hepsini ^green;Damıtıcıya^reset; götür, döktür marifetini! *hık*",
-      "section": "v0.11 Outpost - İçki"
+      "tr": "Şimdi *hık* ^green;Damıtılmış İçki^white; yapalım! Dört çeşit meyve mayşesinden birer tane al. Birer ^orange;Maya Suyu^reset;, ^orange;Su^reset;, Şeker ve Boş Şişe ekle. ^green;Damıtıcıda^reset; marifetini göster! *hık*",
+      "section": "v0.11 Outpost - İçki",
+      "qa": {
+        "semantic_override": "spirits.recipe içindeki eksik iki malzeme eklendi."
+      }
     },
     {
       "asset": "quests/fu_questlines/outpost/booze/8spirits.questtemplate",
@@ -12965,8 +13046,11 @@
       "asset": "quests/fu_questlines/outpost/booze/9merrymead.questtemplate",
       "pointer": "/text",
       "en": "I's not able ter *hic* do much ter help. Make ^green;mead^reset;. Hard work. You'll need to find shome ^orange;Pure Honey^reset; and purpare fer a complimicated brewing process. Bring some for me to *hic* taste when you're done!",
-      "tr": "Pek yardımcı olamıyom *hık*. ^green;Meadbee Bal Şarabı^reset; yap. Zor iştir. Biraz ^orange;Saf Bal^reset; bulup karmaşık bir mayalama sürecine hazırlanman gerekecek. Bitirince tadına bakmam için biraz getir! *hık*",
-      "section": "v0.11 Outpost - İçki"
+      "tr": "Pek yardımcı olamıyom *hık*. ^green;Meadbee Bal Şarabı^reset; yap. İçki Kitinde beş ^orange;Saf Bal^reset; ve bir Kereste kullanarak Bal Dolu Kova hazırla. Sonra Fermentörde şarabı mayala. *Hık*",
+      "section": "v0.11 Outpost - İçki",
+      "qa": {
+        "semantic_override": "honeybucket.recipe ve meadbottle.recipe gereğince Saf Bal önce Bal Dolu Kova yapımında kullanılır. FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
+      }
     },
     {
       "asset": "quests/fu_questlines/outpost/booze/9merrymead.questtemplate",
@@ -13455,8 +13539,11 @@
       "asset": "quests/fu_questlines/outpost/bees/7combs.questtemplate",
       "pointer": "/text",
       "en": "Once your bees have been busy a while ^green;collect the combs from your apiary^reset;.",
-      "tr": "Arılar bir süre çalıştıktan sonra ^green;Arılıktaki petekleri topla^reset;.",
-      "section": "v0.12 Outpost - Arıcılık"
+      "tr": "Arılar bir süre çalıştıktan sonra ^green;Arılıktan bir Bal Peteği topla^reset;.",
+      "section": "v0.12 Outpost - Arıcılık",
+      "qa": {
+        "semantic_override": "Görev normalcomb istiyor. Her petek türü kabul edilmiyor."
+      }
     },
     {
       "asset": "quests/fu_questlines/outpost/bees/7combs.questtemplate",
@@ -14493,8 +14580,11 @@
       "asset": "quests/fu_questlines/outpost/kevin_tasks/create_clothingfabricator3e.questtemplate",
       "pointer": "/text",
       "en": "I bet you can't collect more brains than I can! In fact, I ^orange;double-dog-dare^reset; you to collect ^orange;more brains^reset; than I can! Remove ^orange;50 brains^reset; from random life-forms...that's a decent start.",
-      "tr": "Benden daha çok beyin toplayamazsın! Hatta sana ^orange;hodri meydan^reset;: benden ^orange;daha çok beyin^reset; topla bakalım! Rastgele canlılardan ^orange;50 beyin^reset; çıkarmak... iyi bir başlangıç.",
-      "section": "Outpost - Kevin"
+      "tr": "Benden daha çok beyin toplayamazsın! ^orange;Hodri meydan^reset;! Bakalım benden ^orange;daha çok beyin^reset; toplayabilecek misin? Başlangıç için çeşitli canlılardan ^orange;50 Üstün Beyin^reset; topla.",
+      "section": "Outpost - Kevin",
+      "qa": {
+        "semantic_override": "Görev brain kimliğini istiyor. Envanterdeki adı Üstün Beyin."
+      }
     },
     {
       "asset": "quests/fu_questlines/outpost/kevin_tasks/create_clothingfabricator3e.questtemplate",
@@ -14659,8 +14749,11 @@
       "asset": "quests/fu_questlines/outpost/khe_stuff/khe_lantern.questtemplate",
       "pointer": "/text",
       "en": "Hey, you. Mew lantern broke. Sad, sad mew. You found another for mew?",
-      "tr": "Hey, sen. Miyav fener bozuldu. Miyav çok üzgün. Bana yenisini buldun mu?",
-      "section": "Outpost - Khe"
+      "tr": "Hey, sen! Miyav, fenerim bozuldu. Çok üzgünüm, miyav. Bana bir Hayalet Feneri bulup getirir misin?",
+      "section": "Outpost - Khe",
+      "qa": {
+        "semantic_override": "Teslim koşulu lanterror. Fenerin adı görev teklifinde de görünmeli."
+      }
     },
     {
       "asset": "quests/fu_questlines/outpost/khe_stuff/khe_lantern.questtemplate",
@@ -15278,8 +15371,11 @@
       "asset": "quests/fu_questlines/battle/monsters/fuquest_ancientsentry.questtemplate",
       "pointer": "/text",
       "en": "Find and kill an ^orange;Aberrant Sentry^reset; in an ancient ruin.",
-      "tr": "Antik bir harabede ^orange;Bozulmuş Nöbetçi^reset; bulup öldür.",
-      "section": "v0.15 Battle - etkin görevler ve hedefleri"
+      "tr": "Antik bir harabede ^orange;Bozulmuş Nöbetçi^reset; bul. Onu yenip Yadigâr Kalkanını al.",
+      "section": "v0.15 Battle - etkin görevler ve hedefleri",
+      "qa": {
+        "semantic_override": "Toplama koşulunun eşya adı yalnızca devre dışı teslim alanındaydı. FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
+      }
     },
     {
       "asset": "quests/fu_questlines/battle/monsters/fuquest_ancientsentry.questtemplate",
@@ -15310,8 +15406,11 @@
       "asset": "quests/fu_questlines/battle/monsters/fuquest_mamapoptop.questtemplate",
       "pointer": "/text",
       "en": "I've heard that there is a rather large and aggressive beast lurking in the ^green;lush mines^reset;. Perhaps you could take it out for the safety of all?",
-      "tr": "^green;Yemyeşil madenlerde^reset; iri ve saldırgan bir canavarın gizlendiğini duydum. Herkesin güvenliği için onu ortadan kaldırabilir misin?",
-      "section": "v0.15 Battle - etkin görevler ve hedefleri"
+      "tr": "^green;Yemyeşil madenlerde^reset; iri ve saldırgan bir canavarın gizlendiğini duydum. Herkesin güvenliği için onu yenip Anne Poptop Pençesini alabilir misin?",
+      "section": "v0.15 Battle - etkin görevler ve hedefleri",
+      "qa": {
+        "semantic_override": "Toplama koşulunun eşya adı yalnızca devre dışı teslim alanındaydı. FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
+      }
     },
     {
       "asset": "quests/fu_questlines/battle/monsters/fuquest_mamapoptop.questtemplate",
@@ -15345,8 +15444,11 @@
       "asset": "quests/fu_questlines/battle/monsters/fuquest_megarachnid.questtemplate",
       "pointer": "/text",
       "en": "If you thought large spiders were a threat, try taking out a ^orange;Megarachnid^reset;...they're the largest spiders in the galaxy. I dare you, in fact! Kill a ^orange;Megarachnid^reset; and you'll get my respect.",
-      "tr": "İri örümcekleri tehdit sanıyorsan bir de ^orange;Megarachnid^reset; avlamayı dene... Onlar galaksideki en büyük örümcekler. Hatta sana meydan okuyorum! Bir ^orange;Megarachnid^reset; öldür de saygımı kazan.",
-      "section": "v0.15 Battle - etkin görevler ve hedefleri"
+      "tr": "İri örümcekleri tehdit sanıyorsan bir de ^orange;Megarachnid^reset; avlamayı dene... Galaksideki en büyük örümcekler onlar! Sana meydan okuyorum. Bir ^orange;Megarachnid^reset; yenip Ağ Atıcıyı al da saygımı kazan.",
+      "section": "v0.15 Battle - etkin görevler ve hedefleri",
+      "qa": {
+        "semantic_override": "Toplama koşulunun eşya adı yalnızca devre dışı teslim alanındaydı. FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
+      }
     },
     {
       "asset": "quests/fu_questlines/battle/monsters/fuquest_megarachnid.questtemplate",
@@ -15377,11 +15479,12 @@
       "asset": "quests/fu_questlines/battle/monsters/fuquest_warbot.questtemplate",
       "pointer": "/text",
       "en": "On ^orange;Cyber Spheres^reset; or ^orange;Wasteland^reset; planets there often walk dangerous battle machines known as ^orange;War Bots^reset;. Take one down, and I'll pay you well.",
-      "tr": "^orange;Siberküre^reset; ya da ^orange;Çorak Dünya^reset; türü gezegenlerde ^orange;Savaş Robotu^reset; denen tehlikeli savaş makinelerine sıkça rastlanır. Birini devirirsen sana iyi ödeme yaparım.",
+      "tr": "^orange;Siberküre^reset; ve ^orange;Çorak Dünya^reset; türü gezegenlerde ^orange;Savaş Robotu^reset; denen tehlikeli makineler dolaşır. Birini devirip Hiper Hedefleme Çipini alırsan sana iyi ödeme yaparım.",
       "section": "v0.15 Battle - etkin görevler ve hedefleri",
       "qa": {
         "retro_terminology_fix": true,
-        "reason": "v0.16 tam görev QA: mevcut LOCKED Cyberspheres -> Siberküreler terimiyle birleştirildi."
+        "reason": "v0.16 tam görev QA: mevcut LOCKED Cyberspheres -> Siberküreler terimiyle birleştirildi.",
+        "semantic_override": "Toplama koşulunun eşya adı yalnızca devre dışı teslim alanındaydı. FU main.lua ve bu görevdeki requireTurnIn=false koşulu gereği hedef envanterdeyken görev kendiliğinden biter."
       }
     },
     {

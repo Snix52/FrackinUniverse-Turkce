@@ -22,7 +22,7 @@ class CorrectionExceptionTests(unittest.TestCase):
 
     def test_existing_corrections_are_exactly_bound(self):
         policy=json.loads((qa.TOOLS/'rules/text_integrity.json').read_text(encoding='utf-8'))
-        for key, count in [('color_exceptions',18),('number_exceptions',20)]:
+        for key, count in [('color_exceptions',18),('number_exceptions',22)]:
             self.assertEqual(len(policy[key]),count)
             for row in policy[key]:
                 with self.subTest(key=key,asset=row['asset'],pointer=row['pointer']):

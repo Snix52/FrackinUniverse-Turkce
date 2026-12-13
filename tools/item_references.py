@@ -18,6 +18,9 @@ DELIVERIES = {
 }
 # Check production steps against the recipe group, not obsolete quest prose.
 RECIPES = {
+    'mechanical/create_extractor': ('auto-assembler', 'Elektronik Merkezi', 'prototyper/labs/extractors/extractionlab', 'powerstation1', 'extractionlab'),
+    'electronics/create_solarpanel': ('power station', 'Elektronik Merkezi', 'powerstation/power/isn_solarpanel', 'powerstation1', 'isn_solarpanel'),
+    'electronics/create_watcher': ('power station', 'Elektronik Merkezi', 'powerstation/tool/fu_watcher', 'powerstation1', 'fu_watcher'),
     'genetics/create_miraclegrass': ('gene design lab', 'Sera', 'designlab/crops2/miraclegrassseed', 'designlab1', 'miraclegrassseed'),
     'genetics/create_ignuschili': ('gene design lab', 'Botanik Laboratuvarı', 'designlab/throwableplants1/ignuschiliseed', 'designlab2', 'ignuschiliseed'),
     'genetics/fuquest_oonforta': ('greenhouse', 'Botanik Laboratuvarı', 'designlab/utilityplants1/oonforta', 'designlab2', 'oonfortaseed'),
@@ -100,6 +103,7 @@ def check_targets(source, parse, rows):
     def load(path):
         return parse((source / path).read_text(encoding='utf-8-sig'))
 
+    check_quest_hints(load, rows)
     expected = {QUEST + 'tutorial/vinj/create_' + name + '.questtemplate': item
                 for name, (item, _) in DELIVERIES.items()}
     expected[BOARD] = 'siliconboard'
@@ -136,11 +140,11 @@ EXTERNAL_NAMES = {
 
 def check_gather_items(source, parse, rows):
     names = dict(EXTERNAL_NAMES)
-    quests = defaultdict(list)
+    quests = defaultdict(dict)
     for row in rows:
         path = row['asset']
         if path.endswith('.questtemplate'):
-            quests[path].append(row['tr'])
+            quests[path][row['pointer']] = row['tr']
         if row['pointer'] != '/shortdescription' or not path.startswith(('items/', 'objects/', 'bees/')):
             continue
         file = source / path
@@ -155,7 +159,16 @@ def check_gather_items(source, parse, rows):
         file = source / path
         if not file.is_file():
             continue
-        config = parse(file.read_text(encoding='utf-8-sig')).get('scriptConfig', {})
+        template = parse(file.read_text(encoding='utf-8-sig'))
+        config = template.get('scriptConfig', {})
+        # A completed quest or a disabled turn-in prompt cannot guide a player.
+        active = [messages.get('/text', '')]
+        if config.get('requireTurnIn'):
+            active.append(messages.get(TURN_IN, ''))
+        elif template.get('script') == '/quests/scripts/main.lua':
+            if re.search(r'\b(?:bana|buraya|karakoluna) (?:getir\w*|göster|götür\w*)\b',
+                         normalize(active[0])):
+                raise ValueError('Manual delivery in an automatic quest: ' + path)
         for condition in config.get('conditions', []):
             if not isinstance(condition, dict) or not condition.get('itemName'):
                 continue
@@ -163,7 +176,67 @@ def check_gather_items(source, parse, rows):
             # The hidden objective in this story quest would reveal the boss.
             if path.endswith('/shoggoth_defeat.questtemplate') and key == 'shoggothflesh':
                 continue
-            if key not in names or not occurs(names[key], normalize(' '.join(messages))):
+            if key not in names or not occurs(names[key], normalize(' '.join(active))):
                 raise ValueError(f'Quest target name mismatch: {path} {key} {names.get(key)}')
             checked += 1
     return checked
+
+
+def check_quest_hints(load, rows):
+    """Check recipe instructions independently of English dialogue and path names."""
+    texts = {(r['asset'], r['pointer']): normalize(r['tr']) for r in rows}
+
+    def hint(quest, required, forbidden=(), field='/text'):
+        path = QUEST + quest + '.questtemplate'
+        text = texts.get((path, field), '')
+        if (not all(occurs(name, text) for name in required)
+                or any(occurs(name, text) for name in forbidden)):
+            raise ValueError('Quest production hint changed: ' + path + field)
+
+    station = 'objects/crafting/powerstation/powerstation.object'
+    first = load(station)['upgradeStages'][0]
+    if ('powerstation1' not in first['interactData']['filter'] or
+            texts.get((station, '/upgradeStages/0/itemSpawnParameters/shortdescription'))
+            != normalize('Elektronik Merkezi')):
+        raise ValueError('Electronics Center tier changed')
+    for path, (_, _, _, group, _) in RECIPES.items():
+        if group == 'powerstation1':
+            hint('science/' + path, ['Elektronik Merkezi'], ['Otomatik Birleştirici'])
+
+    # Both basic machines use the first output column. Ten logs give five methanol.
+    for machine in ('handmill', 'extractionlab'):
+        if load(f'objects/crafting/{machine}/{machine}.object')['fu_stationTechLevel'] != 1:
+            raise ValueError('Extractor tier changed: ' + machine)
+    recipes = load('objects/generic/extractionlab_recipes.config')
+    for material, amount, product, yield_count in (
+            ('logblock', 2, 'methanol', 1), ('liquidwater', 10, 'fu_hydrogen', 2),
+            ('corn', 1, 'liquidoil', 1), ('calichewall', 6, 'iodine', 1),
+            ('dirtmaterial', 50, 'fu_nitrogen', 1)):
+        matches = [r['outputs'].get(product) for r in recipes if r.get('inputs') == {material: amount}]
+        if len(matches) != 1 or not isinstance(matches[0], list) or matches[0][0] != yield_count:
+            raise ValueError('Extraction recipe changed: ' + material)
+    hint('tutorial/extractor/extractor1', ['20 Kütük', '10 Metanol'])
+    for number in range(2, 6):
+        quest = f'tutorial/extractor/extractor{number}'
+        template = load(QUEST + quest + '.questtemplate')
+        config = template['scriptConfig']
+        conditions = config['conditions']
+        if (config.get('requireTurnIn') or len(conditions) != 1 or
+                conditions[0].get('itemName') != 'fuscienceresource' or
+                conditions[0].get('count') != 5 or conditions[0].get('consume')):
+            raise ValueError('Research objective changed: ' + quest)
+        hint(quest, ['Araştırma', 'en az beş' if number < 4 else 'en az 5'])
+
+    for product, group, ingredients in (
+            ('grapemash', 'winepress', dict(grapes=1, darkwoodmaterial=1, liquidwater=1)),
+            ('darkmalt', 'campfire', dict(malt=1)),
+            ('honeybucket', 'boozekit', dict(darkwoodmaterial=1, fu_liquidhoney=5)),
+            ('beer', 'fermenter', dict(wort=1, hops=2, fu_carbondioxide=2, yeastwater=1, bottle=2))):
+        recipe = load('recipes/starbooze/booze/' + product + '.recipe')
+        if (group not in recipe['groups'] or recipe['output']['item'] != product
+                or len(recipe['input']) != len(ingredients)
+                or {i['item']: i['count'] for i in recipe['input']} != ingredients):
+            raise ValueError('Brewing recipe changed: ' + product)
+    hint('outpost/booze/2brew_c', ['Meyve Presi', 'Üzüm', 'Kereste', 'Su'], ['Şişe'])
+    hint('outpost/booze/4malt', ['Kamp Ateşi', 'Koyu Malt'], ['Fırın'], '/completionText')
+    hint('outpost/booze/9merrymead', ['Bal Dolu Kova', 'İçki Kiti', 'Fermentör'])
