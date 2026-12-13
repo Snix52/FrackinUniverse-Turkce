@@ -94,6 +94,26 @@ class InventoryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Placement ingredient mismatch: 90 nocxiumore'):
             check_placer(load, [item, broken])
 
+    def test_router_buttons_match_help_and_guide(self):
+        import qa_integrity as qa
+        router = 'interface/kheAA/kheAA_router/kheAA_routerGui'
+        captions = {r['pointer']: r['tr'] for r in self.rows if r['asset'] == router + '.config'}
+        guide = {r['pointer']: r['tr'] for r in self.rows
+                 if r['asset'] == 'codex/documents/networkguide.codex'}
+        raw = qa.validate_raw(gate.read(TOOLS / 'raw_text_translations.json'),
+                              gate.read(TOOLS / 'rules/text_integrity.json'), qa.validate_format)
+        help_text = [r['tr'] for r in raw if r['asset'] == router + '.lua']
+        for slot in ('invInputSlot', 'invOutputSlot'):
+            button = captions[f'/gui/{slot}/caption']
+            self.assertIn(f'Kırmızı {button} düğmesi', guide['/contentPages/9'])
+        for i in range(1, 6):
+            button = captions[f'/gui/item{i}ButtonInvert/caption']
+            self.assertIn(button, guide['/contentPages/10'])
+            self.assertTrue(any(text.startswith(button + ':') for text in help_text))
+        for slot in ('leaveOneItemMode', 'onlyStackMode', 'roundRobinSlotMode'):
+            button = captions[f'/gui/{slot}/caption']
+            self.assertTrue(any(text.startswith(button + ':') for text in help_text))
+
     def test_pinned_inventory(self):
         manifest = gate.read(TOOLS / 'v115_translations.json')
         gate.validate_manifest(manifest, self.catalog)
