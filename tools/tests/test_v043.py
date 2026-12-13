@@ -47,9 +47,10 @@ class V043Tests(unittest.TestCase):
             self.assertEqual(row["en"].count("\n"),row["tr"].count("\n"),row["asset"]+row["pointer"])
 
     def test_locked_and_contextual_ui_choices(self):
+        # The 54 px Racialiser button needs the shorter action caption.
         expected={
             ("interface/catalystfuelrefinery/refinery.config","/gui/windowtitle/title"):"  Yakıt Rafinerisi",
-            ("interface/objectcrafting/fu_racialiser/fu_racialiser.config","/gui/toggleCrafting/caption"):"Irka Dönüştür",
+            ("interface/objectcrafting/fu_racialiser/fu_racialiser.config","/gui/toggleCrafting/caption"):"Irkı Değiştir",
             ("interface/scripted/fuvehiclerepair/fuvehiclerepairgui.config","/gui/repairButton/caption"):"Onar",
             ("interface/windowconfig/fucorpsewagon.config","/paneLayout/btnCraft/caption"):"Satın Al",
             ("interface/scripted/fu_upgradetable/fu_upgradetable.config","/gui/windowtitle/title"):" Yükseltme Tezgâhı",
