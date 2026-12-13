@@ -5,7 +5,7 @@ Python 3.11+, yalnızca standart kütüphane.
 Türkçe Unicode zorunludur; ASCII yedek sürüm bilinçli olarak desteklenmez.
 """
 from __future__ import annotations
-from companion_labels import companion_label
+from companion_labels import companion_labels
 import argparse, copy, hashlib, json, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path, PurePosixPath
@@ -806,9 +806,7 @@ def translation_patch(asset, rows):
         if transfer_category(r['pointer'], r['en']):
             continue
         values=[r['en']]
-        alternate = companion_label(asset, r['pointer'], r['en'], r['tr'])
-        if alternate is not None:
-            values.append(alternate)
+        values.extend(companion_labels(asset, r['pointer'], r['en'], r['tr']))
         if '\n' in r['en'] and '\r' not in r['en']:
             values.append(r['en'].replace('\n','\r\n'))
         pattern=r.get('qa',{}).get('source_newline_pattern')
@@ -948,6 +946,7 @@ if len(V115_FIELDS) != 7555 or len(_V115_MANIFEST['translations']) != len(V115_F
 
 
 PLACER_INVENTORY = {
+    'items/generic/crafting/plutoniumore.item',
     'items/generic/crafting/durasteelore.item',
     'items/generic/crafting/feroziumore.item',
     'items/generic/crafting/prisiliteore.item',

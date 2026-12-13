@@ -52,6 +52,24 @@ class InventoryTests(unittest.TestCase):
             self.assertEqual(gate.build.simulate(dict(shortdescription=alt), patch)['shortdescription'], translation)
             self.assertEqual(gate.build.simulate(dict(shortdescription='Özel'), patch)['shortdescription'], 'Özel')
 
+    def test_alternate_upgrade_and_inventory_labels_are_field_specific(self):
+        from companion_labels import STAGE_LABELS
+        from write_build_evidence import verified_patch_fields
+        index = {(r['asset'], r['pointer']): r for r in self.rows}
+        for key, (source, label, alternate) in STAGE_LABELS.items():
+            asset, path = key
+            row = index[key]
+            patch = gate.build.translation_patch(asset, [row])
+            self.assertEqual((row['en'], row['tr']), (source, label))
+            self.assertEqual(verified_patch_fields(asset + '.patch', patch), 1)
+            for value in (source, alternate, 'Özel ad'):
+                fixture = {}
+                gate.build.seed(fixture, path, value)
+                result = gate.build.simulate(fixture, patch)
+                self.assertEqual(gate.build.read_at(result, path), value if value == 'Özel ad' else label)
+            with self.assertRaises(ValueError):
+                verified_patch_fields('other.object.patch', patch)
+
     def test_guide_and_bonus_names_follow_inventory(self):
         from item_references import check_guide_names
         check_guide_names(self.rows)

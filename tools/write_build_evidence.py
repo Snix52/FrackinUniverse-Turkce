@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Validate/package the actual build and derive fresh, non-self-referential QA evidence."""
 from __future__ import annotations
-from companion_labels import companion_label
+from companion_labels import companion_labels
 import argparse
 import hashlib
 import json
@@ -146,7 +146,7 @@ def verified_patch_fields(name: str, operations: list) -> int:
             source, translation = batch[0]['value'], batch[1]['value']
             if path in seen:
                 previous_source, previous_translation, variants = seen[path]
-                if (source == companion_label(asset, path, previous_source, previous_translation)
+                if (source in companion_labels(asset, path, previous_source, previous_translation)
                         and translation == previous_translation and source not in variants):
                     variants.add(source)
                     continue

@@ -256,7 +256,6 @@ BASE_NAMES = {
     'solidfuel': 'Kristal Erchius Yakıtı',
     'goldore': 'Altın Cevheri',
     'ironore': 'Demir Cevheri',
-    'plutoniumore': 'Plütonyum Cevheri',
     'silverore': 'Gümüş Cevheri',
     'titaniumore': 'Titanyum Cevheri',
     'tungstenore': 'Tungsten Cevheri',

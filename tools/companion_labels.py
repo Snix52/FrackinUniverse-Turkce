@@ -1,4 +1,4 @@
-"""Exact inventory names from Workshop 2854928268 and Steam FU 6.5.8."""
+"""Exact inventory names from Workshop 2854928268, 2534863247 and Steam FU 6.5.8."""
 
 # Asset -> (upstream name, catalog name, companion localization).
 LABELS = {
@@ -28,8 +28,59 @@ LABELS = {
 }
 
 
-def companion_label(asset, path, source, translation):
-    entry = LABELS.get(asset)
-    if path == '/shortdescription' and entry and entry[:2] == (source, translation):
-        return entry[2]
-    return None
+# Workshop 2534863247 also writes the names of individual upgrade stages.
+STAGE_LABELS = {
+    ('objects/crafting/upgradeablecraftingobjects/craftingwheel/craftingwheel.object', '/shortdescription'):
+        ('^orange;Spinning Wheel^white;', '^orange;Çıkrık^reset;', '^orange;Çıkrık^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/craftingwheel/craftingwheel.object', '/upgradeStages/0/itemSpawnParameters/shortdescription'):
+        ('^orange;Spinning Wheel^white;', '^orange;Çıkrık^reset;', '^orange;Çıkrık^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/craftingwheel/craftingwheel.object', '/upgradeStages/1/itemSpawnParameters/shortdescription'):
+        ('^orange;Sewing Machine^white;', '^orange;Dikiş Makinesi^reset;', '^orange;Dikiş Makinesi^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/craftingfurniture/craftingfurniture.object', '/shortdescription'):
+        ('^orange;Wooden Workbench^white;', '^orange;Ahşap Tezgâh^reset;', '^orange;Ahşap Tezgah^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/craftingfurniture/craftingfurniture.object', '/upgradeStages/0/itemSpawnParameters/shortdescription'):
+        ('^orange;Wooden Workbench^white;', '^orange;Ahşap Tezgâh^reset;', '^orange;Ahşap Tezgah^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/craftingfurniture/craftingfurniture.object', '/upgradeStages/1/itemSpawnParameters/shortdescription'):
+        ('^orange;Industrial Workbench^white;', '^orange;Endüstriyel Tezgâh^reset;', '^orange;Endüstriyel Tezgah^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/inventorstable/inventorstable.object', '/shortdescription'):
+        ("^orange;Inventor's Table^white;", '^orange;Mucit Tezgâhı^reset;', '^orange;Mucidin Masası^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/inventorstable/inventorstable.object', '/upgradeStages/0/itemSpawnParameters/shortdescription'):
+        ("^orange;Inventor's Table^white;", '^orange;Mucit Tezgâhı^reset;', '^orange;Mucidin Masası^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/inventorstable/inventorstable.object', '/upgradeStages/1/itemSpawnParameters/shortdescription'):
+        ("^orange;Engineer's Table^white;", '^orange;Mühendis Tezgâhı^reset;', '^orange;Mühendisin Masası^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/inventorstable/inventorstable.object', '/upgradeStages/2/itemSpawnParameters/shortdescription'):
+        ("^orange;Architect's Table^white;", '^orange;Mimar Tezgâhı^reset;', '^orange;Mimarın Masası^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/craftinganvil/craftinganvil.object', '/shortdescription'):
+        ('^orange;Anvil^white;', '^orange;Örs^reset;', '^orange;Örs^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/craftinganvil/craftinganvil.object', '/upgradeStages/0/itemSpawnParameters/shortdescription'):
+        ('^orange;Anvil^white;', '^orange;Örs^reset;', '^orange;Örs^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/craftinganvil/craftinganvil.object', '/upgradeStages/1/itemSpawnParameters/shortdescription'):
+        ('^orange;Forge^white;', '^orange;Dövme Ocağı^reset;', '^orange;Demirci Ocağı^white;'),
+    ('objects/crafting/upgradeablecraftingobjects/craftinganvil/craftinganvil.object', '/upgradeStages/2/itemSpawnParameters/shortdescription'):
+        ('^orange;Replicator^white;', '^orange;Çoğaltıcı^reset;', '^orange;Çoğaltıcı^white;'),
+    ('items/armors/backitems/breathprotection/breathprotection.back', '/shortdescription'):
+        ('Breathing EPP', "Solunum EPP'si", 'EPP Soluma Modülü'),
+    ('objects/upgrade/techconsole/techconsole.object', '/shortdescription'):
+        ('Tech Console', 'Tech Konsolu', 'Teknoloji Konsolu'),
+    ('items/generic/crafting/siliconboard.item', '/shortdescription'):
+        ('Silicon Board', 'Silisyum Devre Kartı', 'Silikon Levha'),
+    ('items/materials/sand.matitem', '/shortdescription'):
+        ('Loose Silt', 'Gevşek Mil', 'Alüvyon'),
+    ('items/generic/crafting/goldbar.item', '/shortdescription'):
+        ('Gold Bar', 'Altın Külçe', 'Altın Külçesi'),
+    ('items/generic/crafting/moltencore.item', '/shortdescription'):
+        ('Molten Core', 'Erimiş Çekirdek', 'Eriyik Çekirdek'),
+    ('items/generic/crafting/prisiliteore.item', '/shortdescription'):
+        ('Prism Shard', 'Prizma Parçası', 'Prizma Kırığı'),
+    ('items/generic/crafting/biosample.item', '/shortdescription'):
+        ('Bio Sample', 'Biyolojik Örnek', 'Biolojik Numune'),
+    ('items/generic/crafting/plutoniumore.item', '/shortdescription'):
+        ('Plutonium Ore', 'Plütonyum Cevheri', 'Plutonyum Cevheri'),
+}
+
+
+def companion_labels(asset, path, source, translation):
+    entries = [STAGE_LABELS.get((asset, path))]
+    if path == '/shortdescription':
+        entries.append(LABELS.get(asset))
+    return tuple(entry[2] for entry in entries if entry and entry[:2] == (source, translation))
