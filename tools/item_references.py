@@ -104,6 +104,11 @@ def check_targets(source, parse, rows):
         return parse((source / path).read_text(encoding='utf-8-sig'))
 
     check_quest_hints(load, rows)
+    check_placer(load, rows)
+    check_guide_names(rows)
+    geology = load('zb/researchTree/fu_geology.config')['researchTree']['fu_geology']
+    if ['prisiliteore', 1] not in geology['metals_prisilite']['price']:
+        raise ValueError('Prisilite research ingredient changed')
     expected = {QUEST + 'tutorial/vinj/create_' + name + '.questtemplate': item
                 for name, (item, _) in DELIVERIES.items()}
     expected[BOARD] = 'siliconboard'
@@ -240,3 +245,85 @@ def check_quest_hints(load, rows):
     hint('outpost/booze/2brew_c', ['Meyve Presi', 'Üzüm', 'Kereste', 'Su'], ['Şişe'])
     hint('outpost/booze/4malt', ['Kamp Ateşi', 'Koyu Malt'], ['Fırın'], '/completionText')
     hint('outpost/booze/9merrymead', ['Bal Dolu Kova', 'İçki Kiti', 'Fermentör'])
+
+
+PLACER = 'interface/scripted/fu_matmodplacer/fu_matmodplacer.config'
+# Base-game items whose names come from the companion Turkish translation.
+BASE_NAMES = {
+    'aegisaltore': 'Aegisalt Cevheri',
+    'coalore': 'Kömür',
+    'copperore': 'Bakır Cevheri',
+    'solidfuel': 'Kristal Erchius Yakıtı',
+    'goldore': 'Altın Cevheri',
+    'ironore': 'Demir Cevheri',
+    'plutoniumore': 'Plütonyum Cevheri',
+    'silverore': 'Gümüş Cevheri',
+    'titaniumore': 'Titanyum Cevheri',
+    'tungstenore': 'Tungsten Cevheri',
+    'uraniumore': 'Uranyum Cevheri',
+    'bone': 'Kemik',
+}
+# These are inventory IDs, not ore names. The UI search uses the display name.
+SEARCH_NAMES = {
+    'corruptionore': 'Lasombrium Cevheri',
+    'solarishard': 'Lunari Parçası',
+    'magnesiumore': 'Manyezit',
+    'nocxiumore': 'Ham Nocxium',
+    'blooddiamond': 'Plazmik Kristal',
+    'protociteore': 'Protocite',
+    'prisiliteore': 'Prizma Parçası',
+    'moonstoneore': 'Telebrium Kristali',
+}
+
+
+def check_placer(load, rows):
+    index = {(r['asset'], r['pointer']): COLOR.sub('', r['tr']).strip() for r in rows}
+    mods = load(PLACER)['matMods']
+    needed = {mod['fuel'] for mod in mods if 'fuel' in mod}
+    labels = dict(BASE_NAMES)
+    for row in rows:
+        asset, pointer = row['asset'], row['pointer']
+        if pointer != '/shortdescription':
+            continue
+        if asset.startswith(('items/generic/crafting/', 'items/generic/other/', 'objects/gels/')):
+            key = asset.rsplit('/', 1)[-1].split('.')[0]
+            if key in needed:
+                item = None if row.get('qa', {}).get('layered_source') else load(asset)
+                if item is not None and item.get('itemName', item.get('objectName')) != key:
+                    raise ValueError('Placement item ID changed: ' + asset)
+                labels[key] = index[asset, pointer]
+    count = 0
+    for i, mod in enumerate(mods):
+        if 'fuel' not in mod:
+            continue
+        key = mod['fuel']
+        base = f'/matMods/{i}/'
+        text = index.get((PLACER, base + 'description'), '')
+        match = re.search(r'Yerleştirmek için (.+) gerekir\.$', text)
+        if not match or match[1] != labels.get(key):
+            raise ValueError(f'Placement ingredient mismatch: {i} {key} {labels.get(key)}')
+        if key in SEARCH_NAMES and index.get((PLACER, base + 'name')) != SEARCH_NAMES[key]:
+            raise ValueError(f'Placement search label mismatch: {i} {key}')
+        count += 1
+    if count != 61:
+        raise ValueError('Placement source scope changed')
+    return count
+
+
+def check_guide_names(rows):
+    # Keep these unmarked references searchable, including the research price.
+    checks = {
+        ('zb/researchTree/fu_geology.config', '/strings/research/metals_prisilite/1'): 'Prizma Parçası',
+        ('dialog/converse.config', '/converse/apex/radien/7'): 'Aether Donutu',
+        ('codex/documents/networkguide.codex', '/contentPages/9'): 'Sinyal Tekrarlayıcı',
+        ('codex/documents/networkguide.codex', '/contentPages/15'): 'Sinyal Tekrarlayıcı',
+        ('codex/documents/scienceoutpost_kevin.codex', '/contentPages/84'): 'Ekşimiş Süt ve Arılar',
+        ('codex/documents/scienceoutpost_khe.codex', '/contentPages/5'): 'Ekşimiş Süt ve Arılar',
+    }
+    for part in ('head', 'chest', 'legs'):
+        checks['items/armors/tier5/fuwarphunter/fuwarphunter.' + part, '/description'] = 'Madencilik Lazeri'
+    names = {COLOR.sub('', r['tr']).strip() for r in rows if r['pointer'] == '/shortdescription'}
+    texts = {(r['asset'], r['pointer']): r['tr'] for r in rows}
+    for key, label in checks.items():
+        if label not in names or not occurs(label, normalize(texts.get(key, ''))):
+            raise ValueError(f'Guide inventory mismatch: {key} {label}')

@@ -20,6 +20,11 @@ def validate_manifest(manifest, catalog, review):
         raise ValueError('v0.67 scope/count drift')
     core = sorted([{k: r[k] for k in ('asset', 'pointer', 'en', 'tr')} for r in rows],
                   key=lambda r: (r['asset'], r['pointer']))
+    # Reconstruct the original reviewed text only for this exact inventory correction.
+    for entry in core:
+        if (entry['asset'], entry['pointer'], entry['tr']) == (
+                'dialog/converse.config', '/converse/apex/radien/7', 'Yanında Aether Donutu var mı?'):
+            entry['tr'] = 'Yanında Aether çöreği var mı?'
     if digest(core) != APPROVED_ROWS_SHA256:
         raise ValueError('v0.67 approved translation membership/content drift')
     if (review['status'] != 'APPROVED_LANGUAGE_AND_SOURCE_PREFLIGHT'

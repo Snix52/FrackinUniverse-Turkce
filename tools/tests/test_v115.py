@@ -52,6 +52,30 @@ class InventoryTests(unittest.TestCase):
             self.assertEqual(gate.build.simulate(dict(shortdescription=alt), patch)['shortdescription'], translation)
             self.assertEqual(gate.build.simulate(dict(shortdescription='Özel'), patch)['shortdescription'], 'Özel')
 
+    def test_guide_and_bonus_names_follow_inventory(self):
+        from item_references import check_guide_names
+        check_guide_names(self.rows)
+        for term in ('Madencilik Lazeri', 'Prizma Parçası', 'Sinyal Tekrarlayıcı',
+                     'Ekşimiş Süt ve Arılar', 'Aether Donutu'):
+            broken = [dict(r, tr=r['tr'].replace(term, 'Başka')) if r['pointer'] != '/shortdescription'
+                      else r for r in self.rows]
+            with self.subTest(term=term), self.assertRaisesRegex(ValueError, 'Guide inventory mismatch'):
+                check_guide_names(broken)
+
+    def test_placement_checks_the_requirement_after_the_flavour_text(self):
+        from item_references import PLACER, check_placer
+        descriptions = [r for r in self.rows if r['asset'] == PLACER and
+                        r['pointer'] == '/matMods/90/description']
+        self.assertEqual(len(descriptions), 1)
+        mods = [{} for _ in range(130)]
+        mods[90] = {'fuel': 'nocxiumore'}
+        load = lambda asset: {'matMods': mods} if asset == PLACER else {'itemName': 'nocxiumore'}
+        item = dict(asset='items/generic/crafting/nocxiumore.item',
+                    pointer='/shortdescription', tr='Ham Nocxium')
+        broken = dict(descriptions[0], tr='Ham Nocxium. Yerleştirmek için Nocxium Cevheri gerekir.')
+        with self.assertRaisesRegex(ValueError, 'Placement ingredient mismatch: 90 nocxiumore'):
+            check_placer(load, [item, broken])
+
     def test_pinned_inventory(self):
         manifest = gate.read(TOOLS / 'v115_translations.json')
         gate.validate_manifest(manifest, self.catalog)

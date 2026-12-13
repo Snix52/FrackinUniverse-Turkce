@@ -947,7 +947,21 @@ if len(V115_FIELDS) != 7555 or len(_V115_MANIFEST['translations']) != len(V115_F
     raise ValueError('v0.115 inventory drift')
 
 
+PLACER_INVENTORY = {
+    'items/generic/crafting/durasteelore.item',
+    'items/generic/crafting/feroziumore.item',
+    'items/generic/crafting/prisiliteore.item',
+    'items/generic/crafting/solariumore.item',
+    'items/generic/crafting/moonstoneore.item',
+    'items/generic/crafting/triangliumore.item',
+    'items/generic/crafting/violiumore.item',
+    'items/generic/crafting/biosample.item',
+}
+
+
 def allowed(a,p):
+    if p == '/shortdescription' and a in PLACER_INVENTORY:
+        return True
     if (a,p) in V115_FIELDS:
         return True
     if (a,p) in V114_ITEM_FIELDS:
