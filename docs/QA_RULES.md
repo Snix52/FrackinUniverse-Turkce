@@ -27,3 +27,9 @@ Tam test sırası [QA_PIPELINE.md](QA_PIPELINE.md) içinde. Paket, `tools/kaynak
 ## Oyun kontrolü
 
 Yeni metinlerde Türkçe harfleri, taşmaları, görevdeki eşya adlarını, konuşan karakteri, renkleri ve düğmeleri kontrol et. Oynanış denemeleri [test notlarında](LQA_CHECKLIST.md) tutulur.
+
+## Oyuncunun arayacağı adlar
+
+Görev, araştırma, telsiz, üretim ve satış metinlerinde aynı nesnenin envanter adını koru. Önce hedefin kimliğini ve görünen adını doğrula. Üretim ipuçlarında temel tarife FU yamalarını uygula ve istasyonun kademe filtresini kontrol et. Metin uzadığında önce çevresindeki cümleyi kısalt. Aynı İngilizce ad iki farklı nesneyi gösteriyorsa ayrımı kimlikle belgele.
+
+Her derlemede item_references.py, envanterle eşleştirdiği renkli adları Türkçe çekimleriyle denetler. Kaynak kontrolü ayrıca bilinen yanlış yönlendirmelerde hedef kimliklerini ve tarifleri doğrular. İşaretsiz ifadeler, kısaltmalar ve yeni tarifler için elle karşılaştırma ve oyun içi deneme gerekir.

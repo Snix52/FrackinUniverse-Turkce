@@ -5,7 +5,7 @@ Python 3.11+, yalnızca standart kütüphane.
 Türkçe Unicode zorunludur; ASCII yedek sürüm bilinçli olarak desteklenmez.
 """
 from __future__ import annotations
-import argparse, copy, json, re, sys
+import argparse, copy, hashlib, json, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path, PurePosixPath
 from rule_data import rule as load_rule, transfer_category
@@ -933,7 +933,19 @@ V0652_SHIP_DIALOG_FIELDS = {(r['asset'], r['pointer']) for r in _V0652_SHIP_DIAL
 if len(V0652_SHIP_DIALOG_FIELDS) != 23:
     raise ValueError('v0.65.2 ship dialogue field inventory drift')
 
+_V115_MANIFEST = json.loads(Path(__file__).with_name('v115_translations.json').read_text(encoding='utf-8'))
+V115_SHA256 = '6c9b7bfab2132ebec2bfa00204a21924bbf589cea1cdb1ef247f226b8e37b8dc'
+if hashlib.sha256(json.dumps(_V115_MANIFEST['translations'], ensure_ascii=False, sort_keys=True,
+                             separators=(',', ':')).encode('utf8')).hexdigest() != V115_SHA256:
+    raise ValueError('v0.115 manifest changed')
+V115_FIELDS = {(r['asset'], r['pointer']) for r in _V115_MANIFEST['translations']}
+if len(V115_FIELDS) != 7547 or len(_V115_MANIFEST['translations']) != len(V115_FIELDS):
+    raise ValueError('v0.115 inventory drift')
+
+
 def allowed(a,p):
+    if (a,p) in V115_FIELDS:
+        return True
     if (a,p) in V114_ITEM_FIELDS:
         return True
     if (a,p) in V113_FURNITURE_FIELDS:

@@ -1,5 +1,11 @@
 # Sürüm notları
 
+## v0.115.0 Beta — İmalat, eşyalar ve gemi sistemleri
+
+1.851 dosyada 7.547 yeni metin Türkçeleştirildi. Bunlar arasında makineler, devreler, malzemeler, gemi sistemleri, nesne incelemeleri ve Bilim Karakolu satıcılarındaki eşyalar var.
+
+Silisyum Devre Kartı görevi artık FU tarifindeki malzemeleri ve ilk uygun tezgâhı gösteriyor. Sığır Yemi, Böcek İlacı ve Manyezit adları ilgili görev, araştırma ve telsiz metinlerinde eşleştirildi.
+
 ## v0.114.1 Beta — Karakter oluşturma
 
 Karakter oluşturma başlığı ve görünüm seçenekleri Türkçeleştirildi. Giysi kutucuğu yazıdan ayrıldı. Hayatta kalma açıklaması kısaltıldı. Irk özelliklerinin ekran dışına taşmasını önlemek için bilgi kutusu genişletildi ve metinler bölümler hâlinde düzenlendi.

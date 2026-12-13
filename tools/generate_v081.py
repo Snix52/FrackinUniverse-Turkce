@@ -20,6 +20,16 @@ def validate_manifest(manifest, catalog, review):
         raise ValueError('v0.81 scope/count drift')
     core = sorted([{k: r[k] for k in ('asset', 'pointer', 'en', 'tr')} for r in rows],
                   key=lambda r: (r['asset'], r['pointer']))
+    # Verify the exact terminology revision, then recover the previously
+    # reviewed packet and check its original digest without changing it.
+    revision = read(TOOLS.parent / 'docs/reviews/v115-radio-081.json')
+    if digest(core) == revision['rows_sha256'] == 'a714372cfcaf604d9a1f472fe3497fa7f04d15175466ef4c2a4c225c4cc9d472':
+        lookup = {(r['asset'], r['pointer']): r for r in core}
+        for asset, pointer, before, after in revision['changes']:
+            current = lookup[(asset, pointer)]
+            if current['tr'] != after:
+                raise ValueError('Unexpected radio term revision')
+            current['tr'] = before
     if digest(core) != APPROVED_ROWS_SHA256:
         raise ValueError('v0.81 approved translation membership/content drift')
     if (review['status'] != 'APPROVED_LANGUAGE_AND_SOURCE_PREFLIGHT'

@@ -7,6 +7,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from pathlib import Path
 from rule_data import TOOLS, render_terminology
+from item_references import check_references
 from qa_raw import CONTROL, validate_raw, validate_manifest_pin
 
 COLOR = re.compile(r'\^[^;\s]*;')
@@ -190,6 +191,7 @@ def validate_project(rows: list[dict], tools: Path = TOOLS) -> dict:
     tm_policy = json.loads((tools / 'translation_memory_exceptions.json').read_text(encoding='utf-8'))
     term_policy = json.loads((tools / 'locked_terms.json').read_text(encoding='utf-8'))
     terminology = Terminology(term_policy)
+    check_references(rows)
     all_rows = manifest_rows(rows, tools)
     for row in all_rows:
         validate_format(row, format_policy)

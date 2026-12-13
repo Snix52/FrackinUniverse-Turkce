@@ -1414,6 +1414,17 @@ Durumlar: PROPOSED, APPROVED, REVIEW, LOCKED.
 | A restaurant-grade kitchen countertop. The surface is nonstick and easy to clean! | Endüstriyel mutfak | Tam oyuncu metni | Restoran tipi bir mutfak tezgâhı. Yüzeyine yiyecek yapışmaz, temizlemesi de kolaydır! | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
 | Industrial Kitchen Counter | Endüstriyel mutfak | Tam oyuncu metni | Endüstriyel Mutfak Tezgâhı | - | LOCKED | Kaynak dosyalardaki aynı işlev veya nesneyi gösteren tekrarlı oyuncu metni. |
 | Acutaque | Tatlılar | Özel ad | Acutaque | - | LOCKED | FU kaynak bağlamında özgün biçim korunur. |
+| Cattle Feed | v0.115 eşya ve arayüz | Nesne | Sığır Yemi | Hayvan Yemi | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
+| Magnesite | v0.115 eşya ve arayüz | Nesne | Manyezit | Magnezit | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
+| Pesticide | v0.115 eşya ve arayüz | Nesne | Böcek İlacı | Pestisit | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
+| Pesticides | v0.115 eşya ve arayüz | Nesne | Böcek İlacı | Pestisit | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
+| Kirhosi Station Keycard | v0.115 eşya ve arayüz | Nesne | Kirhos İstasyon Kartı | Kirhos Anahtarı | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
+| Charm Necklace | v0.115 eşya ve arayüz | Nesne | Cazibe Kolyesi | - | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
+| Flea Market Special | v0.115 eşya ve arayüz | Nesne | Bit Pazarı Fırsatı | - | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
+| Data Latch | v0.115 eşya ve arayüz | Nesne | Veri Mandalı | - | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
+| FTL Fuel Hatch | v0.115 eşya ve arayüz | Nesne | FTL Yakıt Kapağı | - | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
+| Ship Locker | v0.115 eşya ve arayüz | Nesne | Gemi Dolabı | - | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
+| Tech Station | v0.115 eşya ve arayüz | Nesne | Tech İstasyonu | - | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
 
 ## Kural
 
