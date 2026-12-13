@@ -12,6 +12,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from custom_assets import load_custom_assets
+from character_layout import strip_layout
 from item_tooltips import V114_TOOLTIPS, tooltip_batch
 from rule_data import transfer_category
 
@@ -194,7 +195,7 @@ def verify_package(path: Path, files: dict[str, bytes], stats: dict) -> None:
             continue
         patches += 1
         operations = json.loads(data)
-        fields += verified_patch_fields(name, operations)
+        fields += verified_patch_fields(name, strip_layout(name[:-6], operations))
     if (fields, patches, raw, len(custom)) != (stats['fields'], stats['patch_assets'],
                                                stats['raw_assets'], stats.get('custom_assets', 0)):
         raise ValueError('Build report/package count mismatch')

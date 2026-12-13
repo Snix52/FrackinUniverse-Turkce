@@ -13,6 +13,7 @@ from qa_integrity import validate_project
 from qa_raw import verify_source_blob, validate_manifest_pin
 from write_build_evidence import verify_source, record_validation
 from custom_assets import load_custom_assets
+from character_layout import layout_batches
 from item_tooltips import V114_MANIFEST, V114_TOOLTIPS, tooltip_batch
 
 COLOR=re.compile(r'\^[^;\s]*;')
@@ -1418,7 +1419,7 @@ def main():
                 elif not qa.get('external_base_verified'):
                     raise ValueError('Missing external source provenance: ' + a + row['pointer'])
         if patch:
-            patches[a]=patch
+            patches[a] = patch + layout_batches(a, patch)
 
     # Lua gibi JSON Patch uygulanamayan görünür metinler için kaynak-kilitli ham override.
     raw_assets={};raw_string_count=0

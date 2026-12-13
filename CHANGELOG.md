@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v0.114.1 Beta — Karakter oluşturma
+
+Karakter oluşturma başlığı ve görünüm seçenekleri Türkçeleştirildi. Giysi kutucuğu yazıdan ayrıldı. Hayatta kalma açıklaması kısaltıldı. Irk özelliklerinin ekran dışına taşmasını önlemek için bilgi kutusu genişletildi ve metinler bölümler hâlinde düzenlendi.
+
 ## v0.114.0 Beta — Başlangıç eşyaları ve bilgi kutuları
 
 Şema Denetleyicisi, Codex Günlüğü, Yapışkan Balçık ve Kişisel Tricorder adları ve açıklamaları Türkçeleştirildi. Şema Denetleyicisi sonuçları da Türkçe gösteriyor. Konsol etiketinde eşyanın kategori kimliği korundu.
