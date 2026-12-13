@@ -27,6 +27,12 @@ class CharacterLayoutTests(unittest.TestCase):
                 result = simulate(fixture, extra)
                 rendered = result['charCreationTooltip']['description']
                 self.assertEqual(rendered.replace('  |  ', ' ').split(), row['tr'].split())
+                if asset == 'species/nightar.species':
+                    for variant in extra[-3:-1]:
+                        base = variant[0]['value']
+                        self.assertIn('Increases ^green;Physical Res.', base)
+                        before = dict(charCreationTooltip=dict(description=base))
+                        self.assertEqual(simulate(before, extra)['charCreationTooltip']['description'], rendered)
                 self.assertEqual(result['charGenTextLabels'][8], labels[8])
                 self.assertEqual(len(result['charGenTextLabels']), 10)
                 self.assertEqual(ui.strip_layout(asset, patch + extra), patch)

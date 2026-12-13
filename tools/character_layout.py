@@ -71,6 +71,16 @@ def layout_batches(asset, patch):
         translated = TERMS[label.lower().replace('color', 'colour')]
         result.append(pair('/charGenTextLabels/' + str(i), label, translated))
     text = next(batch[1]['value'] for batch in patch if batch[0]['path'] == DESC)
+    if asset == 'species/nightar.species':
+        # Steam can expose the base description instead of FU's overlay.
+        # Accept only the reviewed alternate sentence and its CRLF form.
+        source = next(batch[0]['value'] for batch in patch if batch[0]['path'] == DESC)
+        original = '^green;Physical Res. +^reset; and ^green;Damage +^reset;'
+        if source.count(original) != 1:
+            raise ValueError('Nightar source variant drift')
+        base = source.replace(original, 'Increases ^green;Physical Res.^reset; and ^green;Damage^reset;')
+        for variant in (base, base.replace('\n', '\r\n')):
+            result.append(pair(DESC, variant, text))
     result.append(pair(DESC, text, compact(text)))
     return result
 
