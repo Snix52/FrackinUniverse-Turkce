@@ -234,7 +234,7 @@ end
 
 function invertButtons(name)
 	if helpMode then
-		widget.setText("filterFunctionsLabel2","Ters Mantık: Yuva, kalıp eşleştirmesinde istisna sayılır.")
+		widget.setText("filterFunctionsLabel2","Tersle: Yuva, kalıp eşleştirmesinde istisna sayılır.")
 		widget.setText("filterFunctionsLabel","")
 		return
 	end
@@ -256,7 +256,7 @@ end
 function roundRobinSlotToggle(name)
 	if helpMode then
 		widget.setText("filterFunctionsLabel2","Yuvaya Böl: Bir yığını aynı depodaki yuvalara böler.")
-		widget.setText("filterFunctionsLabel","^orange;Yığına Ekle ile birlikte kullanılamaz^reset;")
+		widget.setText("filterFunctionsLabel","^orange;Yığınla ile birlikte kullanılamaz^reset;")
 		return
 	end
 	local buttonState = widget.getChecked(buttonNames.slotSplit)
@@ -269,7 +269,7 @@ end
 
 function leaveOneItemToggle(name)
 	if helpMode then
-		widget.setText("filterFunctionsLabel2","Birini Bırak: Açıklamaya gerek yok.")
+		widget.setText("filterFunctionsLabel2","Biri Kalsın: Açıklamaya gerek yok.")
 		widget.setText("filterFunctionsLabel","^orange;Bunun için gerçekten yardıma mı ihtiyacın var?^reset;")
 		return
 	end
@@ -279,7 +279,7 @@ end
 
 function onlyStackToggle(name)
 	if helpMode then
-		widget.setText("filterFunctionsLabel2","Yığına Ekle: Yalnızca mevcut yığınlara eklemeyi dener.")
+		widget.setText("filterFunctionsLabel2","Yığınla: Yalnızca mevcut yığınlara eklemeyi dener.")
 		widget.setText("filterFunctionsLabel","^orange;Yalnızca tek bir eşya ile eşleşir^reset;. ^orange;Yuvaya Böl ile birlikte kullanılamaz^reset;.")
 		return
 	end
