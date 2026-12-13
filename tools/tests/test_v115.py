@@ -43,6 +43,14 @@ class InventoryTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'reference mismatch'):
                     check_references([item, dict(row, tr=wrong)])
 
+    def test_unmarked_research_names_follow_inventory(self):
+        for name in ('Su Kapsülleri', 'Altın Mantarı', 'Enerji Çiçeği', 'Kabarcık Kapsüllerini',
+                     'Enerji Odunu', 'yosunlar'):
+            rows = [dict(r, tr=r['tr'].replace(name, 'Yanlış')) if r['asset'].startswith('zb/researchTree/')
+                    else r for r in self.rows]
+            with self.subTest(name=name), self.assertRaisesRegex(ValueError, 'Research item mismatch'):
+                check_references(rows)
+
     def test_station_and_ingredients_are_required(self):
         row = next(r for r in self.rows if r['asset'] == BOARD and r['pointer'] == '/text')
         for name in ('İmalat Tezgâhı', 'Silisyum', 'Bakır Kablo', 'Silisyum Devre Kartı'):

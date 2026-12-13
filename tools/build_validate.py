@@ -934,12 +934,12 @@ if len(V0652_SHIP_DIALOG_FIELDS) != 23:
     raise ValueError('v0.65.2 ship dialogue field inventory drift')
 
 _V115_MANIFEST = json.loads(Path(__file__).with_name('v115_translations.json').read_text(encoding='utf-8'))
-V115_SHA256 = '6c9b7bfab2132ebec2bfa00204a21924bbf589cea1cdb1ef247f226b8e37b8dc'
+V115_SHA256 = 'c8d0f15df10a8ae5b0209e21eb14f6f2b6a6fbab405707e0a6ba9660d06599e7'
 if hashlib.sha256(json.dumps(_V115_MANIFEST['translations'], ensure_ascii=False, sort_keys=True,
                              separators=(',', ':')).encode('utf8')).hexdigest() != V115_SHA256:
     raise ValueError('v0.115 manifest changed')
 V115_FIELDS = {(r['asset'], r['pointer']) for r in _V115_MANIFEST['translations']}
-if len(V115_FIELDS) != 7547 or len(_V115_MANIFEST['translations']) != len(V115_FIELDS):
+if len(V115_FIELDS) != 7553 or len(_V115_MANIFEST['translations']) != len(V115_FIELDS):
     raise ValueError('v0.115 inventory drift')
 
 

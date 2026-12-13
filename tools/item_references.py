@@ -4,6 +4,8 @@ from collections import defaultdict
 
 COLOR = re.compile(r'\^[^;\n]+;')
 MARKED = re.compile(r'\^(?:orange|green|yellow|cyan|blue|#\w+);([^^\n]+)\^reset;')
+# Also check uncoloured agriculture and construction names in research prose.
+PLANTS = re.compile(r'\b(gold shroom|aquapod|blister pod|energiflower|algae|energy ?wood)s?\b', re.I)
 QUEST = 'quests/fu_questlines/'
 TURN_IN = '/scriptConfig/turnInDescription'
 # These five FU templates all say "Armorworks". Their gatherItem IDs differ.
@@ -69,6 +71,12 @@ def check_references(rows):
         if not r['asset'].startswith(('quests/', 'zb/researchTree/', 'radiomessages/')):
             continue
         tr = normalize(re.sub(r'\b[A-ZÇĞİÖŞÜ]+\b', lambda m: m[0].replace('I', 'ı'), r['tr']))
+        if r['asset'].startswith('zb/researchTree/'):
+            for term in PLANTS.findall(COLOR.sub('', r['en'])):
+                key = normalize(term).replace('energywood', 'energy wood')
+                if not any(occurs(name, tr) for name in names.get(key, ())):
+                    raise ValueError(f"Research item mismatch: {r['asset']}{r['pointer']} {term}")
+                count += 1
         for marked in MARKED.findall(r['en']):
             key = normalize(marked)
             if key not in names:

@@ -68,8 +68,17 @@ class V080Tests(unittest.TestCase):
     def test_locked_full_replies_reject_delivered_regressions(self):
         terms = Terminology(self.policy)
         count = 0
+        revision = read(TOOLS.parent / 'docs/reviews/v115-radio-080.json')
+        changes = {(a, p): (old, new) for a, p, old, new in revision['changes']}
         for correction in self.review['corrections']:
             row = dict(correction['occurrences'][0], en=correction['en'], tr=correction['after'])
+            key = row['asset'], row['pointer']
+            if key in changes:
+                old, new = changes[key]
+                self.assertEqual(row['tr'], old)
+                with self.assertRaisesRegex(ValueError, 'LOCKED'):
+                    terms.validate(row)
+                row['tr'] = new
             terms.validate(row)
             if plain(row['en']) in terms.exact and plain(correction['before']) != plain(correction['after']):
                 with self.assertRaisesRegex(ValueError, 'LOCKED'):

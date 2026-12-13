@@ -22,6 +22,16 @@ def validate_manifest(manifest, catalog, review):
         raise ValueError('v0.113 scope/count drift')
     core = sorted(({k: r[k] for k in ('asset', 'pointer', 'en', 'tr')} for r in rows),
                   key=lambda r: (r['asset'], r['pointer']))
+    # Verify the exact Floran revision, then recover the previously
+    # reviewed packet and check its original digest without changing it.
+    revision = read(TOOLS.parent / 'docs/reviews/v115-floran-113.json')
+    if digest(core) == revision['rows_sha256'] == 'a3cf566ad00f276b0539910f12b50b82a5bda238202a43ee4ec2368f17b2210d':
+        lookup = {(r['asset'], r['pointer']): r for r in core}
+        for asset, pointer, before, after in revision['changes']:
+            current = lookup[(asset, pointer)]
+            if current['tr'] != after:
+                raise ValueError('Unexpected Floran revision')
+            current['tr'] = before
     if digest(core) != ROWS_SHA256 or any('qa' in row for row in rows):
         raise ValueError('v0.113 field or translation drift')
     if (manifest['language_review'] != REVIEW or review['rows_sha256'] != ROWS_SHA256

@@ -2,7 +2,7 @@
 
 ## v0.115.0 Beta — İmalat, eşyalar ve gemi sistemleri
 
-1.851 dosyada 7.547 yeni metin Türkçeleştirildi. Bunlar arasında makineler, devreler, malzemeler, gemi sistemleri, nesne incelemeleri ve Bilim Karakolu satıcılarındaki eşyalar var.
+1.842 dosyada 7.553 yeni metin Türkçeleştirildi. Bunlar arasında makineler, devreler, malzemeler, gemi sistemleri, nesne incelemeleri ve Bilim Karakolu satıcılarındaki eşyalar var.
 
 Silisyum Devre Kartı görevi artık FU tarifindeki malzemeleri ve ilk uygun tezgâhı gösteriyor. Sığır Yemi, Böcek İlacı ve Manyezit adları ilgili görev, araştırma ve telsiz metinlerinde eşleştirildi.
 
