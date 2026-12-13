@@ -257,7 +257,6 @@ BASE_NAMES = {
     'goldore': 'Altın Cevheri',
     'ironore': 'Demir Cevheri',
     'silverore': 'Gümüş Cevheri',
-    'titaniumore': 'Titanyum Cevheri',
     'tungstenore': 'Tungsten Cevheri',
     'uraniumore': 'Uranyum Cevheri',
     'bone': 'Kemik',
