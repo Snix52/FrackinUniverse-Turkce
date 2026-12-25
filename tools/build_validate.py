@@ -989,6 +989,8 @@ def allowed(a,p):
         return True
     if p == '/shortdescription' and a in REQUIREMENT_INVENTORY:
         return True
+    if a == 'objects/generic/fu_craftinfo/fu_craftinfo.object':
+        return p in {'/shortdescription', '/description', '/category', '/ponexDescription'}
     if (a,p) in V117_FIELDS:
         return True
     if (a,p) in V116_FIELDS:
