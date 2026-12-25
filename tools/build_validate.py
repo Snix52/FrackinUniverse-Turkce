@@ -1621,6 +1621,19 @@ def main():
         if args.source_dir and asset != 'player.config.patch' and (args.source_dir / asset).exists():
             raise ValueError('Custom asset collides with pinned FU source: ' + asset)
 
+    from production_cards import encoded, production_patches
+    production = production_patches(Path(__file__).parent)
+    for asset, extension in production.items():
+        if asset[:-6] in patches:
+            patches[asset[:-6]].extend(extension)
+        elif asset in custom_assets:
+            custom_assets[asset] = encoded(json.loads(custom_assets[asset]) + extension)
+        else:
+            custom_assets[asset] = encoded(extension)
+    paths = [a + '.patch' for a in patches] + list(raw_assets) + list(custom_assets)
+    if len(paths) != len({a.casefold() for a in paths}):
+        raise ValueError('Case-insensitive collision in the output tree')
+
     args.output.mkdir(parents=True)
     mod=args.output/'FU_Turkce';mod.mkdir()
     metadata={'name':'FU_Turkce','friendlyName':'FU Türkçe (Beta)',

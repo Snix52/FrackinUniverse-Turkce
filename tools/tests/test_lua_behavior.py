@@ -116,6 +116,27 @@ class LuaBehaviorTests(unittest.TestCase):
             assert(item.tooltipFields.handednessLabel == "custom")
         """)
 
+    def test_equipment_builder_delegates(self):
+        scripts = TOOLS / 'custom_assets/scripts'
+        self.execute((scripts / 'fu_tr_equipment.lua').read_text(encoding='utf8') + """
+            function require() end
+            function build(dir, item, params, level, seed)
+              assert(level == 8 and seed == 42 and dir == "shields")
+              item.tooltipFields = {healthLabel=50, cooldownLabel=0.9}
+              return item, params
+            end
+        """ + (scripts / 'fu_tr_shield.lua').read_text(encoding='utf8') + """
+            local x, y = {rarity="Uncommon"}, {}
+            local a, b = build("shields", x, y, 8, 42)
+            assert(a == x and b == y and a.tooltipFields.rarityLabel == "Sıra Dışı")
+            assert(a.tooltipFields.healthLabel == 50 and a.tooltipFields.cooldownLabel == 0.9)
+            local labels = {altAbilityLabel="Frost Aura", primaryAbilityLabel="other"}
+            local item = {itemName="quietuspistol", tooltipFields=labels}
+            fuTrEquipmentLabels(item, {})
+            assert(labels.handednessLabel == "Tek Elli" and item.twoHanded == nil)
+            assert(labels.altAbilityLabel == "Ayaz Halesi" and labels.primaryAbilityLabel == "other")
+        """)
+
     def test_every_raw_override_is_valid_lua(self):
         files=sorted(MOD.rglob('*.lua'))
         expected={s['asset'] for name in ('raw_text_translations.json','raw_runtime_overrides.json')

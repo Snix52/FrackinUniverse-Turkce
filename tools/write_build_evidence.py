@@ -189,6 +189,15 @@ def verify_package(path: Path, files: dict[str, bytes], stats: dict) -> None:
         raise ValueError('Custom asset missing from package: ' + ', '.join(sorted(missing_custom)))
     categories = 'items/categories.config.patch'
     console = custom.pop(categories, None)
+    from production_cards import encoded, production_patches
+    extensions = production_patches(TOOLS)
+    for name, batches in extensions.items():
+        if name not in files:
+            raise ValueError('Missing crafting translation: ' + name)
+        if name in custom:
+            custom[name] = encoded(json.loads(custom[name]) + batches)
+        elif files[name] == encoded(batches):
+            custom[name] = files[name]
     fields = patches = raw = 0
     for name, data in files.items():
         if name == '_metadata':
@@ -202,6 +211,11 @@ def verify_package(path: Path, files: dict[str, bytes], stats: dict) -> None:
             continue
         patches += 1
         operations = json.loads(data)
+        if name in extensions:
+            batches = extensions[name]
+            if not batches or operations[-len(batches):] != batches:
+                raise ValueError('Changed crafting translation: ' + name)
+            operations = operations[:-len(batches)]
         if name == categories and console is not None:
             suffix = json.loads(console)
             if not suffix or operations[-len(suffix):] != suffix:
