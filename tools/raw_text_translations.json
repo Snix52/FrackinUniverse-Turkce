@@ -1265,6 +1265,1295 @@
           ]
         }
       ]
+    },
+    {
+      "asset": "bees/interface/beeexaminer/beeexaminer.lua",
+      "source_blob_sha": "68c75906437a8a3b7630bbe01a40bb214c3c616c",
+      "replacements": [
+        {
+          "old": "widget.setText(\"status\", statusPromise:result() or \"<^red;MISSING STRING^reset;>\")",
+          "new": "widget.setText(\"status\", statusPromise:result() or \"<^red;METİN EKSİK^reset;>\")",
+          "display_en": "<^red;MISSING STRING^reset;>",
+          "display_tr": "<^red;METİN EKSİK^reset;>",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"status\", \"^red;ERROR\")",
+          "new": "widget.setText(\"status\", \"^red;HATA\")",
+          "display_en": "^red;ERROR",
+          "display_tr": "^red;HATA",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/catalystfuelrefinery/refinery.lua",
+      "source_blob_sha": "48589e4652630485d617fa458f5cd3336e3f5939",
+      "replacements": [
+        {
+          "old": "widget.setText(\"toggleCrafting\", \"Cancel\")",
+          "new": "widget.setText(\"toggleCrafting\", \"İptal\")",
+          "display_en": "Cancel",
+          "display_tr": "İptal",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"toggleCrafting\", \"Refine\")",
+          "new": "widget.setText(\"toggleCrafting\", \"Rafine Et\")",
+          "display_en": "Refine",
+          "display_tr": "Rafine Et",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/games/fossilgame/fossilgame.lua",
+      "source_blob_sha": "a6aa6cbefb4485846cc5f76982a7cb8cc8053974",
+      "replacements": [
+        {
+          "old": "gameCanvas:drawText(\"EXCAVATION\", {position = {230, 197}, width = 88}, 12)",
+          "new": "gameCanvas:drawText(\"KAZI\", {position = {230, 197}, width = 88}, 12)",
+          "display_en": "EXCAVATION",
+          "display_tr": "KAZI",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "gameCanvas:drawText(\"PROGRESS\", {position = {235, 185}, width = 88}, 12)",
+          "new": "gameCanvas:drawText(\"DURUMU\", {position = {235, 185}, width = 88}, 12)",
+          "display_en": "PROGRESS",
+          "display_tr": "DURUMU",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/kheAA/kheAA_toolforge/kheAA_toolforgegui.lua",
+      "source_blob_sha": "23d8a8b8380a2eec1eddc93612fded85debd9ce8",
+      "replacements": [
+        {
+          "old": "widget.setText(\"stat1\", \"10 Points\");",
+          "new": "widget.setText(\"stat1\", \"10 Puan\");",
+          "display_en": "10 Points",
+          "display_tr": "10 Puan",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"stat2\", \"10 HP\");",
+          "new": "widget.setText(\"stat2\", \"10 Can\");",
+          "display_en": "10 HP",
+          "display_tr": "10 Can",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"statName1\", \"Megapoints:\");",
+          "new": "widget.setText(\"statName1\", \"Mega Puan:\");",
+          "display_en": "Megapoints:",
+          "display_tr": "Mega Puan:",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"statName2\", \"Damage:\");",
+          "new": "widget.setText(\"statName2\", \"Hasar:\");",
+          "display_en": "Damage:",
+          "display_tr": "Hasar:",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/mechfuelrefinery/fuelrefinery.lua",
+      "source_blob_sha": "a4b5ce90647ea4fe7344a80d8ad1bbdd3a2ef859",
+      "replacements": [
+        {
+          "old": "widget.setText(\"toggleCrafting\", \"Cancel\")",
+          "new": "widget.setText(\"toggleCrafting\", \"İptal\")",
+          "display_en": "Cancel",
+          "display_tr": "İptal",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"toggleCrafting\", \"Distill\")",
+          "new": "widget.setText(\"toggleCrafting\", \"Damıt\")",
+          "display_en": "Distill",
+          "display_tr": "Damıt",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/mechstats/mechstats.lua",
+      "source_blob_sha": "941bc05cef51548c62a2562d80cfd087aa77df5e",
+      "replacements": [
+        {
+          "old": "widget.setText(\"lblStatus\", \"^red;Unauthorized user\")",
+          "new": "widget.setText(\"lblStatus\", \"^red;Yetkisiz kullanıcı\")",
+          "display_en": "^red;Unauthorized user",
+          "display_tr": "^red;Yetkisiz kullanıcı",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"lblHealth\", string.format(\"Health: %d\", healthMax))",
+          "new": "widget.setText(\"lblHealth\", string.format(\"Can: %d\", healthMax))",
+          "display_en": "Health: %d",
+          "display_tr": "Can: %d",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"lblEnergy\", string.format(\"Fuel: %d\", energyMax))",
+          "new": "widget.setText(\"lblEnergy\", string.format(\"Yakıt: %d\", energyMax))",
+          "display_en": "Fuel: %d",
+          "display_tr": "Yakıt: %d",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"lblDrain\", string.format(\"Fuel usage: %.02f F/s\", energyDrain))",
+          "new": "widget.setText(\"lblDrain\", string.format(\"Tüketim: %.02f F/s\", energyDrain))",
+          "display_en": "Fuel usage: %.02f F/s",
+          "display_tr": "Tüketim: %.02f F/s",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"lblMass\", string.format(\"Mech mass: %.01f t\", mass))",
+          "new": "widget.setText(\"lblMass\", string.format(\"Mech kütlesi: %.01f t\", mass))",
+          "display_en": "Mech mass: %.01f t",
+          "display_tr": "Mech kütlesi: %.01f t",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"lblHealthBonus\", string.format(\"Mass health bonus: %d\", params.parts.body.healthBonus))",
+          "new": "widget.setText(\"lblHealthBonus\", string.format(\"Kütle can bonusu: %d\", params.parts.body.healthBonus))",
+          "display_en": "Mass health bonus: %d",
+          "display_tr": "Kütle can bonusu: %d",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"lblSpeedPenalty\", \"Mass speed penalty: -\" .. speedPenaltyPercent .. \"%\")",
+          "new": "widget.setText(\"lblSpeedPenalty\", \"Kütle hız cezası: -\" .. speedPenaltyPercent .. \"%\")",
+          "display_en": "Mass speed penalty: -",
+          "display_tr": "Kütle hız cezası: -",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"lblEnergyPenalty\", string.format(\"Mass drain penalty: %.02f F/s\", params.parts.body.energyPenalty))",
+          "new": "widget.setText(\"lblEnergyPenalty\", string.format(\"Ek tüketim: %.02f F/s\", params.parts.body.energyPenalty))",
+          "display_en": "Mass drain penalty: %.02f F/s",
+          "display_tr": "Ek tüketim: %.02f F/s",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/objectcrafting/fu_petnamer/fu_petnamer.lua",
+      "source_blob_sha": "bfbd4d7843fb762dff86e8d9ced3caca9dbb67f2",
+      "replacements": [
+        {
+          "old": "widget.setText(\"nameTextbox\", \"Incompatible Mod Detected\")",
+          "new": "widget.setText(\"nameTextbox\", \"Uyumsuz mod bulundu\")",
+          "display_en": "Incompatible Mod Detected",
+          "display_tr": "Uyumsuz mod bulundu",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"nameTextbox\", \"The BYOS Moded Race Support Patch Is Required For Modded Pets\")",
+          "new": "widget.setText(\"nameTextbox\", \"Modlu evcil hayvanlar için BYOS Modded Race Support yaması gerekli\")",
+          "display_en": "The BYOS Moded Race Support Patch Is Required For Modded Pets",
+          "display_tr": "Modlu evcil hayvanlar için BYOS Modded Race Support yaması gerekli",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/scripted/fm_musicplayer/fm_musicplayer.lua",
+      "source_blob_sha": "a084bfdbb51f1f9dc41f4b49d3e85e690e86721b",
+      "replacements": [
+        {
+          "old": "widget.setText(listItem..\".name\", \"All\")",
+          "new": "widget.setText(listItem..\".name\", \"Tümü\")",
+          "display_en": "All",
+          "display_tr": "Tümü",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"titleText\", viewing or \"All\")",
+          "new": "widget.setText(\"titleText\", viewing or \"Tümü\")",
+          "display_en": "All",
+          "display_tr": "Tümü",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"titleText\", \"Select an album\")",
+          "new": "widget.setText(\"titleText\", \"Bir albüm seç\")",
+          "display_en": "Select an album",
+          "display_tr": "Bir albüm seç",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/scripted/fu_matmodplacer/fu_matmodplacer.lua",
+      "source_blob_sha": "277afa03ec4637952537601e4a220835a3e063e9",
+      "replacements": [
+        {
+          "old": "widget.setText(\"techDescription\", itemData.description or \"A material mod. Replaces any that already exist where you place it.\")",
+          "new": "widget.setText(\"techDescription\", itemData.description or \"Malzeme kaplaması. Uygulandığı yerdeki kaplamanın yerini alır.\")",
+          "display_en": "A material mod. Replaces any that already exist where you place it.",
+          "display_tr": "Malzeme kaplaması. Uygulandığı yerdeki kaplamanın yerini alır.",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"techDescription\", \"^red;ERROR: Matmod Placer is in essential slot. Configuration disabled.^reset;\")",
+          "new": "widget.setText(\"techDescription\", \"^red;HATA: Malzeme Kaplama Aleti temel eşya yuvasında. Ayarlar devre dışı.^reset;\")",
+          "display_en": "^red;ERROR: Matmod Placer is in essential slot. Configuration disabled.^reset;",
+          "display_tr": "^red;HATA: Malzeme Kaplama Aleti temel eşya yuvasında. Ayarlar devre dışı.^reset;",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/scripted/fu_upgradetable/fu_upgradetable.lua",
+      "source_blob_sha": "6060004962f7c61ca033f1329462fed137f6d687",
+      "replacements": [
+        {
+          "old": "downgrade=\"Warning: Item will be downgraded\"",
+          "new": "downgrade=\"Uyarı: Eşya seviyesi düşecek\"",
+          "display_en": "Warning: Item will be downgraded",
+          "display_tr": "Uyarı: Eşya seviyesi düşecek",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"warningLabel\",isWorn and \"Error: \"..isWorn or downgrade)",
+          "new": "widget.setText(\"warningLabel\",isWorn and \"Hata: \"..isWorn or downgrade)",
+          "display_en": "Error: ",
+          "display_tr": "Hata: ",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"btnUpgrade\",\"Infuse\")",
+          "new": "widget.setText(\"btnUpgrade\",\"Aşıla\")",
+          "display_en": "Infuse",
+          "display_tr": "Aşıla",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"btnUpgrade\",\"Upgrade\")",
+          "new": "widget.setText(\"btnUpgrade\",\"Yükselt\")",
+          "display_en": "Upgrade",
+          "display_tr": "Yükselt",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"warningLabel\",isWorn and \"Error: \"..isWorn or \"\")",
+          "new": "widget.setText(\"warningLabel\",isWorn and \"Hata: \"..isWorn or \"\")",
+          "display_en": "Error: ",
+          "display_tr": "Hata: ",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "if not item then return \"no item selected\" end",
+          "new": "if not item then return \"eşya seçilmedi\" end",
+          "display_en": "no item selected",
+          "display_tr": "eşya seçilmedi",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "return \"category missing\"",
+          "new": "return \"kategori yok\"",
+          "display_en": "category missing",
+          "display_tr": "kategori yok",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "if compare(compTo,item) then return \"equipped in cosmetic slot\" end",
+          "new": "if compare(compTo,item) then return \"kozmetik yuvasında takılı\" end",
+          "display_en": "equipped in cosmetic slot",
+          "display_tr": "kozmetik yuvasında takılı",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "if compare(compTo,item) then return \"equipped in armor slot\" end",
+          "new": "if compare(compTo,item) then return \"zırh yuvasında takılı\" end",
+          "display_en": "equipped in armor slot",
+          "display_tr": "zırh yuvasında takılı",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "if compare(swapSlotItem,item) then return \"held by mouse\" end",
+          "new": "if compare(swapSlotItem,item) then return \"imleçte tutuluyor\" end",
+          "display_en": "held by mouse",
+          "display_tr": "imleçte tutuluyor",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"essenceCostDescription\",\"^red;UI OVER-LOADED\")",
+          "new": "widget.setText(\"essenceCostDescription\",\"^red;ARAYÜZ AŞIRI YÜKLÜ\")",
+          "display_en": "^red;UI OVER-LOADED",
+          "display_tr": "^red;ARAYÜZ AŞIRI YÜKLÜ",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"essenceCost\",\"^yellow;Remove some items from inventory.\")",
+          "new": "widget.setText(\"essenceCost\",\"^yellow;Envanterden birkaç eşya çıkar.\")",
+          "display_en": "^yellow;Remove some items from inventory.",
+          "display_tr": "^yellow;Envanterden birkaç eşya çıkar.",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"warningLabel\",\"^red;CRITICAL ERROR\")",
+          "new": "widget.setText(\"warningLabel\",\"^red;KRİTİK HATA\")",
+          "display_en": "^red;CRITICAL ERROR",
+          "display_tr": "^red;KRİTİK HATA",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/scripted/tunableoredetector/tunableoredetector_gui.lua",
+      "source_blob_sha": "8192c58dc6670b0b344d681298bf9402ebc31da1",
+      "replacements": [
+        {
+          "old": "widget.setText(\"lb_currentOre\",target or \"<^red;ERROR^reset;>\")",
+          "new": "widget.setText(\"lb_currentOre\",target or \"<^red;HATA^reset;>\")",
+          "display_en": "<^red;ERROR^reset;>",
+          "display_tr": "<^red;HATA^reset;>",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"currentOreLabel\",\"^yellow;Current Ore:\")",
+          "new": "widget.setText(\"currentOreLabel\",\"^yellow;Mevcut Cevher:\")",
+          "display_en": "^yellow;Current Ore:",
+          "display_tr": "^yellow;Mevcut Cevher:",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"lb_Info\",stringData[\"Scanning\"] or \"^yellow;<STR:Scanning>\")",
+          "new": "widget.setText(\"lb_Info\",stringData[\"Scanning\"] or \"^yellow;<Taranıyor>\")",
+          "display_en": "^yellow;<STR:Scanning>",
+          "display_tr": "^yellow;<Taranıyor>",
+          "text_literals": [
+            2
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/scripted/xcustomcodex/xcodexui.lua",
+      "source_blob_sha": "5ed30f0f43b03829a87aabc53fbea6d9570fd9f5",
+      "replacements": [
+        {
+          "old": "widget.setText(\"codexListRace\", \"Selected Category: \" .. speciesName)",
+          "new": "widget.setText(\"codexListRace\", \"Seçili Kategori: \" .. speciesName)",
+          "display_en": "Selected Category: ",
+          "display_tr": "Seçili Kategori: ",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/shipnameplate/fu_shipnameplate_ui.lua",
+      "source_blob_sha": "0553367a3f29ffdffa534d8b376a34937621e655",
+      "replacements": [
+        {
+          "old": "widget.setText(\"lblDate\",\"Recorded Stardate: \"..stardate)",
+          "new": "widget.setText(\"lblDate\",\"Kayıtlı Yıldız Tarihi: \"..stardate)",
+          "display_en": "Recorded Stardate: ",
+          "display_tr": "Kayıtlı Yıldız Tarihi: ",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/active/weapons/other/skittlegun/skittlegun.lua",
+      "source_blob_sha": "ee530d98375b6ca0cd023aa4a7a80cfed55d7585",
+      "replacements": [
+        {
+          "old": "effectUtil.say(\"KEVIN. Banana...donkey.\")",
+          "new": "effectUtil.say(\"KEVIN. Muz...eşek.\")",
+          "display_en": "KEVIN. Banana...donkey.",
+          "display_tr": "KEVIN. Muz...eşek.",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "effectUtil.say(\"Gregdonkeybow. GREG! Greg. greg...$!@#$!@% GREG.\")",
+          "new": "effectUtil.say(\"Gregeşekkuşağı. GREG! Greg. greg...$!@#$!@% GREG.\")",
+          "display_en": "Gregdonkeybow. GREG! Greg. greg...$!@#$!@% GREG.",
+          "display_tr": "Gregeşekkuşağı. GREG! Greg. greg...$!@#$!@% GREG.",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "effectUtil.say(\"...donkey...\")",
+          "new": "effectUtil.say(\"...eşek...\")",
+          "display_en": "...donkey...",
+          "display_tr": "...eşek...",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/active/weapons/other/skittlegun/skittlegunfake.lua",
+      "source_blob_sha": "4fda49479a45ecf697d0d3f6a81d6eb7289e135e",
+      "replacements": [
+        {
+          "old": "effectUtil.say(\"...mew. Mew?!? Mewwwwwwwwow! Mewaowawew. Purrpurr.\")",
+          "new": "effectUtil.say(\"...miyav. Miyav?!? Miyavvvvvvvv! Miyavmiyav. Mırmır.\")",
+          "display_en": "...mew. Mew?!? Mewwwwwwwwow! Mewaowawew. Purrpurr.",
+          "display_tr": "...miyav. Miyav?!? Miyavvvvvvvv! Miyavmiyav. Mırmır.",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "effectUtil.say(\"KEVIN. Banana...donkey.\")",
+          "new": "effectUtil.say(\"KEVIN. Muz...eşek.\")",
+          "display_en": "KEVIN. Banana...donkey.",
+          "display_tr": "KEVIN. Muz...eşek.",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "effectUtil.say(\"Greg. Donk. Bow.\")",
+          "new": "effectUtil.say(\"Greg. Eşek. Kuşak.\")",
+          "display_en": "Greg. Donk. Bow.",
+          "display_tr": "Greg. Eşek. Kuşak.",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "effectUtil.say(\"Gregdonkeybow. GREG! Greg. greg...$!@#$!@% GREG.\")",
+          "new": "effectUtil.say(\"Gregeşekkuşağı. GREG! Greg. greg...$!@#$!@% GREG.\")",
+          "display_en": "Gregdonkeybow. GREG! Greg. greg...$!@#$!@% GREG.",
+          "display_tr": "Gregeşekkuşağı. GREG! Greg. greg...$!@#$!@% GREG.",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "effectUtil.say(\"...donkey...\")",
+          "new": "effectUtil.say(\"...eşek...\")",
+          "display_en": "...donkey...",
+          "display_tr": "...eşek...",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "objects/crafting/farmwell/farmwell.lua",
+      "source_blob_sha": "b75e1cbe39d2381cf9dae80a10b6ecfabf4fe98b",
+      "replacements": [
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Nearly Dry)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Neredeyse kuru)\")",
+          "display_en": "Water :  (Nearly Dry)",
+          "display_tr": "Su:  (Neredeyse kuru)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Brimming)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Ağzına kadar dolu)\")",
+          "display_en": "Water :  (Brimming)",
+          "display_tr": "Su:  (Ağzına kadar dolu)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Full)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Dolu)\")",
+          "display_en": "Water :  (Full)",
+          "display_tr": "Su:  (Dolu)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Wet)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Islak)\")",
+          "display_en": "Water :  (Wet)",
+          "display_tr": "Su:  (Islak)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Ample)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Bol)\")",
+          "display_en": "Water :  (Ample)",
+          "display_tr": "Su:  (Bol)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Low)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Az)\")",
+          "display_en": "Water :  (Low)",
+          "display_tr": "Su:  (Az)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Very Low)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Çok az)\")",
+          "display_en": "Water :  (Very Low)",
+          "display_tr": "Su:  (Çok az)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "objects/crafting/xiwell/xiwell.lua",
+      "source_blob_sha": "07cef19f4e88aca9bddf4870da7bf752bfee0ed0",
+      "replacements": [
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Nearly Dry)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Neredeyse kuru)\")",
+          "display_en": "Water :  (Nearly Dry)",
+          "display_tr": "Su:  (Neredeyse kuru)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Brimming)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Ağzına kadar dolu)\")",
+          "display_en": "Water :  (Brimming)",
+          "display_tr": "Su:  (Ağzına kadar dolu)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Full)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Dolu)\")",
+          "display_en": "Water :  (Full)",
+          "display_tr": "Su:  (Dolu)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Wet)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Islak)\")",
+          "display_en": "Water :  (Wet)",
+          "display_tr": "Su:  (Islak)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Ample)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Bol)\")",
+          "display_en": "Water :  (Ample)",
+          "display_tr": "Su:  (Bol)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Low)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Az)\")",
+          "display_en": "Water :  (Low)",
+          "display_tr": "Su:  (Az)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Water : \"..math.ceil(storage.waterCount)..\" (Very Low)\")",
+          "new": "object.say(\"Su: \"..math.ceil(storage.waterCount)..\" (Çok az)\")",
+          "display_en": "Water :  (Very Low)",
+          "display_tr": "Su:  (Çok az)",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "objects/generic/fm_musicplayer/fm_musicplayer.lua",
+      "source_blob_sha": "a2644adc373c6e7189530169c8572679c632a66e",
+      "replacements": [
+        {
+          "old": "object.say(\"Shutting down...\")",
+          "new": "object.say(\"Kapanıyor...\")",
+          "display_en": "Shutting down...",
+          "display_tr": "Kapanıyor...",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Hiding label...\")",
+          "new": "object.say(\"Etiket gizleniyor...\")",
+          "display_en": "Hiding label...",
+          "display_tr": "Etiket gizleniyor...",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 2
+        }
+      ]
+    },
+    {
+      "asset": "objects/generic/pong/pong.lua",
+      "source_blob_sha": "02e78f9b35d92a625a025c4959d3c8e75c51c873",
+      "replacements": [
+        {
+          "old": "gameCanvas:drawText('PLAYER 2 WINS!',{position={195, 181}, horizontalAnchor='mid', verticalAnchor='top'},36,{255,255,255})",
+          "new": "gameCanvas:drawText('2. OYUNCU KAZANDI!',{position={195, 181}, horizontalAnchor='mid', verticalAnchor='top'},36,{255,255,255})",
+          "display_en": "PLAYER 2 WINS!",
+          "display_tr": "2. OYUNCU KAZANDI!",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "gameCanvas:drawText('PLAYER 1 WINS!',{position={195, 181}, horizontalAnchor='mid', verticalAnchor='top'},36,{255,255,255})",
+          "new": "gameCanvas:drawText('1. OYUNCU KAZANDI!',{position={195, 181}, horizontalAnchor='mid', verticalAnchor='top'},36,{255,255,255})",
+          "display_en": "PLAYER 1 WINS!",
+          "display_tr": "1. OYUNCU KAZANDI!",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "objects/pilch_shieldadminconsole/pilch_shieldadminconsole_gui.lua",
+      "source_blob_sha": "c5eef0c2d2592e1c2243b455770eb5c297f75645",
+      "replacements": [
+        {
+          "old": "widget.setText(\"warningLabel\", \"Admin privileges are required to operate.\")",
+          "new": "widget.setText(\"warningLabel\", \"Yönetici yetkisi gerekli.\")",
+          "display_en": "Admin privileges are required to operate.",
+          "display_tr": "Yönetici yetkisi gerekli.",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "scripts/pandorasbox/objects/pandorasboxfeatures.lua",
+      "source_blob_sha": "e7c16fa84800e297dde5e15c11d4609172cb3be5",
+      "replacements": [
+        {
+          "old": "object.say(\"Configuration reset!\")",
+          "new": "object.say(\"Ayarlar sıfırlandı!\")",
+          "display_en": "Configuration reset!",
+          "display_tr": "Ayarlar sıfırlandı!",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "object.say(\"Configuration saved!\")",
+          "new": "object.say(\"Ayarlar kaydedildi!\")",
+          "display_en": "Configuration saved!",
+          "display_tr": "Ayarlar kaydedildi!",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "stats/effects/fu_weaponeffects/Skittles/timefreezeSkittles.lua",
+      "source_blob_sha": "839e6bc838a093d2fa27f2f954858b644e80ff31",
+      "replacements": [
+        {
+          "old": "skittleSay(\"Gregga greg. Donkey...RAINBOW RAINBOW RAINBOW!!!\")",
+          "new": "skittleSay(\"Gregga greg. Eşek...GÖKKUŞAĞI GÖKKUŞAĞI GÖKKUŞAĞI!!!\")",
+          "display_en": "Gregga greg. Donkey...RAINBOW RAINBOW RAINBOW!!!",
+          "display_tr": "Gregga greg. Eşek...GÖKKUŞAĞI GÖKKUŞAĞI GÖKKUŞAĞI!!!",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "stats/effects/partytime/partytime3.lua",
+      "source_blob_sha": "9875fa6f65c3163118aceb5ae83552b6c624ffd8",
+      "replacements": [
+        {
+          "old": "monster.say(\"PAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARTY!!!!!\")",
+          "new": "monster.say(\"PAAAAAAAAAAAAAAAAARTİ!!!!!\")",
+          "display_en": "PAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARTY!!!!!",
+          "display_tr": "PAAAAAAAAAAAAAAAAARTİ!!!!!",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "npc.say(\"PAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARTY!!!!!\")",
+          "new": "npc.say(\"PAAAAAAAAAAAAAAAAARTİ!!!!!\")",
+          "display_en": "PAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARTY!!!!!",
+          "display_tr": "PAAAAAAAAAAAAAAAAARTİ!!!!!",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "monster.say(\"WOOOOOOOOOOOOOOO THIS IS AWESOME!!!\")",
+          "new": "monster.say(\"VUUUUUUUUU BU HARİKA!!!\")",
+          "display_en": "WOOOOOOOOOOOOOOO THIS IS AWESOME!!!",
+          "display_tr": "VUUUUUUUUU BU HARİKA!!!",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "npc.say(\"WOOOOOOOOOOOOOOO THIS IS AWESOME!!!\")",
+          "new": "npc.say(\"VUUUUUUUUU BU HARİKA!!!\")",
+          "display_en": "WOOOOOOOOOOOOOOO THIS IS AWESOME!!!",
+          "display_tr": "VUUUUUUUUU BU HARİKA!!!",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "monster.say(\"WHY THE HELL AM I SCREECHING SO LOUDLY?\")",
+          "new": "monster.say(\"BEN NİYE BU KADAR BAĞIRIYORUM YAHU?\")",
+          "display_en": "WHY THE HELL AM I SCREECHING SO LOUDLY?",
+          "display_tr": "BEN NİYE BU KADAR BAĞIRIYORUM YAHU?",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "npc.say(\"I MAY HAVE JUST SOILED MYSELF IN MY OVEREXUBERANT EXCITEMENT.\")",
+          "new": "npc.say(\"SANIRIM HEYECANDAN ALTIMA YAPTIM.\")",
+          "display_en": "I MAY HAVE JUST SOILED MYSELF IN MY OVEREXUBERANT EXCITEMENT.",
+          "display_tr": "SANIRIM HEYECANDAN ALTIMA YAPTIM.",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "monster.say(\"HEY, WANT A LIGHT SHOW?!?!?!\")",
+          "new": "monster.say(\"HEY, IŞIK GÖSTERİSİ İSTER MİSİN?!?!?!\")",
+          "display_en": "HEY, WANT A LIGHT SHOW?!?!?!",
+          "display_tr": "HEY, IŞIK GÖSTERİSİ İSTER MİSİN?!?!?!",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "npc.say(\"HEY, WANT A LIGHT SHOW?!?!?!\")",
+          "new": "npc.say(\"HEY, IŞIK GÖSTERİSİ İSTER MİSİN?!?!?!\")",
+          "display_en": "HEY, WANT A LIGHT SHOW?!?!?!",
+          "display_tr": "HEY, IŞIK GÖSTERİSİ İSTER MİSİN?!?!?!",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "zb/newSail/newSail.lua",
+      "source_blob_sha": "d426358f9d73916ae9c30434312b5ed4e5899b08",
+      "replacements": [
+        {
+          "old": "errorString = \"An error has occured.\\n\\nPlease report this on the Steam page or Discord server with a log attached.\\n\\nMeanwhile, you can click any of the buttons to open the vanilla version of SAIL.\"",
+          "new": "errorString = \"Bir hata oluştu.\\n\\nLütfen günlük dosyasını ekleyerek Steam sayfasında veya Discord sunucusunda bildir.\\n\\nBu sırada herhangi bir düğmeye tıklayarak temel oyundaki S.A.I.L'ı açabilirsin.\"",
+          "display_en": "An error has occured.\n\nPlease report this on the Steam page or Discord server with a log attached.\n\nMeanwhile, you can click any of the buttons to open the vanilla version of SAIL.",
+          "display_tr": "Bir hata oluştu.\n\nLütfen günlük dosyasını ekleyerek Steam sayfasında veya Discord sunucusunda bildir.\n\nBu sırada herhangi bir düğmeye tıklayarak temel oyundaki S.A.I.L'ı açabilirsin.",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"buttonScreenRight\", \" GO! >\")",
+          "new": "widget.setText(\"buttonScreenRight\", \" İLERİ >\")",
+          "display_en": " GO! >",
+          "display_tr": " İLERİ >",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"buttonScreenRight\", \"CONFIRM\")",
+          "new": "widget.setText(\"buttonScreenRight\", \"ONAYLA\")",
+          "display_en": "CONFIRM",
+          "display_tr": "ONAYLA",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(listItem..\".name\", \"Loading Crew...\")",
+          "new": "widget.setText(listItem..\".name\", \"Mürettebat yükleniyor...\")",
+          "display_en": "Loading Crew...",
+          "display_tr": "Mürettebat yükleniyor...",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 3
+        },
+        {
+          "old": "widget.setText(\"buttonScreenRight\", \"DISMISS\")",
+          "new": "widget.setText(\"buttonScreenRight\", \"ÇIKAR\")",
+          "display_en": "DISMISS",
+          "display_tr": "ÇIKAR",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 3
+        },
+        {
+          "old": "local text = crew.description..\"\\n^cyan;> Species:^white; \"..crew.config.species..\"\\n^cyan;>\" --Level:^white; \"..crew.config.parameters.level",
+          "new": "local text = crew.description..\"\\n^cyan;> Irk:^white; \"..crew.config.species..\"\\n^cyan;>\" --Level:^white; \"..crew.config.parameters.level",
+          "display_en": "\n^cyan;> Species:^white; ",
+          "display_tr": "\n^cyan;> Irk:^white; ",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(listItem..\".name\", \"Customisable A.I. Panel\")",
+          "new": "widget.setText(listItem..\".name\", \"Özelleştirilebilir YZ Paneli\")",
+          "display_en": "Customisable A.I. Panel",
+          "display_tr": "Özelleştirilebilir YZ Paneli",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "if t then varTranslated=\"On\" else varTranslated=\"Off\" end",
+          "new": "if t then varTranslated=\"Açık\" else varTranslated=\"Kapalı\" end",
+          "display_en": "OnOff",
+          "display_tr": "AçıkKapalı",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "if result then varTranslated=\"On\" else varTranslated=\"Off\" end",
+          "new": "if result then varTranslated=\"Açık\" else varTranslated=\"Kapalı\" end",
+          "display_en": "OnOff",
+          "display_tr": "AçıkKapalı",
+          "text_literals": [
+            0,
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"buttonScreenRight\", \"CRAFT >\")",
+          "new": "widget.setText(\"buttonScreenRight\", \"ÜRET >\")",
+          "display_en": "CRAFT >",
+          "display_tr": "ÜRET >",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"switchMissionSecondary\", \"Secondary\")",
+          "new": "widget.setText(\"switchMissionSecondary\", \"İKİNCİL\")",
+          "display_en": "Secondary",
+          "display_tr": "İKİNCİL",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"switchMissionMain\", \"Main\")",
+          "new": "widget.setText(\"switchMissionMain\", \"Ana\")",
+          "display_en": "Main",
+          "display_tr": "Ana",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"switchMissionSecondary\", \"Inactive\")",
+          "new": "widget.setText(\"switchMissionSecondary\", \"Pasif\")",
+          "display_en": "Inactive",
+          "display_tr": "Pasif",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 3
+        },
+        {
+          "old": "widget.setText(\"switchMissionMain\", \"Active\")",
+          "new": "widget.setText(\"switchMissionMain\", \"Aktif\")",
+          "display_en": "Active",
+          "display_tr": "Aktif",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 3
+        }
+      ]
+    },
+    {
+      "asset": "zb/questList/questList.lua",
+      "source_blob_sha": "423b8f26af57a339721749a6bb1b7041053308f1",
+      "replacements": [
+        {
+          "old": "widget.setText(\"questButton\", \"Select\")",
+          "new": "widget.setText(\"questButton\", \"Seç\")",
+          "display_en": "Select",
+          "display_tr": "Seç",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 2
+        },
+        {
+          "old": "widget.setText(\"questTitle\", \"^red;ERROR\")",
+          "new": "widget.setText(\"questTitle\", \"^red;HATA\")",
+          "display_en": "^red;ERROR",
+          "display_tr": "^red;HATA",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 2
+        },
+        {
+          "old": "widget.setText(\"textScrollArea.questText\", \"Missing string table for '\"..id..\"' questline\")",
+          "new": "widget.setText(\"textScrollArea.questText\", \"'\"..id..\"' görev zincirinin metin tablosu eksik\")",
+          "display_en": "Missing string table for '' questline",
+          "display_tr": "'' görev zincirinin metin tablosu eksik",
+          "text_literals": [
+            1,
+            2
+          ],
+          "expected_count": 2
+        },
+        {
+          "old": "widget.setText(\"questTitle\", \"Select a questline\" )",
+          "new": "widget.setText(\"questTitle\", \"Görev zinciri seç\" )",
+          "display_en": "Select a questline",
+          "display_tr": "Görev zinciri seç",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(path..\".questName\", \"ERROR - Missing config for '\"..questID..\"'\")",
+          "new": "widget.setText(path..\".questName\", \"HATA - Ayarı eksik görev: '\"..questID..\"'\")",
+          "display_en": "ERROR - Missing config for '",
+          "display_tr": "HATA - Ayarı eksik görev: '",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"questButton\", \"Receive\")",
+          "new": "widget.setText(\"questButton\", \"Al\")",
+          "display_en": "Receive",
+          "display_tr": "Al",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"questTitle\", \"Select a quest\")",
+          "new": "widget.setText(\"questTitle\", \"Görev seç\")",
+          "display_en": "Select a quest",
+          "display_tr": "Görev seç",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "zb/updateInfoWindow/updateInfoWindow.lua",
+      "source_blob_sha": "dea137ba246b8bb479ed3834cf27b16bf2acb9b6",
+      "replacements": [
+        {
+          "old": "widget.setText(\"textScrollBox.text\", \"An error has occured. Please report this error with a log attached.\")",
+          "new": "widget.setText(\"textScrollBox.text\", \"Bir hata oluştu. Lütfen hatayı günlük dosyasıyla birlikte bildir.\")",
+          "display_en": "An error has occured. Please report this error with a log attached.",
+          "display_tr": "Bir hata oluştu. Lütfen hatayı günlük dosyasıyla birlikte bildir.",
+          "text_literals": [
+            1
+          ],
+          "expected_count": 2
+        }
+      ]
+    },
+    {
+      "asset": "objects/pilch_shieldgenerator/pilch_shieldgenerator.lua",
+      "source_blob_sha": "6aea65af5725ecaf69c8822852a8c39ea877f4dc",
+      "replacements": [
+        {
+          "old": "setStatus(\"Error: Invalid world type\", \"red\")",
+          "new": "setStatus(\"Hata: Geçersiz dünya türü\", \"red\")",
+          "display_en": "Error: Invalid world type",
+          "display_tr": "Hata: Geçersiz dünya türü",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "setStatus(\"Error: No Suitable DungeonID\", \"red\")",
+          "new": "setStatus(\"Hata: Uygun zindan kimliği yok\", \"red\")",
+          "display_en": "Error: No Suitable DungeonID",
+          "display_tr": "Hata: Uygun zindan kimliği yok",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 2
+        },
+        {
+          "old": "setStatus(\"Error: Failed to load field region\", \"red\")",
+          "new": "setStatus(\"Hata: Alan bölgesi yüklenemedi\", \"red\")",
+          "display_en": "Error: Failed to load field region",
+          "display_tr": "Hata: Alan bölgesi yüklenemedi",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 2
+        },
+        {
+          "old": "setStatus(\"Error: Overlapping Fields\", \"red\")",
+          "new": "setStatus(\"Hata: Alanlar çakışıyor\", \"red\")",
+          "display_en": "Error: Overlapping Fields",
+          "display_tr": "Hata: Alanlar çakışıyor",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "setStatus(\"Field Active\", \"green\")",
+          "new": "setStatus(\"Alan etkin\", \"green\")",
+          "display_en": "Field Active",
+          "display_tr": "Alan etkin",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "setStatus(\"Field Inactive\", \"red\")",
+          "new": "setStatus(\"Alan devre dışı\", \"red\")",
+          "display_en": "Field Inactive",
+          "display_tr": "Alan devre dışı",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        }
+      ]
     }
   ]
 }

@@ -19,7 +19,7 @@ class LiveTextTests(unittest.TestCase):
         cls.fields = {(r['asset'], r['pointer']): r for r in rows}
 
     def test_known_alternates_only(self):
-        self.assertEqual(len(TEXT_ALIASES), 281)
+        self.assertEqual(len(TEXT_ALIASES), 306)
         for (asset, path, en, tr), alias in TEXT_ALIASES.items():
             row = self.fields[asset, path]
             self.assertEqual((row['en'], row['tr']), (en, tr))

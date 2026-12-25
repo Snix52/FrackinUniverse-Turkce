@@ -16,6 +16,27 @@ class CharacterLayoutTests(unittest.TestCase):
 
     def test_all_species_preserve_stats_and_non_label_data(self):
         records = {r['asset']: r for r in self.rows if r['pointer'] == ui.DESC}
+        self.assertEqual(len(records), 132)
+        external = {a: r for a, r in records.items() if a not in ui.LABELS}
+        self.assertEqual(len(external), 112)
+        wrapped = 0
+        for asset, row in external.items():
+            with self.subTest(asset=asset):
+                patch = translation_patch(asset, [row])
+                extra = ui.layout_batches(asset, patch)
+                wrapped += int(bool(extra))
+                labels = ['Mod control'] * 10
+                original = dict(charCreationTooltip=dict(description=row['en']), charGenTextLabels=labels)
+                result = simulate(original, patch + extra)
+                self.assertEqual(result['charGenTextLabels'], labels)
+                self.assertEqual(result['charCreationTooltip']['description'].replace('  |  ', ' ').split(),
+                                 row['tr'].split())
+                self.assertEqual(ui.strip_layout(asset, patch + extra), patch)
+                if extra:
+                    with self.assertRaises(ValueError):
+                        ui.strip_layout(asset, patch)
+        self.assertEqual(wrapped, 102)
+        records = {a: r for a, r in records.items() if a in ui.LABELS}
         self.assertEqual(len(records), 20)
         self.assertEqual(set(records), set(ui.LABELS))
         for asset, row in records.items():

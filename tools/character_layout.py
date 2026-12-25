@@ -64,6 +64,19 @@ RACIALIZER = 'interface/objectcrafting/fu_racializer/fu_racializer.config'
 ROUTER = 'interface/kheAA/kheAA_router/kheAA_routerGui.config'
 
 
+def optional_description(asset, patch):
+    # FU can supply tooltip text for external species with their own controls.
+    if asset.startswith('species/') and asset.endswith('.species') and asset not in LABELS:
+        for group in patch:
+            if (len(group) == 2 and group[0].get('path') == DESC
+                    and group[0].get('op') == 'test' and group[1].get('op') == 'replace'
+                    and group[1].get('path') == DESC):
+                value = group[1]['value']
+                if isinstance(value, str) and '\n' in value:
+                    return value
+    return None
+
+
 def layout_batches(asset, patch):
     if asset == COCKPIT:
         # Workshop 2854928268 replaces the whole array and drops level six.
@@ -87,7 +100,8 @@ def layout_batches(asset, patch):
     if asset == CREATOR:
         return creator_layout()
     if asset not in LABELS:
-        return []
+        value = optional_description(asset, patch)
+        return [] if value is None else [pair(DESC, value, compact(value).rstrip())]
     result = []
     for i, label in enumerate(LABELS[asset]):
         if not label or i == 8:
@@ -111,7 +125,8 @@ def layout_batches(asset, patch):
 
 def strip_layout(asset, operations):
     """Verify the exact presentation suffix before counting catalog fields."""
-    if asset not in LABELS and asset not in (CREATOR, COCKPIT, RACIALIZER, ROUTER):
+    if (asset not in LABELS and asset not in (CREATOR, COCKPIT, RACIALIZER, ROUTER)
+            and optional_description(asset, operations) is None):
         return operations
     suffix = layout_batches(asset, operations)
     if operations[-len(suffix):] != suffix:

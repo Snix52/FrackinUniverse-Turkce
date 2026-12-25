@@ -99,12 +99,22 @@ def lua_parts(code: str) -> tuple[list[str], list[str]]:
     return segments, literals
 
 
+# Literal UI notices enclosed in angle brackets, never runtime variables.
+LITERAL_NOTICES = frozenset({
+    ('bees/interface/beeexaminer/beeexaminer.lua', '/replacements/0/literals/1', '<^red;MISSING STRING^reset;>', '<^red;METİN EKSİK^reset;>'),
+    ('interface/scripted/tunableoredetector/tunableoredetector_gui.lua', '/replacements/0/literals/1', '<^red;ERROR^reset;>', '<^red;HATA^reset;>'),
+    ('interface/scripted/tunableoredetector/tunableoredetector_gui.lua', '/replacements/2/literals/2', '^yellow;<STR:Scanning>', '^yellow;<Taranıyor>'),
+})
+
+
 def validate_tokens(row: dict) -> None:
     en, tr = row['en'], row['tr']
     where = row['asset'] + row['pointer']
     for name, pattern in [('color', COLOR), ('control', CONTROL), ('printf', PRINTF),
                           ('brace', BRACE), ('dollar', DOLLAR)]:
         if Counter(pattern.findall(en)) != Counter(pattern.findall(tr)):
+            if name == 'control' and (row['asset'], row['pointer'], en, tr) in LITERAL_NOTICES:
+                continue
             raise ValueError('Raw ' + name + ' mismatch: ' + where)
     if PRINTF.findall(en) != PRINTF.findall(tr):
         raise ValueError('Raw printf argument order mismatch: ' + where)

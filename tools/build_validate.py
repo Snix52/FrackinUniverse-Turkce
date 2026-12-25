@@ -955,6 +955,16 @@ if len(V116_FIELDS) != 4111 or len(_V116_MANIFEST['translations']) != len(V116_F
     raise ValueError('v0.116 inventory drift')
 
 
+_V117_MANIFEST = json.loads(Path(__file__).with_name('v117_translations.json').read_text(encoding='utf-8'))
+V117_SHA256 = '2d3128c223d15aa2dbc09b3415ed3134476bf7ea28a34b4fc9429f4f807d97b6'
+if hashlib.sha256(json.dumps(_V117_MANIFEST['translations'], ensure_ascii=False, sort_keys=True,
+                             separators=(',', ':')).encode('utf8')).hexdigest() != V117_SHA256:
+    raise ValueError('v0.117 manifest changed')
+V117_FIELDS = {(r['asset'], r['pointer']) for r in _V117_MANIFEST['translations']}
+if len(V117_FIELDS) != 2794 or len(_V117_MANIFEST['translations']) != len(V117_FIELDS):
+    raise ValueError('v0.117 inventory drift')
+
+
 REQUIREMENT_INVENTORY = {
     'items/generic/crafting/titaniumore.item',
     'items/generic/crafting/polymer.item',
@@ -978,6 +988,8 @@ def allowed(a,p):
     if (a, p) in COST_FIELDS:
         return True
     if p == '/shortdescription' and a in REQUIREMENT_INVENTORY:
+        return True
+    if (a,p) in V117_FIELDS:
         return True
     if (a,p) in V116_FIELDS:
         return True
