@@ -94,15 +94,18 @@ STAGE_LABELS = {
 
 _texts = json.loads(Path(__file__).with_name('companion_texts.json').read_bytes())
 if hashlib.sha256(json.dumps(_texts, ensure_ascii=False, sort_keys=True,
-                             separators=(',', ':')).encode('utf8')).hexdigest() != '412cd619e0b4c0eba24d808e7597a2ca81aa543316f2ad646fc847bf69b6c912':
+                             separators=(',', ':')).encode('utf8')).hexdigest() != '96cfb03bd40cda91e066c5967647639ca2cb3c211ad8c006994d42d3171e53fb':
     raise ValueError('Companion text revision drift')
-TEXT_ALIASES = {(a, p, en, tr): alias for a, p, en, tr, alias in _texts}
+TEXT_ALIASES = {}
+for asset, path, source, translation, alternate in _texts:
+    key = (asset, path, source, translation)
+    TEXT_ALIASES[key] = TEXT_ALIASES.get(key, ()) + (alternate,)
 
 
 def companion_labels(asset, path, source, translation):
-    alias = TEXT_ALIASES.get((asset, path, source, translation))
-    if alias is not None:
-        return (alias,)
+    aliases = TEXT_ALIASES.get((asset, path, source, translation))
+    if aliases is not None:
+        return aliases
     if path == '/shortdescription' and COST_FIELDS.get((asset, path)) == (source, translation):
         return tuple(_costs['aliases'].get(asset, ()))
     entries = [STAGE_LABELS.get((asset, path))]

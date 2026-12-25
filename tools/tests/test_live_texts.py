@@ -19,13 +19,15 @@ class LiveTextTests(unittest.TestCase):
         cls.fields = {(r['asset'], r['pointer']): r for r in rows}
 
     def test_known_alternates_only(self):
-        self.assertEqual(len(TEXT_ALIASES), 306)
-        for (asset, path, en, tr), alias in TEXT_ALIASES.items():
+        self.assertEqual(len(TEXT_ALIASES), 307)
+        self.assertEqual(sum(map(len, TEXT_ALIASES.values())), 322)
+        for (asset, path, en, tr), aliases in TEXT_ALIASES.items():
+            self.assertEqual(len(aliases), len(set(aliases)))
             row = self.fields[asset, path]
             self.assertEqual((row['en'], row['tr']), (en, tr))
             ops = build.translation_patch(asset, [row])
             self.assertEqual(verified_patch_fields(asset + '.patch', ops), 1)
-            for value in (en, alias, 'Özel metin'):
+            for value in (en, *aliases, 'Özel metin'):
                 root = {}
                 build.seed(root, path, value)
                 result = build.read_at(build.simulate(root, ops), path)
