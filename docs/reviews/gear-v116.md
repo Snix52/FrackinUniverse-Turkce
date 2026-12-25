@@ -13,7 +13,8 @@ Kaynak Frackin’ Universe 6.5.8, `bb58383c0d16c1152e3439e606b39ff82288b586`.
 ## Sözlük ve oynanış
 
 - Breach Tabancası ve Breach Püskürtücü yükseltmelerinde envanter adı ve yükseltme simgesi korunur.
-- X'ian Soğanı envanter, zırh seti ve S.A.I.L. iletisinde aynı adla geçer. İletinin önceki incelemesi `v116-radio-080.json` üzerinden doğrulanır.
+- X'ian Soğanı envanter, zırh seti ve S.A.I.L. iletisinde aynı adla geçer. İletinin önceki incelemesi `v116-references.json` üzerinden doğrulanır.
+- Vurgusuz araştırma ve radyo cümleleri Kancalı Atıcı, Cıva ve Zırhlı Küre adlarıyla eşleştirildi.
 - Kaynakta yalnızca `Replace` yazan dört renkli kostüm parçası yuvalarına göre adlandırıldı. Gizemli Glif ve eski ışık sensörü Gizemli Sembol ayrı nesnelerdir.
 - Sekiz karma satır sonu deseni ve 23 kurulu paket yazımı yalnızca doğrulanan dosya, alan ve metin değerinde eşleşir. Bilinmeyen bir karşılık değiştirilmez.
 - 26 eski üretim eşyasının 53 alanı `tools/v116_inactive.json` içinde saklanır. v0.19 dışlama kuralı korunur. Eski kayıtlar ve üçüncü taraf modlar bu eşyalara başvurabilir.

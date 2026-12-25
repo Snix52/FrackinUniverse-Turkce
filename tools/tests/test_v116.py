@@ -69,6 +69,19 @@ class EquipmentTests(unittest.TestCase):
         radio = index['radiomessages/exploration.radiomessages', '/radienmsg/text']
         self.assertIn(plain(item['tr']), radio['tr'])
 
+    def test_unmarked_item_references(self):
+        index = {(r['asset'], r['pointer']): r for r in self.catalog['translations']}
+        for item, asset, path in (
+            ('items/active/grapplinghooks/autohookshot/fuautohookshot.activeitem',
+             'zb/researchTree/fu_engineering.config', '/strings/research/tinkering1/1'),
+            ('items/liquids/ff_mercury.liqitem',
+             'radiomessages/fu_ore.radiomessages', '/pickupCinnabar/text'),
+            ('tech/items/armorsphere.item',
+             'radiomessages/missions.radiomessages', '/fuchallengeball1/text'),
+        ):
+            name = gate.build.COLOR.sub('', index[item, '/shortdescription']['tr'])
+            self.assertIn(name, index[asset, path]['tr'])
+
     def test_equipment_rules(self):
         for r in self.rows:
             self.assertTrue(gate.build.allowed(r['asset'], r['pointer']))

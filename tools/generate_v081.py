@@ -5,6 +5,7 @@ import argparse
 from pathlib import Path
 
 import build_validate as build
+from reviewed_text import restore_gear_names
 from plan_translation import digest, read
 from write_build_evidence import verify_source
 
@@ -20,6 +21,7 @@ def validate_manifest(manifest, catalog, review):
         raise ValueError('v0.81 scope/count drift')
     core = sorted([{k: r[k] for k in ('asset', 'pointer', 'en', 'tr')} for r in rows],
                   key=lambda r: (r['asset'], r['pointer']))
+    restore_gear_names('081', core)
     # Verify the exact terminology revision, then recover the previously
     # reviewed packet and check its original digest without changing it.
     revision = read(TOOLS.parent / 'docs/reviews/v115-radio-081.json')

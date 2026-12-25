@@ -18,3 +18,20 @@ def restore_review_copy(version, core):
         if row['tr'] != after:
             raise ValueError('Unexpected playability change')
         row['tr'] = before
+
+
+def restore_gear_names(version, core):
+    """Reconstruct the review copy before v0.116 inventory corrections."""
+    path = Path(__file__).resolve().parents[1] / 'docs/reviews/v116-references.json'
+    revisions = read(path)
+    if digest(revisions) != '208d7fa5ed00d3aaa104305dba1f46ebcf3d90fac9f3e120eec3942a97d77b59':
+        raise ValueError('Equipment references changed')
+    revision = revisions[version]
+    if digest(core) != revision['rows_sha256']:
+        raise ValueError('v0.' + str(int(version)) + ' approved translation membership/content drift')
+    index = {(r['asset'], r['pointer']): r for r in core}
+    for asset, pointer, before, after in revision['changes']:
+        row = index[asset, pointer]
+        if row['tr'] != after:
+            raise ValueError('Unexpected equipment reference revision')
+        row['tr'] = before
