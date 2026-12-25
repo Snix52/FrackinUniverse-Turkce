@@ -51,15 +51,17 @@ class CharacterCreationRuntimeTests(unittest.TestCase):
             verified_patch_fields("avian.species.patch", patch)
 
     def test_other_multiline_asset_accepts_steam_crlf_and_keeps_name(self):
-        self.assertEqual(len(self.brain), 2)
+        self.assertEqual({r["pointer"] for r in self.brain},
+                         {"/shortdescription", "/description", "/altAbility/name"})
         asset = self.brain[0]["asset"]
         patch = translation_patch(asset, self.brain)
-        self.assertEqual(verified_patch_fields(asset + ".patch", patch), 2)
+        self.assertEqual(verified_patch_fields(asset + ".patch", patch), 3)
         fixture = {}
         for row in self.brain:
             source = row["en"].replace("\n", "\r\n")
             seed(fixture, row["pointer"], source)
         result = simulate(fixture, patch)
+        self.assertEqual(read_at(result, "/altAbility/name"), "Gölge Mızrağı")
         for row in self.brain:
             self.assertEqual(read_at(result, row["pointer"]), row["tr"])
 

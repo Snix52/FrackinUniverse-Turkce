@@ -29,8 +29,14 @@ def load_custom_assets(tools: Path) -> dict[str, bytes]:
     if discovered != set(files):
         raise ValueError('Unlisted custom assets: ' + repr(sorted(discovered - set(files))))
     from item_tooltips import equipment_patches
+    from crafting_cards import category_batches, crafting_patches
     labels = equipment_patches(tools)
+    labels.update(crafting_patches(tools))
     if files.keys() & labels.keys():
         raise ValueError('Duplicate equipment label patch')
+    categories = 'items/categories.config.patch'
+    if categories in files and labels:
+        batches = json.loads(files[categories]) + category_batches()
+        files[categories] = json.dumps(batches, ensure_ascii=False).encode('utf8')
     files.update(labels)
     return files

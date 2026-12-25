@@ -15,7 +15,7 @@ from qa_raw import verify_source_blob, validate_manifest_pin
 from write_build_evidence import verify_source, record_validation
 from custom_assets import load_custom_assets
 from character_layout import layout_batches
-from item_tooltips import V114_MANIFEST, LABEL_ASSETS, V114_TOOLTIPS, tooltip_batch
+from item_tooltips import FURNACE, V114_MANIFEST, LABEL_ASSETS, V114_TOOLTIPS, tooltip_batch
 
 COLOR=re.compile(r'\^[^;\s]*;')
 CONTROL=re.compile(r'\[(?![^\]]*\^)[^\]]+\]|<[^>]+>')
@@ -991,6 +991,16 @@ def allowed(a,p):
         return True
     if a == 'objects/generic/fu_craftinfo/fu_craftinfo.object':
         return p in {'/shortdescription', '/description', '/category', '/ponexDescription'}
+    if a == FURNACE and (p in ('/description', '/shortdescription') or re.fullmatch(
+            r'/upgradeStages/[0-2]/(itemSpawnParameters/(shortdescription|description)|'
+            r'interactData/paneLayoutOverride/windowtitle/(title|subtitle))', p)):
+        return True
+    if a.startswith('items/active/weapons/'):
+        # FU copies the display names to the card. Ability types are IDs.
+        if a.endswith('.activeitem') and p in ('/altAbility/name', '/primaryAbility/name'):
+            return True
+        if a.endswith('.weaponability') and p == '/ability/name':
+            return True
     if (a,p) in V117_FIELDS:
         return True
     if (a,p) in V116_FIELDS:
@@ -1553,11 +1563,15 @@ def main():
     custom_assets = load_custom_assets(Path(__file__).parent)
     from item_tooltips import equipment_patches
     gear_labels = equipment_patches(Path(__file__).parent)
+    from crafting_cards import CATEGORY_NAMES, category_batches, crafting_patches, validate_card_sources
+    cards = crafting_patches(Path(__file__).parent)
+    if args.source_dir and cards:
+        validate_card_sources(Path(__file__).parent, args.source_dir)
     for asset in list(custom_assets):
         if asset in raw_assets or (asset.endswith('.patch') and asset[:-6] in patches
                                    and asset != 'items/categories.config.patch'):
             raise ValueError('Custom asset collides with a translated asset: ' + asset)
-        # The custom fragment may only add or update the Console label.
+        # Only approved category display strings may be added or updated.
         if asset == 'items/categories.config.patch':
             label = '/labels/Console'
             if json.loads(custom_assets[asset]) != [
@@ -1565,15 +1579,24 @@ def main():
                  {'op': 'add', 'path': label, 'value': 'Konsol'}],
                 [{'op': 'test', 'path': label, 'value': 'Console'},
                  {'op': 'replace', 'path': label, 'value': 'Konsol'}],
-            ]:
-                raise ValueError('Unexpected Console label patch')
-            if args.source_dir and label in (args.source_dir / asset).read_text(encoding='utf-8-sig'):
-                raise ValueError('FU already supplies the Console category label')
+            ] + category_batches():
+                raise ValueError('Unexpected category label patch')
+            paths = {label} | {'/labels/' + name for name in CATEGORY_NAMES}
+            if args.source_dir:
+                source_text = (args.source_dir / asset).read_text(encoding='utf-8-sig')
+                if any(json.dumps(path) in source_text for path in paths):
+                    raise ValueError('FU already supplies a custom category label')
             # Both sets of guarded operations must live in one .patch file.
             batches = patches[asset[:-6]]
-            if any(op['path'] == label for batch in batches for op in batch):
-                raise ValueError('Duplicate Console category label')
+            if any(op['path'] in paths for batch in batches for op in batch):
+                raise ValueError('Duplicate category label')
             batches.extend(json.loads(custom_assets.pop(asset)))
+            continue
+        if asset in cards:
+            # FU extends some vanilla previews with its own .patch.
+            # The source and layout were pinned above. Keep both patches.
+            if custom_assets[asset] != cards[asset]:
+                raise ValueError('Unexpected crafting preview: ' + asset)
             continue
         if asset in gear_labels:
             # Base-game labels have no FU write. Their exact source is guarded

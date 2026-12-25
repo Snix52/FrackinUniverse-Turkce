@@ -13,14 +13,17 @@ _rarity_data = Path(__file__).with_name('v116_rarities.json').read_text(encoding
 if hashlib.sha256(_rarity_data.encode('utf8')).hexdigest() != '4866b6303a5279005e89a86d5c5f26f19962a5722787d85df79a9c31b48bbd67':
     raise ValueError('Equipment rarity source drift')
 V116_RARITIES = json.loads(_rarity_data)
-LABEL_ASSETS = V114_TOOLTIPS.keys() | V116_RARITIES.keys()
+FURNACE = 'objects/crafting/upgradeablecraftingobjects/craftingfurnace/craftingfurnace.object'
+LABEL_ASSETS = V114_TOOLTIPS.keys() | V116_RARITIES.keys() | {FURNACE}
 
 
 def tooltip_batch(asset):
     # Starbound generates the English labels. Override only their display values
     # when the pinned item stats still match and no other mod supplied a tooltip.
     slots = both = None
-    if asset in V116_RARITIES:
+    if asset == FURNACE:
+        rarity = 'Essential'  # FU overrides the original Uncommon rarity.
+    elif asset in V116_RARITIES:
         rarity, both = V116_RARITIES[asset]
     else:
         rarity, slots = V114_TOOLTIPS[asset]
