@@ -21,6 +21,15 @@ def validate_manifest(manifest, catalog, review):
         raise ValueError('v0.80 scope/count drift')
     core = sorted([{k: r[k] for k in ('asset', 'pointer', 'en', 'tr')} for r in rows],
                   key=lambda r: (r['asset'], r['pointer']))
+    # Restore the exact X'ian item-name correction before older review layers.
+    gear = read(TOOLS.parent / 'docs/reviews/v116-radio-080.json')
+    if digest(gear) != '21f7062f5b2ac5d722b0ac92ed9d9114f151a438593071f7aa4e2e8cd938b662' or digest(core) != gear['rows_sha256']:
+        raise ValueError('v0.80 approved translation membership/content drift')
+    for asset, pointer, before, after in gear['changes']:
+        current = next(r for r in core if (r['asset'], r['pointer']) == (asset, pointer))
+        if current['tr'] != after:
+            raise ValueError('Unexpected Xian radio revision')
+        current['tr'] = before
     restore_review_copy('080', core)
     # Verify the exact terminology revision, then recover the previously
     # reviewed packet and check its original digest without changing it.

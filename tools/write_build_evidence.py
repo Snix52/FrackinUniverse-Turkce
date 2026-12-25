@@ -15,7 +15,7 @@ from pathlib import Path
 from custom_assets import load_custom_assets
 from character_layout import strip_layout
 from item_tooltips import V114_TOOLTIPS, tooltip_batch
-from rule_data import transfer_category
+from rule_data import protected_category
 
 TOOLS = Path(__file__).resolve().parent
 
@@ -187,6 +187,8 @@ def verify_package(path: Path, files: dict[str, bytes], stats: dict) -> None:
     missing_custom = set(custom) - set(files)
     if missing_custom:
         raise ValueError('Custom asset missing from package: ' + ', '.join(sorted(missing_custom)))
+    categories = 'items/categories.config.patch'
+    console = custom.pop(categories, None)
     fields = patches = raw = 0
     for name, data in files.items():
         if name == '_metadata':
@@ -200,6 +202,11 @@ def verify_package(path: Path, files: dict[str, bytes], stats: dict) -> None:
             continue
         patches += 1
         operations = json.loads(data)
+        if name == categories and console is not None:
+            suffix = json.loads(console)
+            if not suffix or operations[-len(suffix):] != suffix:
+                raise ValueError('Missing or modified Console category label')
+            operations = operations[:-len(suffix)]
         fields += verified_patch_fields(name, strip_layout(name[:-6], operations))
     if (fields, patches, raw, len(custom)) != (stats['fields'], stats['patch_assets'],
                                                stats['raw_assets'], stats.get('custom_assets', 0)):
@@ -292,7 +299,7 @@ def refresh_tracked(evidence: dict) -> None:
                   target_assets_total=units['patch_assets'] + units['raw_override_assets']
                                       + evidence.get('custom_game_assets', 0),
                   categories=dict(Counter(r.get('section', 'Uncategorized') for r in catalog['translations']
-                                          if not transfer_category(r['pointer'], r['en']))),
+                                          if not protected_category(r['pointer'], r['en']))),
                   checks={'static_qa': evidence['static_qa'], 'source_validation': evidence['source_validation'],
                           'zip_integrity': evidence['package']['zip_integrity'], 'root_install_tree_parity': 'PASS'},
                   documented_source_fixes=[{'asset': r['asset'], 'pointer': r['pointer'], 'qa': r['qa']}

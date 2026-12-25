@@ -9,7 +9,7 @@ from companion_labels import companion_labels, COST_FIELDS
 import argparse, copy, hashlib, json, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path, PurePosixPath
-from rule_data import rule as load_rule, transfer_category
+from rule_data import rule as load_rule, protected_category
 from qa_integrity import validate_project
 from qa_raw import verify_source_blob, validate_manifest_pin
 from write_build_evidence import verify_source, record_validation
@@ -795,7 +795,7 @@ def simulate(root,patch):
     return r
 
 def runtime_text(row):
-    return row['en'] if transfer_category(row['pointer'], row['en']) else row['tr']
+    return row['en'] if protected_category(row['pointer'], row['en']) else row['tr']
 
 
 def translation_patch(asset, rows):
@@ -803,7 +803,7 @@ def translation_patch(asset, rows):
     # CRLF inside many multiline strings whereas the pinned Git blobs use LF.
     batches=[]
     for r in rows:
-        if transfer_category(r['pointer'], r['en']):
+        if protected_category(r['pointer'], r['en']):
             continue
         values=[r['en']]
         values.extend(companion_labels(asset, r['pointer'], r['en'], r['tr']))
@@ -945,6 +945,16 @@ if len(V115_FIELDS) != 7555 or len(_V115_MANIFEST['translations']) != len(V115_F
     raise ValueError('v0.115 inventory drift')
 
 
+_V116_MANIFEST = json.loads(Path(__file__).with_name('v116_translations.json').read_text(encoding='utf-8'))
+V116_SHA256 = '84378ab30c40923093bc07430fb32d29b7833f8cd33af668b81635c710b168e1'
+if hashlib.sha256(json.dumps(_V116_MANIFEST['translations'], ensure_ascii=False, sort_keys=True,
+                             separators=(',', ':')).encode('utf8')).hexdigest() != V116_SHA256:
+    raise ValueError('v0.116 manifest changed')
+V116_FIELDS = {(r['asset'], r['pointer']) for r in _V116_MANIFEST['translations']}
+if len(V116_FIELDS) != 4111 or len(_V116_MANIFEST['translations']) != len(V116_FIELDS):
+    raise ValueError('v0.116 inventory drift')
+
+
 REQUIREMENT_INVENTORY = {
     'items/generic/crafting/titaniumore.item',
     'items/generic/crafting/polymer.item',
@@ -968,6 +978,8 @@ def allowed(a,p):
     if (a, p) in COST_FIELDS:
         return True
     if p == '/shortdescription' and a in REQUIREMENT_INVENTORY:
+        return True
+    if (a,p) in V116_FIELDS:
         return True
     if (a,p) in V115_FIELDS:
         return True
@@ -1409,7 +1421,7 @@ def main():
     patches={}
     emitted = []
     for a,rs in sorted(groups.items()):
-        emitted.extend(r for r in rs if not transfer_category(r['pointer'], r['en']))
+        emitted.extend(r for r in rs if not protected_category(r['pointer'], r['en']))
         patch=translation_patch(a,rs)
         fixture={'__qa_sentinel__':{'id':'unchanged_internal_id','cost':12345,'script':'/unchanged.lua'}}
         for r in rs:seed(fixture,r['pointer'],r['en'])
@@ -1525,11 +1537,11 @@ def main():
                 raise ValueError('Raw template/pinned build drift: ' + asset)
 
     custom_assets = load_custom_assets(Path(__file__).parent)
-    for asset in custom_assets:
-        if asset in raw_assets or asset.endswith('.patch') and asset[:-6] in patches:
+    for asset in list(custom_assets):
+        if asset in raw_assets or (asset.endswith('.patch') and asset[:-6] in patches
+                                   and asset != 'items/categories.config.patch'):
             raise ValueError('Custom asset collides with a translated asset: ' + asset)
-        # Starbound stacks .patch files from different mods. Our category
-        # patch may add the missing Console display label only.
+        # The custom fragment may only add or update the Console label.
         if asset == 'items/categories.config.patch':
             label = '/labels/Console'
             if json.loads(custom_assets[asset]) != [
@@ -1541,6 +1553,11 @@ def main():
                 raise ValueError('Unexpected Console label patch')
             if args.source_dir and label in (args.source_dir / asset).read_text(encoding='utf-8-sig'):
                 raise ValueError('FU already supplies the Console category label')
+            # Both sets of guarded operations must live in one .patch file.
+            batches = patches[asset[:-6]]
+            if any(op['path'] == label for batch in batches for op in batch):
+                raise ValueError('Duplicate Console category label')
+            batches.extend(json.loads(custom_assets.pop(asset)))
             continue
         if args.source_dir and asset != 'player.config.patch' and (args.source_dir / asset).exists():
             raise ValueError('Custom asset collides with pinned FU source: ' + asset)

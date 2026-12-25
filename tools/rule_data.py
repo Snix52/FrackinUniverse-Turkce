@@ -31,6 +31,15 @@ def transfer_category(pointer: str, source: str) -> bool:
     return pointer == '/category' and source.lower() in rule('FU_TRANSFER_CATEGORY_KEYS')
 
 
+# Mapped by /items/categories.config. Never replace an ID with its label.
+LABEL_IDS = frozenset(['chestarmour', 'detector', 'enviroProtectionPack', 'headarmour', 'hookshot', 'injector', 'itemUpgrader', 'legarmour', 'mechChip', 'mechPart', 'mechrepairtool', 'parasol', 'relocator', 'resourceItem', 'translocator', 'unusualRelic'])
+
+
+def protected_category(pointer: str, source: str) -> bool:
+    return (transfer_category(pointer, source)
+            or (pointer.endswith('/category') and source in LABEL_IDS))
+
+
 def render_terminology(policy: dict) -> str:
     lines = ['# FU TÜRKÇE Terminoloji Sözlüğü', '',
              '<!-- GENERATED: tools/locked_terms.json; python tools/qa_integrity.py --write-docs -->',

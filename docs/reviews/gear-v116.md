@@ -1,0 +1,26 @@
+# FU Türkçe v0.116 ekipman incelemesi
+
+Kaynak Frackin’ Universe 6.5.8, `bb58383c0d16c1152e3439e606b39ff82288b586`.
+
+| Denetlenen kapsam | Başlangıç | Etkin katalog | Ayrı tutulan |
+|---|---:|---:|---:|
+| Silah, zırh ve aktif ekipman | 2.307 | 2.306 | 1 |
+| Malzeme, tüketilebilir ve diğer eşyalar | 1.802 | 1.749 | 53 |
+| Kategori etiketleri | 56 | 56 | 0 |
+
+4.111 katalog alanı 2.096 dosyaya ait. 182 kategori kimliği oyun verisinde aynı kalır. Bunların görünen adları `items/categories.config` üzerinden çevrilir. Örneğin `mechPart` kimliği Mech Parçası olarak görünür. Altı alet türünde FU ortak Yükseltilebilir Alet etiketini kullanır. Eski Konsol işlemleri aynı yamaya ayrı koşullarla eklenir.
+
+## Sözlük ve oynanış
+
+- Breach Tabancası ve Breach Püskürtücü yükseltmelerinde envanter adı ve yükseltme simgesi korunur.
+- X'ian Soğanı envanter, zırh seti ve S.A.I.L. iletisinde aynı adla geçer. İletinin önceki incelemesi `v116-radio-080.json` üzerinden doğrulanır.
+- Kaynakta yalnızca `Replace` yazan dört renkli kostüm parçası yuvalarına göre adlandırıldı. Gizemli Glif ve eski ışık sensörü Gizemli Sembol ayrı nesnelerdir.
+- Sekiz karma satır sonu deseni ve 23 kurulu paket yazımı yalnızca doğrulanan dosya, alan ve metin değerinde eşleşir. Bilinmeyen bir karşılık değiştirilmez.
+- 26 eski üretim eşyasının 53 alanı `tools/v116_inactive.json` içinde saklanır. v0.19 dışlama kuralı korunur. Eski kayıtlar ve üçüncü taraf modlar bu eşyalara başvurabilir.
+- `fu_defaultunlockdiagnoser.activeitem` içindeki `/strings/logString` sadece geliştirici günlüğüne gider. Türkçe karşılığı “Soruna yol açabilecek varsayılan açılımlar” olarak kaydedildi. Oyuncu bildirimleri ayrı alanlardır.
+
+## Tekrarlanabilir denetim
+
+`tools/generate_v116.py --source <FU>` kaynak, kapsam, biçim, sözlük, görev ve araştırma bağlantılarını denetler. `tools/check_sources.py --source <FU>` geçmiş sürümleri de doğrular. Yeni testler `tools/tests/test_v116.py` içindedir.
+
+Yerel Steam kurulumunda chestojuice, pechajuice, akkimariacid, centensianliquid, ferron ve ironfilings için hedef dosyalar yok. Altı koşullu yamanın kaynak metinleri FU üzerinde denetlenebilir. Bu kurulumda oyun içi karşılıkları görüntülenemez.

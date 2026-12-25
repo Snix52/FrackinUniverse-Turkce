@@ -1425,6 +1425,26 @@ Durumlar: PROPOSED, APPROVED, REVIEW, LOCKED.
 | FTL Fuel Hatch | v0.115 eşya ve arayüz | Nesne | FTL Yakıt Kapağı | - | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
 | Ship Locker | v0.115 eşya ve arayüz | Nesne | Gemi Dolabı | - | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
 | Tech Station | v0.115 eşya ve arayüz | Nesne | Tech İstasyonu | - | LOCKED | Envanter ile görev ve araştırma adlarını tutarlı tut. |
+| Mech Repair Tool | Ekipman ve eşya adları | Ekipman | Mech Onarım Aleti | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Kinetic Field | Ekipman ve eşya adları | Ekipman | Kinetik Alan | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Material Mod Placer | Ekipman ve eşya adları | Ekipman | Malzeme Kaplama Aleti | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Item Magnet | Ekipman ve eşya adları | Ekipman | Eşya Mıknatısı | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Multi-ore Detector | Ekipman ve eşya adları | Ekipman | Çoklu Cevher Dedektörü | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Precision Ore Detector | Ekipman ve eşya adları | Ekipman | Hassas Cevher Dedektörü | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Cave Detector | Ekipman ve eşya adları | Ekipman | Mağara Dedektörü | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Cave Detector MKII | Ekipman ve eşya adları | Ekipman | Mağara Dedektörü MKII | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Repulsor Field | Ekipman ve eşya adları | Ekipman | İtme Alanı | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Flak Cannon | Ekipman ve eşya adları | Ekipman | Uçaksavar Topu | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Auto-Medic | Ekipman ve eşya adları | Ekipman | Otomatik Tedavi | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Stimulant Rig | Ekipman ve eşya adları | Ekipman | Uyarıcı Düzeneği | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Beam Rifle | Ekipman ve eşya adları | Ekipman | Işın Tüfeği | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Automatic Shotgun | Ekipman ve eşya adları | Ekipman | Otomatik Pompalı Tüfek | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Ammo Belt | Ekipman ve eşya adları | Ekipman | Mühimmat Kemeri | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Mech Module | Ekipman ve eşya adları | Ekipman | Mech Modülü | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Dodge Techs | Ekipman ve eşya adları | Ekipman | Kaçınma Teknolojileri | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Ammo Belt I | Ekipman ve eşya adları | Ekipman | Mühimmat Kemeri I | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Energy Shell | Ekipman ve eşya adları | Ekipman | Enerji Kabuğu | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
+| Health Regen | Ekipman ve eşya adları | Ekipman | Can Yenilenmesi | - | LOCKED | Envanter ve ekipman açıklamalarında aynı adı kullan. |
 
 ## Kural
 

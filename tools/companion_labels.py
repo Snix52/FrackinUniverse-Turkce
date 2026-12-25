@@ -94,7 +94,7 @@ STAGE_LABELS = {
 
 _texts = json.loads(Path(__file__).with_name('companion_texts.json').read_bytes())
 if hashlib.sha256(json.dumps(_texts, ensure_ascii=False, sort_keys=True,
-                             separators=(',', ':')).encode('utf8')).hexdigest() != 'fb5cccf846703d019d92e96de77b0dc81a7d4fc81914e8de0cc13b8a93a1bb4c':
+                             separators=(',', ':')).encode('utf8')).hexdigest() != 'dc9ee8ff0cddb47693d652d2116ba24705c3e9f5acc7d46ffc904a3a8eb4b777':
     raise ValueError('Companion text revision drift')
 TEXT_ALIASES = {(a, p, en, tr): alias for a, p, en, tr, alias in _texts}
 
