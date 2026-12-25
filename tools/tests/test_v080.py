@@ -70,6 +70,9 @@ class V080Tests(unittest.TestCase):
         count = 0
         revision = read(TOOLS.parent / 'docs/reviews/v115-radio-080.json')
         changes = {(a, p): (old, new) for a, p, old, new in revision['changes']}
+        equipment = read(TOOLS.parent / 'docs/reviews/v116-references.json')['080']
+        changes.update({(a, p): (old, new) for a, p, old, new in equipment['changes']
+                        if p == '/pickupCinnabar/text'})
         for correction in self.review['corrections']:
             row = dict(correction['occurrences'][0], en=correction['en'], tr=correction['after'])
             key = row['asset'], row['pointer']
