@@ -28,4 +28,9 @@ def load_custom_assets(tools: Path) -> dict[str, bytes]:
     discovered = {p.relative_to(root).as_posix() for p in root.rglob('*') if p.is_file()}
     if discovered != set(files):
         raise ValueError('Unlisted custom assets: ' + repr(sorted(discovered - set(files))))
+    from item_tooltips import equipment_patches
+    labels = equipment_patches(tools)
+    if files.keys() & labels.keys():
+        raise ValueError('Duplicate equipment label patch')
+    files.update(labels)
     return files

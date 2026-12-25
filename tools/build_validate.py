@@ -1537,6 +1537,8 @@ def main():
                 raise ValueError('Raw template/pinned build drift: ' + asset)
 
     custom_assets = load_custom_assets(Path(__file__).parent)
+    from item_tooltips import equipment_patches
+    gear_labels = equipment_patches(Path(__file__).parent)
     for asset in list(custom_assets):
         if asset in raw_assets or (asset.endswith('.patch') and asset[:-6] in patches
                                    and asset != 'items/categories.config.patch'):
@@ -1558,6 +1560,26 @@ def main():
             if any(op['path'] == label for batch in batches for op in batch):
                 raise ValueError('Duplicate Console category label')
             batches.extend(json.loads(custom_assets.pop(asset)))
+            continue
+        if asset in gear_labels:
+            # Base-game labels have no FU write. Their exact source is guarded
+            # in the patch, and the independent manifest is hash-pinned.
+            if args.source_dir:
+                target = asset[:-6]
+                base = args.source_dir / target
+                doc = parse_jsonc(base.read_text(encoding='utf-8-sig')) if base.is_file() else None
+                cache = {}
+                seen = set()
+                for check, _ in json.loads(gear_labels[asset]):
+                    pointer = check['path']
+                    if pointer in seen:  # Known companion spelling, not a FU source.
+                        continue
+                    seen.add(pointer)
+                    touched, value = source_patch_value(target, pointer, args.source_dir, cache)
+                    if doc is not None and not touched:
+                        touched, value = True, read_at(doc, pointer)
+                    if touched and value != check['value']:
+                        raise ValueError('Tooltip source mismatch: ' + target + pointer)
             continue
         if args.source_dir and asset != 'player.config.patch' and (args.source_dir / asset).exists():
             raise ValueError('Custom asset collides with pinned FU source: ' + asset)

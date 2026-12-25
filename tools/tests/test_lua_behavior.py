@@ -98,6 +98,24 @@ class LuaBehaviorTests(unittest.TestCase):
             with self.subTest(name=name):
                 self.assertEqual(status, 'PASS', detail)
 
+    def test_generated_equipment_labels_only_affect_display(self):
+        helper = TOOLS / 'custom_assets/scripts/fu_tr_equipment.lua'
+        self.execute(helper.read_text(encoding='utf8') + """
+            local labels = {speedLabel = 2.3}
+            local item = {rarity = "Common", twoHanded = true, tooltipFields = labels}
+            fuTrEquipmentLabels(item, {})
+            assert(labels.rarityLabel == "Yaygın" and labels.handednessLabel == "Çift Elli")
+            assert(labels.speedLabel == 2.3 and item.twoHanded and item.rarity == "Common")
+            item.tooltipFields = {}
+            fuTrEquipmentLabels(item, {twoHanded=false, rarity="rare"})
+            assert(item.tooltipFields.handednessLabel == "Tek Elli")
+            assert(item.tooltipFields.rarityLabel == "Nadir")
+            item.tooltipFields = {rarityLabel="existing", handednessLabel="custom"}
+            fuTrEquipmentLabels(item, {})
+            assert(item.tooltipFields.rarityLabel == "existing")
+            assert(item.tooltipFields.handednessLabel == "custom")
+        """)
+
     def test_every_raw_override_is_valid_lua(self):
         files=sorted(MOD.rglob('*.lua'))
         expected={s['asset'] for name in ('raw_text_translations.json','raw_runtime_overrides.json')

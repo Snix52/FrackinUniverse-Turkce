@@ -1,4 +1,5 @@
 """Guarded Starbound display labels shared by the builder and package verifier."""
+import hashlib
 import json
 from pathlib import Path
 
@@ -19,3 +20,24 @@ def tooltip_batch(asset):
         ops.append({'op': 'test', 'path': '/slotCount', 'value': slots})
         fields['slotCountLabel'] = f'{slots} yuva'
     return ops + [{'op': 'add', 'path': '/tooltipFields', 'value': fields}]
+
+
+def equipment_patches(tools):
+    """Generate guarded display-only patches separately from the item catalog."""
+    path = tools / 'v116_tooltips.json'
+    if not path.is_file() and tools != Path(__file__).resolve().parent:
+        return {}
+    data = path.read_text(encoding='utf-8')
+    if hashlib.sha256(data.encode('utf8')).hexdigest() != '8633da4ab303a0a80708accc9e1ff759d01e5729fd21ac8d3954b517c77191bc':
+        raise ValueError('Equipment label revision drift')
+    files = {}
+    for asset, labels in json.loads(data).items():
+        operations = []
+        for pointer, (source, target, *aliases) in labels.items():
+            if not pointer.endswith('/value') or not source or not target:
+                raise ValueError('Invalid equipment label ' + pointer)
+            for value in (source, *aliases):
+                operations.append([{'op': 'test', 'path': pointer, 'value': value},
+                                   {'op': 'replace', 'path': pointer, 'value': target}])
+        files[asset + '.patch'] = (json.dumps(operations, ensure_ascii=False, indent=2) + '\n').encode('utf8')
+    return files

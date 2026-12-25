@@ -25,3 +25,9 @@ Kaynak Frackin’ Universe 6.5.8, `bb58383c0d16c1152e3439e606b39ff82288b586`.
 `tools/generate_v116.py --source <FU>` kaynak, kapsam, biçim, sözlük, görev ve araştırma bağlantılarını denetler. `tools/check_sources.py --source <FU>` geçmiş sürümleri de doğrular. Yeni testler `tools/tests/test_v116.py` içindedir.
 
 Yerel Steam kurulumunda chestojuice, pechajuice, akkimariacid, centensianliquid, ferron ve ironfilings için hedef dosyalar yok. Altı koşullu yamanın kaynak metinleri FU üzerinde denetlenebilir. Bu kurulumda oyun içi karşılıkları görüntülenemez.
+
+## Ekipman kartları
+
+Katalog dışındaki 47 kart şablonunun 252 başlığı `tools/v116_tooltips.json` içinde ayrı tutulur. Her işlem yalnızca tam kaynak veya tanınan Türkçe karşılık eşleştiğinde çalışır. On farklı paket yazımı kapsanır. Eşya alanı yüzdesine bu başlıklar eklenmez.
+
+FU sürümüne sabitlenmiş 15 eşya oluşturma betiği sınıf, kullanım, nadirlik ve saldırı etiketlerini gösterir. Betikler `raw_runtime_overrides.json` üzerinden kaynak hash’iyle doğrulanır. Aynı betiklere müdahale eden modlarla yükleme sırası önemlidir. Yeni FU sürümüne geçerken bu betikleri tekrar doğrula.

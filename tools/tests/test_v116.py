@@ -82,6 +82,22 @@ class EquipmentTests(unittest.TestCase):
             name = gate.build.COLOR.sub('', index[item, '/shortdescription']['tr'])
             self.assertIn(name, index[asset, path]['tr'])
 
+    def test_tooltip_fields_match_only_known_strings(self):
+        import json
+        from item_tooltips import equipment_patches
+        labels = gate.read(TOOLS / 'v116_tooltips.json')
+        self.assertEqual(sum(map(len, labels.values())), 252)
+        patches = equipment_patches(TOOLS)
+        self.assertEqual(len(patches), 47)
+        for asset, fields in labels.items():
+            patch = json.loads(patches[asset + '.patch'])
+            for pointer, (source, target, *aliases) in fields.items():
+                for value in (source, *aliases, 'Özel mod başlığı'):
+                    root = {}
+                    gate.build.seed(root, pointer, value)
+                    result = gate.build.read_at(gate.build.simulate(root, patch), pointer)
+                    self.assertEqual(result, value if value == 'Özel mod başlığı' else target)
+
     def test_equipment_rules(self):
         for r in self.rows:
             self.assertTrue(gate.build.allowed(r['asset'], r['pointer']))

@@ -129,6 +129,406 @@
           "expected_count": 1
         }
       ]
+    },
+    {
+      "asset": "items/buildscripts/buildboomerang.lua",
+      "source_blob_sha": "36af6dceeee015f08063a22ebdbbe349163015b6",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildbow.lua",
+      "source_blob_sha": "2c2632dadcdf896c10d33970d0a97931df647a99",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\t\tconfig.tooltipFields.critChanceTitleLabel = \"^orange;Crit %^reset;\"",
+          "new": "\t\tconfig.tooltipFields.critChanceTitleLabel = \"^orange;Krit %^reset;\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.critBonusTitleLabel = \"^yellow;C.Dmg%^reset;\"",
+          "new": "\t\tconfig.tooltipFields.critBonusTitleLabel = \"^yellow;K.Has%^reset;\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildfist.lua",
+      "source_blob_sha": "ef1ea0ff6747b15e0c6b62fa80a8506203cc9697",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\t\tconfig.tooltipFields.comboFinisherTitleLabel = \"Finisher:\"",
+          "new": "\t\tconfig.tooltipFields.comboFinisherTitleLabel = \"Bitirici:\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.comboFinisherLabel = config.comboFinisher.name or \"unknown\"",
+          "new": "\t\tconfig.tooltipFields.comboFinisherLabel = config.comboFinisher.name or \"bilinmiyor\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.comboStepsTitleLabel = \"Combo Steps:\"",
+          "new": "\t\tconfig.tooltipFields.comboStepsTitleLabel = \"Kombo Adımı:\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildfood.lua",
+      "source_blob_sha": "7690e58b1edc7262ae4fe2a01a3a9cb1a625a1c7",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\tconfig.tooltipFields.foodValueLabel = \"Food: ^green;\"..(config.foodValue or 0)..\"^reset;\"",
+          "new": "\tconfig.tooltipFields.foodValueLabel = \"Yiyecek: ^green;\"..(config.foodValue or 0)..\"^reset;\"",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildfuoverheatweapon.lua",
+      "source_blob_sha": "8b5c0e7685191d4477eddfa1d5e4991696aa2165",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\t\t\tconfig.tooltipFields.primaryAbilityTitleLabel = \"Primary:\"",
+          "new": "\t\t\tconfig.tooltipFields.primaryAbilityTitleLabel = \"Birincil:\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\tconfig.tooltipFields.primaryAbilityLabel = config.primaryAbility.name or \"unknown\"",
+          "new": "\t\t\tconfig.tooltipFields.primaryAbilityLabel = config.primaryAbility.name or \"bilinmiyor\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Special:\"",
+          "new": "\t\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Özel:\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\tconfig.tooltipFields.altAbilityLabel = config.altAbility.name or \"unknown\"",
+          "new": "\t\t\tconfig.tooltipFields.altAbilityLabel = config.altAbility.name or \"bilinmiyor\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildmechpart.lua",
+      "source_blob_sha": "fbdb04c8530cf781c2aa7dcede3a424e57479ab2",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildunrandweapon.lua",
+      "source_blob_sha": "5c63a6ef8d118aea5a477538d509a20a373f0338",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\t\t\t\tconfig.tooltipFields.damagePerShotTitleLabel=\"Damage Per Projectile:\"",
+          "new": "\t\t\t\tconfig.tooltipFields.damagePerShotTitleLabel=\"Mermi Başına Hasar:\"",
+          "expected_count": 2
+        },
+        {
+          "old": "\t\t\tconfig.tooltipFields.primaryAbilityTitleLabel = \"Primary:\"",
+          "new": "\t\t\tconfig.tooltipFields.primaryAbilityTitleLabel = \"Birincil:\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\tconfig.tooltipFields.primaryAbilityLabel = primaryAbility.name or \"unknown\"",
+          "new": "\t\t\tconfig.tooltipFields.primaryAbilityLabel = primaryAbility.name or \"bilinmiyor\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Special:\"",
+          "new": "\t\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Özel:\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\tconfig.tooltipFields.altAbilityLabel = altAbility.name or \"unknown\"",
+          "new": "\t\t\tconfig.tooltipFields.altAbilityLabel = altAbility.name or \"bilinmiyor\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildweapon.lua",
+      "source_blob_sha": "d77f0680af811939a10b9c968e6ca747120f80f2",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\t\t\tconfig.tooltipFields.damagePerShotTitleLabel=\"Damage Per Projectile:\"",
+          "new": "\t\t\tconfig.tooltipFields.damagePerShotTitleLabel=\"Mermi Başına Hasar:\"",
+          "expected_count": 2
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.primaryAbilityTitleLabel = \"Primary:\"",
+          "new": "\t\tconfig.tooltipFields.primaryAbilityTitleLabel = \"Birincil:\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.primaryAbilityLabel = primaryAbility.name or \"unknown\"",
+          "new": "\t\tconfig.tooltipFields.primaryAbilityLabel = primaryAbility.name or \"bilinmiyor\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Special:\"",
+          "new": "\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Özel:\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.altAbilityLabel = altAbility.name or \"unknown\"",
+          "new": "\t\tconfig.tooltipFields.altAbilityLabel = altAbility.name or \"bilinmiyor\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/buildwhip.lua",
+      "source_blob_sha": "e358b763012a7bbee1d3f0e265a9ea15190bf68e",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Special:\"",
+          "new": "\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Özel:\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.altAbilityLabel = altAbility.name or \"unknown\"",
+          "new": "\t\tconfig.tooltipFields.altAbilityLabel = altAbility.name or \"bilinmiyor\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/fubuildarmor.lua",
+      "source_blob_sha": "c3d47e97454c8655272053ac756b0c3d471cca93",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\tphysicalResistance={label=\"physicalResLabel\",friendly=\" Phys.\"},",
+          "new": "\tphysicalResistance={label=\"physicalResLabel\",friendly=\" Fiz.\"},",
+          "expected_count": 1
+        },
+        {
+          "old": "\tfireResistance={label=\"fireResLabel\",friendly=\" Fire\"},",
+          "new": "\tfireResistance={label=\"fireResLabel\",friendly=\" Ateş\"},",
+          "expected_count": 1
+        },
+        {
+          "old": "\ticeResistance={label=\"iceResLabel\",friendly=\" Ice\"},",
+          "new": "\ticeResistance={label=\"iceResLabel\",friendly=\" Buz\"},",
+          "expected_count": 1
+        },
+        {
+          "old": "\tpoisonResistance={label=\"poisonResLabel\",friendly=\" Poison\"},",
+          "new": "\tpoisonResistance={label=\"poisonResLabel\",friendly=\" Zehir\"},",
+          "expected_count": 1
+        },
+        {
+          "old": "\telectricResistance={label=\"electricResLabel\",friendly=\" Elec.\"},",
+          "new": "\telectricResistance={label=\"electricResLabel\",friendly=\" Elek.\"},",
+          "expected_count": 1
+        },
+        {
+          "old": "\tcosmicResistance={label=\"cosmicResLabel\",friendly=\" Cosmic\"},",
+          "new": "\tcosmicResistance={label=\"cosmicResLabel\",friendly=\" Kozmik\"},",
+          "expected_count": 1
+        },
+        {
+          "old": "\tshadowResistance={label=\"shadowResLabel\",friendly=\" Shadow\"},",
+          "new": "\tshadowResistance={label=\"shadowResLabel\",friendly=\" Gölge\"},",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.upgradeLabel = \"^cyan;Upgradeable^reset;\"",
+          "new": "\t\tconfig.tooltipFields.upgradeLabel = \"^cyan;Yükseltilebilir^reset;\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\tresistanceText=\"\\n^green;^reset; Resists: \"",
+          "new": "\t\t\tresistanceText=\"\\n^green;^reset; Dirençler: \"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tresistanceInfo[\"balance\"]=((resistanceInfo2[\"balanced\"] or (resistanceInfo2[\"defensive\"] and resistanceInfo2[\"offensive\"])) and \"Balanced\") or (resistanceInfo2[\"defensive\"] and \"Tank\") or (resistanceInfo2[\"offensive\"] and \"Offensive\")",
+          "new": "\t\tresistanceInfo[\"balance\"]=((resistanceInfo2[\"balanced\"] or (resistanceInfo2[\"defensive\"] and resistanceInfo2[\"offensive\"])) and \"Dengeli\") or (resistanceInfo2[\"defensive\"] and \"Tank\") or (resistanceInfo2[\"offensive\"] and \"Saldırı\")",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tresistanceInfo[\"range\"]=((resistanceInfo2[\"ranged\"] and not resistanceInfo2[\"melee\"]) and \"Ranged\") or ((resistanceInfo2[\"melee\"] and not resistanceInfo2[\"ranged\"]) and \"Melee\")",
+          "new": "\t\tresistanceInfo[\"range\"]=((resistanceInfo2[\"ranged\"] and not resistanceInfo2[\"melee\"]) and \"Menzilli\") or ((resistanceInfo2[\"melee\"] and not resistanceInfo2[\"ranged\"]) and \"Yakın Dövüş\")",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tresistanceInfo[\"explorer\"]=resistanceInfo2[\"explorer\"] and \"Explorer\"",
+          "new": "\t\tresistanceInfo[\"explorer\"]=resistanceInfo2[\"explorer\"] and \"Kâşif\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tresistanceInfo[\"specialist\"]=resistanceInfo2[\"specialist\"] and \"Specialist\"",
+          "new": "\t\tresistanceInfo[\"specialist\"]=resistanceInfo2[\"specialist\"] and \"Uzman\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tresistanceInfo[\"hyper\"]=resistanceInfo2[\"hyper\"] and \"Hyper\"",
+          "new": "\t\tresistanceInfo[\"hyper\"]=resistanceInfo2[\"hyper\"] and \"Hiper\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\tresistanceText=\"\\n^green;^reset; Class: \"",
+          "new": "\t\t\tresistanceText=\"\\n^green;^reset; Sınıf: \"",
+          "expected_count": 1
+        },
+        {
+          "old": "\treturn config, parameters\nend\n\n",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters\nend\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/fubuildchakram.lua",
+      "source_blob_sha": "c7fb14a5878031928107f251b9ddca2a27591aea",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\treturn config, parameters\nend\n\n",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters\nend\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/fubuildmagnorb.lua",
+      "source_blob_sha": "656ea949aad4d30c262fc0ca7708f3a0bed34cc7",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/fubuildunrandshield.lua",
+      "source_blob_sha": "91617ae2390d42121c75003bf30b236dec77b7e7",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/neb-buildbow.lua",
+      "source_blob_sha": "2eb81ebafdc4984a157f48627eab0ebaa6c0b400",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\t\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Special:\"",
+          "new": "\t\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Özel:\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\tconfig.tooltipFields.altAbilityLabel = altAbility.name or \"unknown\"",
+          "new": "\t\t\tconfig.tooltipFields.altAbilityLabel = altAbility.name or \"bilinmiyor\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\t\tconfig.tooltipFields.critChanceTitleLabel = \"^orange;Crit %^reset;\"",
+          "new": "\t\t\t\tconfig.tooltipFields.critChanceTitleLabel = \"^orange;Krit %^reset;\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\t\tconfig.tooltipFields.critBonusTitleLabel = \"^yellow;C.Dmg%^reset;\"",
+          "new": "\t\t\t\tconfig.tooltipFields.critBonusTitleLabel = \"^yellow;K.Has%^reset;\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/buildscripts/neb-buildrandombow.lua",
+      "source_blob_sha": "5ecfa0f7f40044edf668c66525d8f1a889a6b19f",
+      "reason": "FU ekipman kartlarında yalnızca görünen başlık, sınıf ve nadirlik etiketlerini Türkçeleştirir.",
+      "replacements": [
+        {
+          "old": "\t\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Special:\"",
+          "new": "\t\t\tconfig.tooltipFields.altAbilityTitleLabel = \"Özel:\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\tconfig.tooltipFields.altAbilityLabel = config.altAbility.name or \"unknown\"",
+          "new": "\t\t\tconfig.tooltipFields.altAbilityLabel = config.altAbility.name or \"bilinmiyor\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\t\tconfig.tooltipFields.critChanceTitleLabel = \"^orange;Crit %^reset;\"",
+          "new": "\t\t\t\tconfig.tooltipFields.critChanceTitleLabel = \"^orange;Krit %^reset;\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\t\tconfig.tooltipFields.critBonusTitleLabel = \"^yellow;C.Dmg%^reset;\"",
+          "new": "\t\t\t\tconfig.tooltipFields.critBonusTitleLabel = \"^yellow;K.Has%^reset;\"",
+          "expected_count": 1
+        },
+        {
+          "old": "\treturn config, parameters",
+          "new": "\trequire \"/scripts/fu_tr_equipment.lua\"\n\tfuTrEquipmentLabels(config, parameters)\n\treturn config,parameters",
+          "expected_count": 1
+        }
+      ]
     }
   ]
 }
