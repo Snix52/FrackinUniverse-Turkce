@@ -31,3 +31,5 @@ Yerel Steam kurulumunda chestojuice, pechajuice, akkimariacid, centensianliquid,
 Katalog dışındaki 47 kart şablonunun 252 başlığı `tools/v116_tooltips.json` içinde ayrı tutulur. Her işlem yalnızca tam kaynak veya tanınan Türkçe karşılık eşleştiğinde çalışır. On farklı paket yazımı kapsanır. Eşya alanı yüzdesine bu başlıklar eklenmez.
 
 FU sürümüne sabitlenmiş 15 eşya oluşturma betiği sınıf, kullanım, nadirlik ve saldırı etiketlerini gösterir. Betikler `raw_runtime_overrides.json` üzerinden kaynak hash’iyle doğrulanır. Aynı betiklere müdahale eden modlarla yükleme sırası önemlidir. Yeni FU sürümüne geçerken bu betikleri tekrar doğrula.
+
+Özel eşya oluşturma betiği veya mevcut kart verisi olmayan 2.078 eşya için `v116_rarities.json` içindeki nadirlik değeri korunur. Türkçe metin yalnızca kartta gösterilir. 256 eşya için tek ve çift el kullanımı aynı biçimde doğrulanır. Eşyanın kendi kart verisi varsa bu işlem atlanır.

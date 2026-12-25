@@ -98,6 +98,18 @@ class EquipmentTests(unittest.TestCase):
                     result = gate.build.read_at(gate.build.simulate(root, patch), pointer)
                     self.assertEqual(result, value if value == 'Özel mod başlığı' else target)
 
+    def test_rarity_never_changes_existing_fields(self):
+        from item_tooltips import V116_RARITIES
+        self.assertEqual(len(V116_RARITIES), 2078)
+        asset = 'items/materials/fukirhosstairs2.matitem'
+        patch = [gate.build.tooltip_batch(asset)]
+        base = {'rarity': 'Common', 'materialId': 6017}
+        result = gate.build.simulate(base, patch)
+        self.assertEqual(result.pop('tooltipFields'), {'rarityLabel': 'Yaygın'})
+        self.assertEqual(result, base)
+        for changed in (dict(base, rarity='Rare'), dict(base, tooltipFields={'other': 'abc'})):
+            self.assertEqual(gate.build.simulate(changed, patch), changed)
+
     def test_equipment_rules(self):
         for r in self.rows:
             self.assertTrue(gate.build.allowed(r['asset'], r['pointer']))

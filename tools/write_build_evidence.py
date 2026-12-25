@@ -14,7 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from custom_assets import load_custom_assets
 from character_layout import strip_layout
-from item_tooltips import V114_TOOLTIPS, tooltip_batch
+from item_tooltips import LABEL_ASSETS, V114_TOOLTIPS, tooltip_batch
 from rule_data import protected_category
 
 TOOLS = Path(__file__).resolve().parent
@@ -128,7 +128,7 @@ def verified_patch_fields(name: str, operations: list) -> int:
     if not isinstance(operations, list) or not operations:
         raise ValueError('Invalid patch operations: ' + name)
     asset = name.removesuffix('.patch')
-    if asset in V114_TOOLTIPS:
+    if asset in LABEL_ASSETS:
         if len(operations) < 2 or operations[-1] != tooltip_batch(asset):
             raise ValueError('Missing or modified item tooltip: ' + name)
         # Generated labels are independent of the catalog field count.

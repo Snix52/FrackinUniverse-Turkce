@@ -15,7 +15,7 @@ from qa_raw import verify_source_blob, validate_manifest_pin
 from write_build_evidence import verify_source, record_validation
 from custom_assets import load_custom_assets
 from character_layout import layout_batches
-from item_tooltips import V114_MANIFEST, V114_TOOLTIPS, tooltip_batch
+from item_tooltips import V114_MANIFEST, LABEL_ASSETS, V114_TOOLTIPS, tooltip_batch
 
 COLOR=re.compile(r'\^[^;\s]*;')
 CONTROL=re.compile(r'\[(?![^\]]*\^)[^\]]+\]|<[^>]+>')
@@ -821,7 +821,7 @@ def translation_patch(asset, rows):
         for value in dict.fromkeys(values):
             batches.append([{'op':'test','path':r['pointer'],'value':value},
                             {'op':'replace','path':r['pointer'],'value':r['tr']}])
-    if batches and asset in V114_TOOLTIPS:
+    if batches and asset in LABEL_ASSETS:
         batches.append(tooltip_batch(asset))
     return batches
 

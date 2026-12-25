@@ -90,6 +90,15 @@ def main():
     validate_manifest(manifest, catalog, inactive)
     validate_source(manifest['translations'] + inactive['rows'], source)
     rows = catalog['translations']
+    from item_tooltips import V116_RARITIES
+    for asset, (rarity, both) in V116_RARITIES.items():
+        data = build.parse_jsonc((source / asset).read_text(encoding='utf-8-sig'))
+        if (data.get('rarity') != rarity or data.get('builder') or 'tooltipFields' in data
+                or (both is not None and data.get('twoHanded') is not both)):
+            raise ValueError('Item tooltip source drift: ' + asset)
+        result = build.simulate(data, [build.tooltip_batch(asset)])
+        if not result.pop('tooltipFields', {}).get('rarityLabel') or result != data:
+            raise ValueError('Item tooltip changed gameplay data: ' + asset)
     check_targets(source, build.parse_jsonc, rows)
     targets = check_gather_items(source, build.parse_jsonc, rows)
     refs = check_references(rows)

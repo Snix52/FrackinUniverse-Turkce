@@ -9,13 +9,27 @@ RARITY_LABELS = {'common': 'Yaygın', 'uncommon': 'Sıra Dışı', 'rare': 'Nadi
                  'legendary': 'Efsanevi', 'essential': 'Temel'}
 
 
+_rarity_data = Path(__file__).with_name('v116_rarities.json').read_text(encoding='utf8')
+if hashlib.sha256(_rarity_data.encode('utf8')).hexdigest() != '4866b6303a5279005e89a86d5c5f26f19962a5722787d85df79a9c31b48bbd67':
+    raise ValueError('Equipment rarity source drift')
+V116_RARITIES = json.loads(_rarity_data)
+LABEL_ASSETS = V114_TOOLTIPS.keys() | V116_RARITIES.keys()
+
+
 def tooltip_batch(asset):
     # Starbound generates the English labels. Override only their display values
     # when the pinned item stats still match and no other mod supplied a tooltip.
-    rarity, slots = V114_TOOLTIPS[asset]
+    slots = both = None
+    if asset in V116_RARITIES:
+        rarity, both = V116_RARITIES[asset]
+    else:
+        rarity, slots = V114_TOOLTIPS[asset]
     fields = {'rarityLabel': RARITY_LABELS[rarity.lower()]}
     ops = [{'op': 'test', 'path': '/tooltipFields', 'inverse': True},
            {'op': 'test', 'path': '/rarity', 'value': rarity}]
+    if both is not None:
+        ops.append({'op': 'test', 'path': '/twoHanded', 'value': both})
+        fields['handednessLabel'] = 'Çift Elli' if both else 'Tek Elli'
     if slots is not None:
         ops.append({'op': 'test', 'path': '/slotCount', 'value': slots})
         fields['slotCountLabel'] = f'{slots} yuva'
