@@ -111,13 +111,14 @@ def preview_patches(tools):
 
 # Additional category IDs used verbatim by FU objects.
 CATEGORIES = {
+    'playerstation': 'Uzay İstasyonu', 'reactormagnet': 'Reaktör Mıknatısı',
     'Smart Box': 'Akıllı Kutu', 'container': 'Depo', 'Other': 'Diğer', 'Unhandled': 'Tanınmayan',
     'Chunk Loader': 'Bölge Yükleyici', 'Decoration': 'Dekoratif', 'petbed': 'Evcil Hayvan Yatağı',
     'pot': 'Saksı', '^orange;Extraction Device^reset;': '^orange;Çıkarma Cihazı^reset;',
     '^orange;Centrifuge^reset;': '^orange;Santrifüj^reset;',
 }
 DIGESTS = {
-    'production_text.json': 'f2f006931b404816c3922286b07d1938becead49a5536074c39bbd3d50be6057',
+    'production_text.json': 'f3e664ebe81dc841df6253e8f97715bc45e802ab54e5f9327aa55d2989a96df7',
     'production_layouts.json': '51f3890a992ecb0496fcd5555cf2a85de193a80c12bb582926167c5a2b243180',
 }
 

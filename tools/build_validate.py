@@ -965,6 +965,16 @@ if len(V117_FIELDS) != 2794 or len(_V117_MANIFEST['translations']) != len(V117_F
     raise ValueError('v0.117 inventory drift')
 
 
+_V118_MANIFEST = json.loads(Path(__file__).with_name('v118_translations.json').read_text(encoding='utf-8'))
+V118_SHA256 = '57318a5940e739db7d22a9daaae00e7a5e912b22964d7cbdef62d396f7932cab'
+if hashlib.sha256(json.dumps(_V118_MANIFEST['translations'], ensure_ascii=False, sort_keys=True,
+                             separators=(',', ':')).encode('utf8')).hexdigest() != V118_SHA256:
+    raise ValueError('v0.118 manifest changed')
+V118_FIELDS = {(r['asset'], r['pointer']) for r in _V118_MANIFEST['translations']}
+if len(V118_FIELDS) != 1340 or len(_V118_MANIFEST['translations']) != len(V118_FIELDS):
+    raise ValueError('v0.118 inventory drift')
+
+
 REQUIREMENT_INVENTORY = {
     'items/generic/crafting/titaniumore.item',
     'items/generic/crafting/polymer.item',
@@ -1001,6 +1011,8 @@ def allowed(a,p):
             return True
         if a.endswith('.weaponability') and p == '/ability/name':
             return True
+    if (a,p) in V118_FIELDS:
+        return True
     if (a,p) in V117_FIELDS:
         return True
     if (a,p) in V116_FIELDS:
