@@ -1,45 +1,44 @@
-# Frackin' Universe Türkçe
+# Starbound – Frackin' Universe Türkçe Yama
 
-Starbound'daki Frackin' Universe modu için Türkçe çeviri. Ana Frackin' Universe modunun kurulu olması gerekir.
+**[Steam Atölyesi’nde FU Türkçe’ye abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=3805257011)** · [Gerekli ana mod](https://steamcommunity.com/sharedfiles/filedetails/?id=729480149) · [Steam sürüm notları](https://steamcommunity.com/sharedfiles/filedetails/changelog/3805257011)
 
-**Güncel paket:** v0.79.0 Beta · **Hedef FU sürümü:** 6.5.8
+Frackin’ Universe Türkçe Yama, Starbound’un Frackin’ Universe (FU) modundaki görevleri, araştırma ağaçlarını, üretim tariflerini ve eşya açıklamalarını Türkçeleştirir. Görevde istenen eşyayı araştırma ve üretim menülerinde aynı Türkçe adla bulabilmen için terimleri birlikte kontrol ediyoruz.
 
-[Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3805257011) · [ZIP indir](dist/FU_Turkce_v0.79.0_Beta.zip) · [Sürüm notları](CHANGELOG.md)
+**Steam sürümü v0.127.0 Beta** · Frackin’ Universe 6.5.8 · **56.783 / 56.783** doğrulanmış metin alanı
 
-## Çeviri kapsamı
+## Oyundan Türkçe ekran görüntüleri
 
-Katalogda 19.195 metin alanı ve 126 Lua/script metin gösterimi bulunuyor. Çeviri devam ediyor; oyunda İngilizce kalan metinler olabilir.
+Görüntüleri tam boyutta incelemek için üzerlerine tıklayabilirsin.
 
-- Araştırma sistemleri ve üretim menüleri
-- Görevler, telsiz mesajları ve gemi S.A.I.L. konuşmaları
-- Eşya, silah, zırh, makine ve yapı malzemeleri
-- Tarım ve arıcılık içerikleri
-- Arayüzler, kodeksler ve oyun içi rehberler
-- NPC konuşmalarının bir bölümü
+| Görev metni ve ödüller | Tarım araştırması ve açılan tarifler |
+| --- | --- |
+| [![Piyuv Piyuv görevinde istenen F4 Enerji Tüfeği](docs/oyun/gorev.png)](docs/oyun/gorev.png) | [![Tarım ağacında Toplayıcılık Tezgâhı açıklaması](docs/oyun/tarim.png)](docs/oyun/tarim.png) |
+| **Karakter oluşturma ve ırk özellikleri** | **Yeni tarif bildirimleri** |
+| [![Karakter oluşturma ekranındaki ırk özellikleri](docs/oyun/karakter.png)](docs/oyun/karakter.png) | [![Gemide yeni üretim tariflerinin açıldığını gösteren bildirimler](docs/oyun/tarifler.png)](docs/oyun/tarifler.png) |
 
-## Kurulum
+## Frackin’ Universe Türkçe Yama nasıl kurulur?
 
-Steam için [Workshop sayfasından](https://steamcommunity.com/sharedfiles/filedetails/?id=3805257011) abone olabilirsin. Workshop ve GitHub paketleri ayrı güncellenir.
+1. Starbound’u kapat. Steam Atölyesi’nde [Frackin’ Universe](https://steamcommunity.com/sharedfiles/filedetails/?id=729480149) moduna abone ol.
+2. [FU Türkçe yama sayfasını](https://steamcommunity.com/sharedfiles/filedetails/?id=3805257011) açıp **Abone Ol** düğmesine bas.
+3. Steam indirmeleri tamamladığında Starbound’u başlat. Araştırma menüsündeki Tarım ağacından Türkçe açıklamaları kontrol edebilirsin.
 
-Manuel kurulum:
+**Ayrıca dosya indirmen gerekmez.** En güncel sürümü Steam Atölyesi’nde yayımlıyoruz. Depodaki kaynaklar ve arşiv paketleri farklı bir sürüme ait olabilir. Aynı yamayı hem elle hem de Atölye üzerinden kurmak çakışmaya yol açabilir.
 
-1. Starbound'u kapat ve `storage` klasörünü yedekle.
-2. [Güncel ZIP'i](dist/FU_Turkce_v0.79.0_Beta.zip) indirip çıkar.
-3. Eski `FU_Turkce` klasörünü `mods` dışına taşı. Yeni `FU_Turkce` klasörünü `mods` içine kopyala.
+**Birlikte oynarken** tüm oyuncuların aynı modları ve aynı sürümleri kullandığından emin olun.
 
-Kurulum sonunda `Starbound/mods/FU_Turkce/_metadata` dosyası bulunmalı. Eski ve yeni klasörleri birleştirmek, kaldırılmış yamaları oyunda bırakabilir. Ana FU paketini değiştirme.
+## Çevirinin kapsamı
 
-[Ayrıntılı kurulum ve kaldırma](docs/KURULUM.txt)
+- Görevler, telsiz mesajları, S.A.I.L. konuşmaları ve bazı NPC diyalogları
+- Araştırma ağaçları, üretim istasyonları, tarifler ve makineler
+- Eşyalar, silahlar, zırhlar, malzemeler, bitkiler ve gemi parçaları
+- Irk özellikleri, ırklara özgü nesne inceleme yorumları ve durum etkileri
+- Arayüzler, kodeksler, kitaplar ve oyun içi rehberler
 
-## Kontroller
-
-Güncel paket otomatik testlerden, FU kaynak kontrolünden ve ZIP bütünlük kontrolünden geçti. Ayrıntılar [paket raporunda](dist/build-evidence.json).
-
-2 Ekim 2026'da kullanıcı, 2–3 saat oynadığını ve sorun yaşamadığını bildirdi. Oyun denemesi ve belirli ekranlar için kontrol listesi [test notlarında](docs/LQA_CHECKLIST.md).
+**%100**, Frackin’ Universe 6.5.8’de oyuncuya gösterildiği doğrulanan ve çevrilebilen 56.783 metin alanını kapsar. Özel adlar, kurgu dilindeki ifadeler ve teknik kimlikler gibi 591 kayıt özgün hâliyle korundu. Temel Starbound’un metinleri ve diğer modlar bu orana dâhil değildir.
 
 ## Hata bildirimi
 
-Sorunu [Issues](https://github.com/Snix52/FrackinUniverse-Turkce/issues) üzerinden bildirebilirsin. Hangi görev, eşya veya ekranda olduğunu, kullandığın yama sürümünü ve mümkünse ekran görüntüsünü ekle. Oyun hatalarında `Starbound/storage/starbound.log` dosyası da yardımcı olur.
+İngilizce kalan, ekrana sığmayan veya farklı menülerde farklı adlarla görünen bir metin bulursan [GitHub üzerinden bildir](https://github.com/Snix52/FrackinUniverse-Turkce/issues). Yama sürümünü, görevin ya da eşyanın adını ve mümkünse bir ekran görüntüsünü ekle.
 
 ## Katkı
 
