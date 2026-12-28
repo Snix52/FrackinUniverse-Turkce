@@ -7,6 +7,7 @@ from pathlib import Path
 import build_validate as build
 from plan_translation import digest, read
 from write_build_evidence import verify_source
+from revision_v119 import prior_rows
 
 TOOLS = Path(__file__).resolve().parent
 APPROVED_ROWS_SHA256 = 'c0a820037bc6cf0ff7e0c5045afd841814d9f9f480822a825c7ccaf468d685f2'
@@ -111,6 +112,7 @@ def validate_manifest(manifest, catalog, review):
         raise ValueError('v0.111 scope/count drift')
     core = sorted([{k: r[k] for k in ('asset', 'pointer', 'en', 'tr')} for r in rows],
                   key=lambda r: (r['asset'], r['pointer']))
+    core = prior_rows('v111_translations.json', core)
     # Verify the exact Floran revision, then recover the previously
     # reviewed packet and check its original digest without changing it.
     revision = read(TOOLS.parent / 'docs/reviews/v115-floran-111.json')

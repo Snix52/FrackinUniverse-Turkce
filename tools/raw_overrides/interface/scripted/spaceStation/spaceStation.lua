@@ -1388,7 +1388,7 @@ function sellGoods()
 			populateGoodsList()
 		end
 	else
-		textTyper.init(textData, "Hiçbir eşya seçilmedi.\nBunu nasıl becerdin lan?\nCidden etkilendim.\n\nSanırım bunu raporla?")
+		textTyper.init(textData, "Hiçbir eşya seçilmedi.\nBunu nasıl becerdin lan?\nCidden etkilendim.\n\nBence bu hatayı bildir.")
 	end
 end
 
@@ -1407,7 +1407,7 @@ function buyGoods()
 			populateGoodsList()
 		end
 	else
-		textTyper.init(textData, "Hiçbir eşya seçilmedi.\nBunu nasıl becerdin lan?\nCidden etkilendim.\n\nSanırım bunu raporla?")
+		textTyper.init(textData, "Hiçbir eşya seçilmedi.\nBunu nasıl becerdin lan?\nCidden etkilendim.\n\nBence bu hatayı bildir.")
 	end
 end
 
@@ -1541,7 +1541,7 @@ function specialSelected()
 		textTyper.init(textData, stationData[objectData.stationType][stationData.selected.index][5])
 	else
 		widget.setButtonEnabled("button1", false)
-		textTyper.init(textData, "Hiçbir eşya seçilmedi.\nBunu nasıl becerdin lan?\nCidden etkilendim.\n\nSanırım bunu raporla?")
+		textTyper.init(textData, "Hiçbir eşya seçilmedi.\nBunu nasıl becerdin lan?\nCidden etkilendim.\n\nBence bu hatayı bildir.")
 	end
 end
 

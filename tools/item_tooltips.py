@@ -13,8 +13,9 @@ _rarity_data = Path(__file__).with_name('v116_rarities.json').read_text(encoding
 if hashlib.sha256(_rarity_data.encode('utf8')).hexdigest() != '4866b6303a5279005e89a86d5c5f26f19962a5722787d85df79a9c31b48bbd67':
     raise ValueError('Equipment rarity source drift')
 V116_RARITIES = json.loads(_rarity_data)
+V124_RARITIES = json.loads(Path(__file__).with_name('v124_translations.json').read_text(encoding='utf8'))['rarities']
 FURNACE = 'objects/crafting/upgradeablecraftingobjects/craftingfurnace/craftingfurnace.object'
-LABEL_ASSETS = V114_TOOLTIPS.keys() | V116_RARITIES.keys() | {FURNACE}
+LABEL_ASSETS = V114_TOOLTIPS.keys() | V116_RARITIES.keys() | V124_RARITIES.keys() | {FURNACE}
 
 
 def tooltip_batch(asset):
@@ -23,6 +24,8 @@ def tooltip_batch(asset):
     slots = both = None
     if asset == FURNACE:
         rarity = 'Essential'  # FU overrides the original Uncommon rarity.
+    elif asset in V124_RARITIES:
+        rarity = V124_RARITIES[asset]
     elif asset in V116_RARITIES:
         rarity, both = V116_RARITIES[asset]
     else:

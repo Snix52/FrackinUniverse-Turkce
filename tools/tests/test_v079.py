@@ -62,8 +62,17 @@ class V079Tests(unittest.TestCase):
     def test_locked_comparisons_deyims_and_sound_actions_reject_delivered_regressions(self):
         terms = Terminology(self.policy)
         checked = 0
+        revisions = read(TOOLS.parent / 'docs/reviews/v119-revisions.json')['v079_translations.json']
+        edits = {(a, p): (old, new) for a, p, old, new in revisions['changes']}
         for correction in self.review['corrections']:
             row = dict(correction['occurrences'][0], en=correction['en'], tr=correction['after'])
+            key = row['asset'], row['pointer']
+            if key in edits:
+                old, new = edits[key]
+                self.assertEqual(row['tr'], old)
+                with self.assertRaisesRegex(ValueError, 'LOCKED'):
+                    terms.validate(row)
+                row['tr'] = new
             terms.validate(row)
             if plain(row['en']) in terms.exact or 'garflipp' in row['en'].lower():
                 with self.subTest(en=row['en']), self.assertRaisesRegex(ValueError, 'LOCKED'):

@@ -10,7 +10,7 @@ import argparse, copy, hashlib, json, re, sys
 from collections import Counter, defaultdict
 from pathlib import Path, PurePosixPath
 from rule_data import rule as load_rule, protected_category
-from qa_integrity import validate_project
+from qa_integrity import numeric_source, validate_project
 from qa_raw import verify_source_blob, validate_manifest_pin
 from write_build_evidence import verify_source, record_validation
 from custom_assets import load_custom_assets
@@ -22,7 +22,7 @@ CONTROL=re.compile(r'\[(?![^\]]*\^)[^\]]+\]|<[^>]+>')
 NUMBER=re.compile(r'\d+(?:[.,]\d+)?')
 SIGNED_NUMBER=re.compile(r'[+-]\s*%?\s*\d+(?:[.,]\d+)?')
 ICON=re.compile(r'[\uE000-\uF8FF]')
-PRINTF=re.compile(r'%(?:\d+\$)?[-+0#]*(?:\d+|\*)?(?:\.\d+|\.\*)?(?:hh|h|ll|l|L|z|j|t)?[diuoxXfFeEgGaAcspn%]')
+PRINTF=re.compile(r'%(?!Electric\b|Elektrik\b)(?:\d+\$)?[-+0#]*(?:\d+|\*)?(?:\.\d+|\.\*)?(?:hh|h|ll|l|L|z|j|t)?[diuoxXfFeEgGaAcspn%]')
 BRACE_PLACEHOLDER=re.compile(r'\{(?:\d+|[A-Za-z_][A-Za-z0-9_.:-]*)\}')
 DOLLAR_PLACEHOLDER=re.compile(r'\$(?:\{[A-Za-z_][A-Za-z0-9_.:-]*\}|[A-Za-z_][A-Za-z0-9_.:-]*)')
 ASCII_PAREN=re.compile(r'\([ -~]*[A-Za-z][ -~]*\)')
@@ -774,14 +774,19 @@ def simulate(root,patch):
             candidate=copy.deepcopy(r)
             for op in batch:
                 if op['op']=='test':
-                    if op.get('inverse') and op['path']=='/tooltipFields' and 'value' not in op:
-                        if 'tooltipFields' in candidate: break
-                        continue
-                    try: matched=read_at(candidate,op['path'])==op['value']
-                    except (KeyError,IndexError,TypeError):matched=False
-                    if not matched:break
-                elif op['op']=='add' and op['path']=='/tooltipFields':
-                    candidate['tooltipFields']=copy.deepcopy(op['value'])
+                    # A test without a value checks existence, including false/zero.
+                    try:
+                        actual=read_at(candidate,op['path'])
+                        matched='value' not in op or actual==op['value']
+                    except (KeyError,IndexError,TypeError):
+                        matched=False
+                    if matched==op.get('inverse',False):break
+                elif op['op']=='add':
+                    parent_path=op['path'].rsplit('/',1)[0]
+                    parent=read_at(candidate,parent_path) if parent_path else candidate
+                    if not isinstance(parent,dict):
+                        raise ValueError('Yalnızca nesne alanı eklenebilir: '+op['path'])
+                    parent[tokens(op['path'])[-1]]=copy.deepcopy(op['value'])
                 elif op['op']=='replace':replace_at(candidate,op['path'],op['value'])
                 else:raise ValueError('Desteklenmeyen patch işlemi')
             else:
@@ -848,12 +853,19 @@ def source_patch_value(asset, pointer, source_dir, cache):
     found = False
     value = None
     append_index = load_rule('AUDIT_PATCH_APPEND_INDEXES').get(asset)
+    # Each append in a pool advances the index of that pool only. The
+    # starting lengths are from the unmodified Starbound 1.4.4 assets.
+    next_index = dict(_V121_MANIFEST['append_offsets'].get(asset, {}))
     target = tokens(pointer)
     for op in source_patch_operations(cache[source_patch], source_patch):
         if op.get('op') == 'test':
             continue
         parts = tokens(op.get('path', ''))
-        if '-' in parts and append_index is not None:
+        parent = op.get('path', '').removesuffix('/-')
+        if op.get('op') == 'add' and parts[-1:] == ['-'] and parent in next_index:
+            parts[-1] = str(next_index[parent])
+            next_index[parent] += 1
+        elif '-' in parts and append_index is not None:
             parts = [str(append_index) if part == '-' else part for part in parts]
         if target[:len(parts)] != parts:
             continue
@@ -936,7 +948,7 @@ if len(V0652_SHIP_DIALOG_FIELDS) != 23:
     raise ValueError('v0.65.2 ship dialogue field inventory drift')
 
 _V115_MANIFEST = json.loads(Path(__file__).with_name('v115_translations.json').read_text(encoding='utf-8'))
-V115_SHA256 = '5c0749d542075660b783481bcd8dd2d03bd751114519c6ab815d5748d616d13d'
+V115_SHA256 = '7883b35ad919b89ee6a217314c392081732e52c11667cb7f3f8f52d9c368a535'
 if hashlib.sha256(json.dumps(_V115_MANIFEST['translations'], ensure_ascii=False, sort_keys=True,
                              separators=(',', ':')).encode('utf8')).hexdigest() != V115_SHA256:
     raise ValueError('v0.115 manifest changed')
@@ -946,7 +958,7 @@ if len(V115_FIELDS) != 7555 or len(_V115_MANIFEST['translations']) != len(V115_F
 
 
 _V116_MANIFEST = json.loads(Path(__file__).with_name('v116_translations.json').read_text(encoding='utf-8'))
-V116_SHA256 = '84378ab30c40923093bc07430fb32d29b7833f8cd33af668b81635c710b168e1'
+V116_SHA256 = '26cf575180a6f086c9ddb6c1bf920e24ee4c2fb4847e3fb2951a7485f835e74d'
 if hashlib.sha256(json.dumps(_V116_MANIFEST['translations'], ensure_ascii=False, sort_keys=True,
                              separators=(',', ':')).encode('utf8')).hexdigest() != V116_SHA256:
     raise ValueError('v0.116 manifest changed')
@@ -956,7 +968,7 @@ if len(V116_FIELDS) != 4111 or len(_V116_MANIFEST['translations']) != len(V116_F
 
 
 _V117_MANIFEST = json.loads(Path(__file__).with_name('v117_translations.json').read_text(encoding='utf-8'))
-V117_SHA256 = '2d3128c223d15aa2dbc09b3415ed3134476bf7ea28a34b4fc9429f4f807d97b6'
+V117_SHA256 = '7273e092db7770fde6bcb918b906a851b296b94c25af3da2a61817497a5fdc22'
 if hashlib.sha256(json.dumps(_V117_MANIFEST['translations'], ensure_ascii=False, sort_keys=True,
                              separators=(',', ':')).encode('utf8')).hexdigest() != V117_SHA256:
     raise ValueError('v0.117 manifest changed')
@@ -965,8 +977,51 @@ if len(V117_FIELDS) != 2794 or len(_V117_MANIFEST['translations']) != len(V117_F
     raise ValueError('v0.117 inventory drift')
 
 
+_V122_MANIFEST = json.loads(Path(__file__).with_name('v122_translations.json').read_text(encoding='utf-8'))
+V122_SHA256 = '1538cd4bca7774ca43c419df5b73d5c85ad2eac84cde63b7db3d50079f808367'
+if hashlib.sha256(json.dumps(_V122_MANIFEST, ensure_ascii=False, sort_keys=True,
+                             separators=(',', ':')).encode('utf8')).hexdigest() != V122_SHA256:
+    raise ValueError('v0.122 inventory drift')
+V122_FIELDS = {(r['asset'], r['pointer']) for r in _V122_MANIFEST['translations']}
+
+_V123_MANIFEST = json.loads(Path(__file__).with_name('v123_translations.json').read_text(encoding='utf-8'))
+V123_SHA256 = '8945100a3a913ce32e1911ee4b55543e426f8c8841fef7bf54b01b9101273db8'
+if hashlib.sha256(json.dumps(_V123_MANIFEST, ensure_ascii=False, sort_keys=True,
+                             separators=(',', ':')).encode('utf8')).hexdigest() != V123_SHA256:
+    raise ValueError('v0.123 inventory drift')
+V123_FIELDS = {(r['asset'], r['pointer']) for r in _V123_MANIFEST['translations']}
+
+_V124_MANIFEST = json.loads(Path(__file__).with_name('v124_translations.json').read_text(encoding='utf-8'))
+V124_SHA256 = 'aae48b0af5b312558f9ecea1681ae19908f2f4cb3ef0383bd1b0b4399d5ba365'
+if hashlib.sha256(json.dumps(_V124_MANIFEST, ensure_ascii=False, sort_keys=True,
+                             separators=(',', ':')).encode('utf8')).hexdigest() != V124_SHA256:
+    raise ValueError('v0.124 inventory drift')
+V124_FIELDS = {(r['asset'], r['pointer']): r for r in _V124_MANIFEST['translations']}
+
+
+def reviewed_legacy_text(row):
+    # Old inventories can still contain these items. Only the pinned display text is allowed.
+    return (row['asset'] in V019_DEAD_CRAFTING_ITEM_ASSETS
+            and row['pointer'] in ('/description', '/shortdescription')
+            and V124_FIELDS.get((row['asset'], row['pointer'])) == row)
+
+
+_V121_MANIFEST = json.loads(Path(__file__).with_name('v121_translations.json').read_text(encoding='utf-8'))
+V121_SHA256 = 'a87958409577b71d190c486eea61c127176344a1d5a39271014a8323ce776ed7'
+if hashlib.sha256(json.dumps(_V121_MANIFEST, ensure_ascii=False, sort_keys=True,
+                             separators=(',', ':')).encode('utf8')).hexdigest() != V121_SHA256:
+    raise ValueError('v0.121 inventory drift')
+V121_FIELDS = {(r['asset'], r['pointer']) for r in _V121_MANIFEST['translations']}
+
+_V120_MANIFEST = json.loads(Path(__file__).with_name('v120_translations.json').read_text(encoding='utf-8'))
+V120_SHA256 = '4c042f5532a66d11c4a96a715041f3faa15c04bc5047576942908349e84c8dfe'
+if hashlib.sha256(json.dumps(_V120_MANIFEST, ensure_ascii=False, sort_keys=True,
+                             separators=(',', ':')).encode('utf8')).hexdigest() != V120_SHA256:
+    raise ValueError('v0.120 inventory drift')
+V120_FIELDS = {(r['asset'], r['pointer']) for r in _V120_MANIFEST['translations']}
+
 _V118_MANIFEST = json.loads(Path(__file__).with_name('v118_translations.json').read_text(encoding='utf-8'))
-V118_SHA256 = '57318a5940e739db7d22a9daaae00e7a5e912b22964d7cbdef62d396f7932cab'
+V118_SHA256 = '1f00dbb45c65eccbfe5ad0923e2b57ae1ea8ee2153f29c9d500f96a7f915fe67'
 if hashlib.sha256(json.dumps(_V118_MANIFEST['translations'], ensure_ascii=False, sort_keys=True,
                              separators=(',', ':')).encode('utf8')).hexdigest() != V118_SHA256:
     raise ValueError('v0.118 manifest changed')
@@ -1011,6 +1066,10 @@ def allowed(a,p):
             return True
         if a.endswith('.weaponability') and p == '/ability/name':
             return True
+    if (a,p) in V124_FIELDS:
+        return True
+    if (a,p) in V123_FIELDS or (a,p) in V122_FIELDS or (a,p) in V121_FIELDS or (a,p) in V120_FIELDS:
+        return True
     if (a,p) in V118_FIELDS:
         return True
     if (a,p) in V117_FIELDS:
@@ -1392,14 +1451,19 @@ def main():
     locked_forbidden=locked_policy.get('forbidden_regexes',[])
     source_validation=verify_source(args.source_dir)
     integrity=validate_project(ledger['translations'])
-    rows=ledger['translations'];groups=defaultdict(list);seen=set();colorfix=0;translation_memory=defaultdict(set)
+    from generate_v133 import reviewed_catalog
+    rows, revision = reviewed_catalog(ledger)
+    tm_exceptions.update(e['en'] for e in revision['memory_reviews'])
+    integrity['editorial_changes'] = len(revision['edits']) + len(revision['shared']) + len(revision['display'])
+    integrity['inventory_links'] = len(revision['references'])
+    groups=defaultdict(list);seen=set();colorfix=0;translation_memory=defaultdict(set)
     for r in rows:
         a,p=r['asset'],r['pointer']
         if PurePosixPath(a).is_absolute() or '..' in PurePosixPath(a).parts or '\\' in a:raise ValueError('Güvensiz asset yolu: '+a)
         if (a,p) in seen:raise ValueError('Yinelenen alan: '+a+p)
         seen.add((a,p))
         if a in V018_DEAD_OBJECT_ASSETS:raise ValueError('Runtime bağlantısı olmayan v0.18 nesnesi: '+a)
-        if a in V019_DEAD_CRAFTING_ITEM_ASSETS:raise ValueError('Runtime bağlantısı olmayan/deprecated v0.19 üretim eşyası: '+a)
+        if a in V019_DEAD_CRAFTING_ITEM_ASSETS and not reviewed_legacy_text(r):raise ValueError('Runtime bağlantısı olmayan/deprecated v0.19 üretim eşyası: '+a)
         if a in V020_INACTIVE_QUEST_ASSETS:raise ValueError('Oyuncuya görünmeyen/erişilemeyen v0.20 görevi: '+a)
         if not allowed(a,p):raise ValueError('Oyuncu metni olmayan alan: '+a+p)
         if nonvisible_research_pointer(a,p):raise ValueError('Aktif araştırma düğümüne bağlı olmayan metin: '+a+p)
@@ -1430,9 +1494,9 @@ def main():
             raise ValueError('Tooltip ikon uyuşmazlığı: '+a+p)
         if r['en'].count('\t')!=r['tr'].count('\t') and not r.get('qa',{}).get('allow_tab_fix'):
             raise ValueError('Sekme uyuşmazlığı: '+a+p)
-        if signed_nums(r['en'])!=signed_nums(r['tr']):
+        if signed_nums(numeric_source(r))!=signed_nums(r['tr']):
             raise ValueError('İşaretli sayı uyuşmazlığı: '+a+p)
-        if r['en'].count('%')!=r['tr'].count('%'):
+        if numeric_source(r).count('%')!=r['tr'].count('%'):
             raise ValueError('Yüzde işareti uyuşmazlığı: '+a+p)
         if Counter(BRACE_PLACEHOLDER.findall(r['en']))!=Counter(BRACE_PLACEHOLDER.findall(r['tr'])):
             raise ValueError('Süslü parantez yer tutucusu uyuşmazlığı: '+a+p)
@@ -1440,7 +1504,7 @@ def main():
             raise ValueError('Değişken yer tutucusu uyuşmazlığı: '+a+p)
         if r['en'].count('\n')!=r['tr'].count('\n'):
             raise ValueError('Satır sonu uyuşmazlığı: '+a+p)
-        if nums(r['en'])!=nums(r['tr']) and not r.get('qa',{}).get('allow_number_fix'):raise ValueError('Sayı uyuşmazlığı: '+a+p)
+        if nums(numeric_source(r))!=nums(r['tr']) and not r.get('qa',{}).get('allow_number_fix'):raise ValueError('Sayı uyuşmazlığı: '+a+p)
         translation_memory[r['en']].add(r['tr'])
         groups[a].append(r)
 
@@ -1498,6 +1562,10 @@ def main():
                 if qa.get('source_patch'):
                     actual = verify_layered_row(row, args.source_dir, patch_cache)
                     layered_fixture = {}
+                    if a == 'quests/generated/locations.config':
+                        # Location IDs such as "1" and "entrance" are siblings
+                        # in a JSON object, not entries of a numeric array.
+                        layered_fixture[tokens(row['pointer'])[0]] = {}
                     seed(layered_fixture, row['pointer'], actual)
                     if read_at(simulate(layered_fixture, patch), row['pointer']) != runtime_text(row):
                         raise ValueError('Runtime layered patch did not translate: ' + a + row['pointer'])
@@ -1633,8 +1701,8 @@ def main():
         if args.source_dir and asset != 'player.config.patch' and (args.source_dir / asset).exists():
             raise ValueError('Custom asset collides with pinned FU source: ' + asset)
 
-    from production_cards import encoded, production_patches
-    production = production_patches(Path(__file__).parent)
+    from production_cards import encoded, reviewed_production_patches
+    production = reviewed_production_patches(Path(__file__).parent)
     for asset, extension in production.items():
         if asset[:-6] in patches:
             patches[asset[:-6]].extend(extension)

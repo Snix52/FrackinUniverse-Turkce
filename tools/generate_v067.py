@@ -7,6 +7,7 @@ from pathlib import Path
 import build_validate as build
 from plan_translation import digest, read
 from write_build_evidence import verify_source
+from revision_v119 import prior_rows
 
 TOOLS = Path(__file__).resolve().parent
 APPROVED_ROWS_SHA256 = '6859d8e118200e3ac824b29dd98d3cdf6b4bad6913a430ae2790130649c4eaec'
@@ -20,6 +21,7 @@ def validate_manifest(manifest, catalog, review):
         raise ValueError('v0.67 scope/count drift')
     core = sorted([{k: r[k] for k in ('asset', 'pointer', 'en', 'tr')} for r in rows],
                   key=lambda r: (r['asset'], r['pointer']))
+    core = prior_rows('v067_translations.json', core)
     # Reconstruct the original reviewed text only for this exact inventory correction.
     for entry in core:
         if (entry['asset'], entry['pointer'], entry['tr']) == (

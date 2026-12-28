@@ -266,7 +266,7 @@ function searchButton()
 		if widget.active("treeList") then treePickButton() end
 
 		searchListRepopulationCooldown = data.searchListRepopulationInterval
-		widget.setText("title", "Listeden bir araştırmaya tıklayarak görünümü ona odakla")
+		widget.setText("title", "Bir araştırmaya yakınlaşmak için listedeki adına tıkla")
 		widget.setVisible("researchButton", false)
 		widget.setVisible("consumptionText", false)
 		widget.setVisible("searchList", true)

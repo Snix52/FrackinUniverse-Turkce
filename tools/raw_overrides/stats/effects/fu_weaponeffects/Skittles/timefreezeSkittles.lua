@@ -1,6 +1,6 @@
 require "/scripts/effectUtil.lua"
 
-gregese={words={"@#$@$#@","greeeeg","greg","gregga","gregggggga","gregogreg","pft","rainbow","donkey","ahahaha"},punct={" ","...","?!","?!?","!!!","!","?","!!","!?"}}
+gregese={words={"@#$@$#@","greeeeg","greg","gregga","gregggggga","gregogreg","pft","gökkuşağı","eşek","ahahaha"},punct={" ","...","?!","?!?","!!!","!","?","!!","!?"}}
 
 
 function init()
@@ -99,7 +99,7 @@ function spaz(wordCount)
 		local rWord=gregese.words[math.floor(math.random(1,#gregese.words))]
 
 		if caps==2 then
-			rWord=string.upper(rWord)
+			rWord=(rWord=="gökkuşağı" and "GÖKKUŞAĞI") or (rWord=="eşek" and "EŞEK") or string.upper(rWord)
 		elseif caps==1 then
 			rWord=firstToUpper(rWord)
 		end
@@ -137,5 +137,13 @@ function stun(duration)
 end
 
 function skittleSay(sentence)
-	effectUtil.say(isGreg and string.reverse(sentence) or sentence)
+	if isGreg then
+		-- Greg speaks backwards. Reverse UTF-8 characters, never the bytes inside one.
+		local reversed = {}
+		for char in sentence:gmatch("[%z\1-\127\194-\244][\128-\191]*") do
+			table.insert(reversed, 1, char)
+		end
+		sentence = table.concat(reversed)
+	end
+	effectUtil.say(sentence)
 end

@@ -6,6 +6,7 @@ from pathlib import Path
 import build_validate as build
 from plan_translation import digest, read
 from write_build_evidence import verify_source
+from revision_v119 import prior_rows
 
 TOOLS=Path(__file__).resolve().parent
 MAP='dungeons/other/outpost/scienceoutpost.json'
@@ -40,6 +41,7 @@ def validate_manifest(manifest,catalog,review):
     if manifest['translation_version']!='0.71.1-beta' or len(rows)!=15 or len(keys)!=15 or len({r['asset'] for r in rows})!=3:
         raise ValueError('Outpost approved scope drift')
     core=sorted([{k:r[k] for k in ('asset','pointer','en','tr')} for r in rows],key=lambda r:(r['asset'],r['pointer']))
+    core = prior_rows('v0711_translations.json', core)
     if digest(core)!=APPROVED_ROWS_SHA256 or manifest['approved_rows_sha256']!=APPROVED_ROWS_SHA256:
         raise ValueError('Outpost approved translation drift')
     if review['status']!='APPROVED_LANGUAGE_AND_SOURCE_PREFLIGHT' or review['approved_rows_sha256']!=APPROVED_ROWS_SHA256:

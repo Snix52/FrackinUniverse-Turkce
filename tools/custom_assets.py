@@ -32,6 +32,7 @@ def load_custom_assets(tools: Path) -> dict[str, bytes]:
     from crafting_cards import category_batches, crafting_patches
     labels = equipment_patches(tools)
     labels.update(crafting_patches(tools))
+    labels.update(inspection_patches(tools))
     if files.keys() & labels.keys():
         raise ValueError('Duplicate equipment label patch')
     categories = 'items/categories.config.patch'
@@ -40,3 +41,38 @@ def load_custom_assets(tools: Path) -> dict[str, bytes]:
         files[categories] = json.dumps(batches, ensure_ascii=False).encode('utf8')
     files.update(labels)
     return files
+
+
+# FU's Slime patches still target pre-move paths for these five vanilla clues.
+CLUE_OBJECTS = {
+    'floran': ('championspeardisplay', 'floranhunterpainting', 'ixolingpike'),
+    'glitch': ('glitchchess',),
+    'hylotl': ('pagodaaquarium',),
+}
+
+
+def inspection_patches(tools: Path) -> dict[str, bytes]:
+    manifest = tools / 'v123_translations.json'
+    if not manifest.is_file():
+        return {}
+    pointer = '/slimepersonDescription'
+    rows = {r['asset']: r for r in json.loads(manifest.read_text(encoding='utf-8'))['translations']
+            if r['pointer'] == pointer}
+    patches = {}
+    for species, objects in CLUE_OBJECTS.items():
+        for name in objects:
+            relative = f'{species}/{name}/{name}.object'
+            source = 'objects/' + relative
+            row = rows.get(source)
+            if not row or row.get('qa', {}).get('source_patch') != source + '.patch':
+                raise ValueError('Missing FU inspection source: ' + source)
+            identity = {'op': 'test', 'path': '/objectName', 'value': name}
+            batches = [
+                [identity, {'op': 'test', 'path': pointer, 'inverse': True},
+                 {'op': 'add', 'path': pointer, 'value': row['tr']}],
+                [identity, {'op': 'test', 'path': pointer, 'value': row['en']},
+                 {'op': 'replace', 'path': pointer, 'value': row['tr']}],
+            ]
+            patches['objects/clues/' + relative + '.patch'] = json.dumps(
+                batches, ensure_ascii=False, indent=2).encode('utf8')
+    return patches

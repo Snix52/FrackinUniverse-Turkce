@@ -189,8 +189,8 @@ def verify_package(path: Path, files: dict[str, bytes], stats: dict) -> None:
         raise ValueError('Custom asset missing from package: ' + ', '.join(sorted(missing_custom)))
     categories = 'items/categories.config.patch'
     console = custom.pop(categories, None)
-    from production_cards import encoded, production_patches
-    extensions = production_patches(TOOLS)
+    from production_cards import encoded, reviewed_production_patches
+    extensions = reviewed_production_patches(TOOLS)
     for name, batches in extensions.items():
         if name not in files:
             raise ValueError('Missing crafting translation: ' + name)

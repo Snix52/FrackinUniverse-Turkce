@@ -3,7 +3,7 @@ require "/scripts/util.lua"
 require "/scripts/epoch.lua"
 require "/scripts/effectUtil.lua"
 
-gregese={words={"@#$@$#@","greeeeg","greg","gregga","gregggggga","gregogreg","pft","rainbow","donkey","ahahaha"},punct={" ","...","?!","?!?","!!!","!","?","!!","!?"}}
+gregese={words={"@#$@$#@","greeeeg","greg","gregga","gregggggga","gregogreg","pft","gökkuşağı","eşek","ahahaha"},punct={" ","...","?!","?!?","!!!","!","?","!!","!?"}}
 blockedWorlds={outpost=true,allianceoutpost=true,avikanoutpost=true,alliancefestivalhall=true,shellguardbase=true,sgfortresscorebase=true,extrachallengelabs=true,ancientgateway=true}
 deathWorlds={protectorate=true,felinintro=true}
 
@@ -184,7 +184,7 @@ function fire(ability,fireMode,throttle)
 		local aimVec=aimVector(ability)
 		local aimAngle=vec2.angle(vec2.mul(aimVec,-1))
 		mcontroller.controlApproachVelocityAlongAngle(aimAngle, 1557*projectileCount, 1557*ability.fireTime*projectileCount, true)
-		effectUtil.messageParticle(firePosition(),"Donkey!",{150,75,0},0.6,nil,4,nil)
+		effectUtil.messageParticle(firePosition(),"Eşek!",{150,75,0},0.6,nil,4,nil)
 	elseif special == 111 and throttle and not world.getProperty("ship.fuel") then
 		--Marvin. Arguably worse than sayter. It will not end until the person dies.
 		--Since they will have no resistances and will be immune to most healing, death is highly likely
@@ -192,7 +192,7 @@ function fire(ability,fireMode,throttle)
 		effectUtil.messageParticle(firePosition(),"Marvin.",{0,1,0},0.6,nil,4,nil)
 		effectUtil.effectSelf("marvinSkittles")
 	elseif special == 3 or special == 33 or special == 333 then
-		message="Gregga greg. Donkey...RAINBOW RAINBOW RAINBOW!!!"
+		message="Gregga greg. Eşek...GÖKKUŞAĞI GÖKKUŞAĞI GÖKKUŞAĞI!!!"
 		color={238,130,238}
 		effectUtil.effectSelf("partytime2",special)
 		effectUtil.messageParticle(firePosition(),message,color,0.6,nil,4,nil)
@@ -235,10 +235,10 @@ function fire(ability,fireMode,throttle)
 				local effect="damagebonus"..math.floor(math.random(2,6))
 				effectUtil.effectSelf(effect,math.max(0,2*activeItem.ownerPowerMultiplier()))
 				color={255,255,0}
-				message="BANANA! BANANA! BANANA!"
+				message="MUZ! MUZ! MUZ!"
 			else
 				effectUtil.effectNonPlayersInRange("timefreezeSkittles",100,math.max(0,activeItem.ownerPowerMultiplier()))
-				message="Banana? Heh. Rainbow."
+				message="Muz? Heh. Gökkuşağı."
 				color={238,130,238}
 			end
 
@@ -359,7 +359,7 @@ function spaz(wordCount,position,duration,throttle)
 		local rWord=gregese.words[math.floor(math.random(1,#gregese.words))]
 
 		if caps==2 then
-			rWord=string.upper(rWord)
+			rWord=(rWord=="gökkuşağı" and "GÖKKUŞAĞI") or (rWord=="eşek" and "EŞEK") or string.upper(rWord)
 		elseif caps==1 then
 			rWord=firstToUpper(rWord)
 		end

@@ -67,7 +67,8 @@ def occurs(name, text):
                for form in forms)
 
 
-def check_references(rows):
+def check_references(rows, additional_overrides=None):
+    overrides = {**OVERRIDES, **(additional_overrides or {})}
     names = defaultdict(set)
     for r in rows:
         if r['asset'].startswith(('objects/', 'items/', 'spawners/')) and r['pointer'].endswith('/shortdescription'):
@@ -89,7 +90,7 @@ def check_references(rows):
             key = normalize(marked)
             if key not in names:
                 key = key.removesuffix('s')
-            override = OVERRIDES.get((r['asset'], r['pointer'], key))
+            override = overrides.get((r['asset'], r['pointer'], key))
             choices = {override} if override else names.get(key)
             if not choices:
                 continue

@@ -65,7 +65,13 @@ class V081Tests(unittest.TestCase):
     def test_locked_full_replies_reject_before_review_regressions(self):
         terms=Terminology(self.policy);count=0
         for c in self.review['corrections']:
-            row=dict(c['occurrences'][0],en=c['en'],tr=c['after']);terms.validate(row)
+            row = dict(c['occurrences'][0], en=c['en'], tr=c['after'])
+            if row['pointer'] == '/precursormission10/text':
+                with self.assertRaisesRegex(ValueError, 'LOCKED'):
+                    terms.validate(row)
+                row = next(r for r in self.manifest['translations']
+                           if (r['asset'], r['pointer']) == (row['asset'], row['pointer']))
+            terms.validate(row)
             if plain(row['en']) in terms.exact and plain(c['before'])!=plain(c['after']):
                 with self.assertRaisesRegex(ValueError,'LOCKED'):
                     terms.validate(dict(row,tr=c['before']))
@@ -127,7 +133,13 @@ class V081Tests(unittest.TestCase):
         fixes=self.review['maintenance'];self.assertEqual(len(fixes),1);fix=fixes[0]
         rows={(r['asset'],r['pointer']):r for r in self.catalog['translations']}
         old={(r['asset'],r['pointer']):r for r in read(TOOLS/'v046_translations.json')['translations']}
-        key=(fix['asset'],fix['pointer']);self.assertEqual(rows[key]['tr'],fix['after']);self.assertEqual(old[key]['tr'],fix['after'])
+        key = fix['asset'], fix['pointer']
+        revision = read(TOOLS / 'v119_translations.json')['translations']
+        current = next(r for r in revision if (r['asset'], r['pointer']) == key)
+        self.assertEqual(rows[key]['tr'], current['tr'])
+        self.assertEqual(old[key]['tr'], current['tr'])
+        self.assertIn('Tarikatçıların kadim bir ormanı', current['tr'])
+        self.assertIn('Kadim bir ormanı', fix['after'])
         with self.assertRaisesRegex(ValueError,'LOCKED'):
             Terminology(self.policy).validate(dict(rows[key],tr=fix['before']))
 

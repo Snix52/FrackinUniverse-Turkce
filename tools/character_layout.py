@@ -2,6 +2,8 @@
 import json
 from pathlib import Path
 
+from companion_labels import companion_labels
+
 LABELS = json.loads(Path(__file__).with_name('character_labels.json').read_text(encoding='utf8'))
 CREATOR = 'interface/windowconfig/charcreation.config'
 DESC = '/charCreationTooltip/description'
@@ -107,7 +109,10 @@ def layout_batches(asset, patch):
         if not label or i == 8:
             continue  # the species name is not an appearance control
         translated = TERMS[label.lower().replace('color', 'colour')]
-        result.append(pair('/charGenTextLabels/' + str(i), label, translated))
+        path = '/charGenTextLabels/' + str(i)
+        result.append(pair(path, label, translated))
+        for alternate in companion_labels(asset, path, label, translated):
+            result.append(pair(path, alternate, translated))
     text = next(batch[1]['value'] for batch in patch if batch[0]['path'] == DESC)
     if asset == 'species/nightar.species':
         # Steam can expose the base description instead of FU's overlay.

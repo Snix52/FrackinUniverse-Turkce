@@ -8,6 +8,7 @@ import build_validate as build
 from reviewed_text import restore_gear_names
 from plan_translation import digest, read
 from write_build_evidence import verify_source
+from revision_v119 import prior_rows
 from reviewed_text import restore_review_copy
 
 TOOLS = Path(__file__).resolve().parent
@@ -22,6 +23,7 @@ def validate_manifest(manifest, catalog, review):
         raise ValueError('v0.80 scope/count drift')
     core = sorted([{k: r[k] for k in ('asset', 'pointer', 'en', 'tr')} for r in rows],
                   key=lambda r: (r['asset'], r['pointer']))
+    core = prior_rows('v080_translations.json', core)
     restore_gear_names('080', core)
     restore_review_copy('080', core)
     # Verify the exact terminology revision, then recover the previously

@@ -4,6 +4,8 @@ import hashlib
 import json
 from pathlib import Path
 
+from production_cards import _read_pinned
+
 
 _costs = json.loads(Path(__file__).with_name('research_requirements_translations.json').read_bytes())
 if hashlib.sha256(json.dumps(_costs, ensure_ascii=False, sort_keys=True,
@@ -94,7 +96,7 @@ STAGE_LABELS = {
 
 _texts = json.loads(Path(__file__).with_name('companion_texts.json').read_bytes())
 if hashlib.sha256(json.dumps(_texts, ensure_ascii=False, sort_keys=True,
-                             separators=(',', ':')).encode('utf8')).hexdigest() != '96cfb03bd40cda91e066c5967647639ca2cb3c211ad8c006994d42d3171e53fb':
+                             separators=(',', ':')).encode('utf8')).hexdigest() != 'f44cf19d90ce9da3eeb014f399074cd588e05036c29be43ddc941ffce148edee':
     raise ValueError('Companion text revision drift')
 TEXT_ALIASES = {}
 for asset, path, source, translation, alternate in _texts:
@@ -102,8 +104,25 @@ for asset, path, source, translation, alternate in _texts:
     TEXT_ALIASES[key] = TEXT_ALIASES.get(key, ()) + (alternate,)
 
 
+def _reviewed_aliases():
+    # Preserve exact-match compatibility when a signed edit changes the target
+    # of an existing rule. The historical text and its aliases stay immutable.
+    revision = _read_pinned(Path(__file__).parent, 'v132_translations.json')
+    result = {}
+    for edit in revision['edits']:
+        field = edit['asset'], edit['pointer'], edit['en']
+        previous = (*field, edit['previous'])
+        if previous in TEXT_ALIASES:
+            result[(*field, edit['tr'])] = TEXT_ALIASES[previous]
+    return result
+
+
+REVIEWED_ALIASES = _reviewed_aliases()
+
+
 def companion_labels(asset, path, source, translation):
-    aliases = TEXT_ALIASES.get((asset, path, source, translation))
+    key = asset, path, source, translation
+    aliases = TEXT_ALIASES.get(key, REVIEWED_ALIASES.get(key))
     if aliases is not None:
         return aliases
     if path == '/shortdescription' and COST_FIELDS.get((asset, path)) == (source, translation):

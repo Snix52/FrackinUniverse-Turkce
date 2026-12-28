@@ -54,7 +54,7 @@
     {
       "asset": "interface/mechfuel/mechfuel.lua",
       "source_blob_sha": "77d8f0b616e9c70e8b59ca9d2a991be3d8d4876f",
-      "reason": "Display-only: Loading is a literal status label, not a placeholder. Fuel IDs stay unchanged; displayName is used only by the label renderer.",
+      "reason": "Yakıt türü etiketinde tanımlı görünen adı, yoksa Türkçe karşılığını göster. Mech yakıtının kimliğini koru.",
       "replacements": [
         {
           "old": "widget.setText(\"lblModuleCount\", \"^red;<Loading>^reset;\")",
@@ -63,7 +63,12 @@
         },
         {
           "old": ".. \";\" .. type)",
-          "new": ".. \";\" .. (fuelTypeData.displayName or type))",
+          "new": ".. \";\" .. (fuelTypeData.displayName or trFuelType[type] or type))",
+          "expected_count": 1
+        },
+        {
+          "old": "end\n\nfunction setFuelTypeText(type)\n",
+          "new": "end\n\nlocal trFuelType = {\n  Oil = \"Yağ\", [\"Mech fuel\"] = \"Mech Yakıtı\", Unrefined = \"İşlenmemiş\",\n  Isotope = \"İzotop\", Quantum = \"Kuantum\", Bio = \"Biyoyakıt\", Core = \"Çekirdek\"\n}\n\nfunction setFuelTypeText(type)\n",
           "expected_count": 1
         }
       ]
@@ -593,6 +598,234 @@
         {
           "old": "\"^cyan;Allows Nocturnal Production^reset;\"",
           "new": "\"^cyan;Gece üretimi sağlar^reset;\"",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/scripted/sbvn/pandorasboxsbvngui.lua",
+      "reason": "Metin belirirken renk etiketini çok baytlı Türkçe harflerin içine yerleştirme.",
+      "source_blob_sha": "b98a5e5421360fb8aa6216d33299379d3e38f4d8",
+      "replacements": [
+        {
+          "old": "          local i = math.ceil(ratio * scene.text:len())\n          if i < scene.text:len() then",
+          "new": "          local i = math.ceil(ratio * scene.text:len())\n          -- Insert the reveal marker only between complete UTF-8 characters.\n          while i > 0 and i < #scene.text and math.floor(scene.text:byte(i+1) / 64) == 2 do\n            i = i - 1\n          end\n          if i < scene.text:len() then",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "bees/interface/beeexaminer/beeexaminer.lua",
+      "reason": "Arı inceleme cihazının kayıt ve ağ durumlarını koru. Yalnızca durum etiketinin görünümünü değiştir.",
+      "source_blob_sha": "68c75906437a8a3b7630bbe01a40bb214c3c616c",
+      "replacements": [
+        {
+          "old": "function init()\n\tworld.sendEntityMessage",
+          "new": "local statusLabels = {\n  [\"^yellow;Waiting for subject...\"] = \"^yellow;Numune bekleniyor...\",\n  [\"^green;Queen identified\"] = \"^green;Ana Arı tanımlandı\",\n  [\"^green;Larva identified\"] = \"^green;Larva tanımlandı\",\n  [\"^green;Drone identified\"] = \"^green;Erkek Arı tanımlandı\",\n  [\"^green;Fossil identified\"] = \"^green;Fosil tanımlandı\",\n  [\"^green;Artifact identified\"] = \"^green;Kalıntı tanımlandı\",\n  [\"^red;Invalid sample detected\"] = \"^red;Geçersiz numune\"\n}\nlocal function showStatus(value)\n  return statusLabels[value]\nend\n\nfunction init()\n\tworld.sendEntityMessage",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tif statusPromise:succeeded() then\n\t\t\twidget.setText(\"status\",",
+          "new": "\t\tif statusPromise:succeeded() then\n\t\t\tlocal label = showStatus(statusPromise:result())\n\t\t\tif label then\n\t\t\t\twidget.setText(\"status\", label)\n\t\t\telse\n\t\t\t\twidget.setText(\"status\",",
+          "expected_count": 1
+        },
+        {
+          "old": "\n\t\t\tstatusPromise = world.sendEntityMessage(",
+          "new": "\n\t\t\tend\n\t\t\tstatusPromise = world.sendEntityMessage(",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "bees/beeBuilder.lua",
+      "reason": "Arı alt türünün gösterilen adını çevir. Kovanın üretim hesabında kullanılan kimliği değiştirme.",
+      "source_blob_sha": "38648cce0ead66f68ae0d6baceb336e470a7e479",
+      "replacements": [
+        {
+          "old": "require \"/zb/zb_util.lua\"\n\n-- This builder handles the tooltip and default genome generation\n",
+          "new": "require \"/zb/zb_util.lua\"\n\nlocal fuTrSubtypeLabels = {\n  armored = \"Zırhlı\",\n  artisan = \"Zanaatkâr\",\n  assassin = \"Suikastçı\",\n  bumblebee = \"Bombus\",\n  burrowJack = \"Tünelci\",\n  burrower = \"Tünel Kazıcı\",\n  carpenter = \"Marangoz\",\n  chubbychump = \"Tombul Şapşal\",\n  cosmonaut = \"Kozmonot\",\n  crystalwing = \"Kristalkanat\",\n  cuckoo = \"Guguk\",\n  cybermorphic = \"Sibermorfik\",\n  cybernetic = \"Sibernetik\",\n  deathSting = \"Ölüm İğnesi\",\n  digger = \"Kazıcı\",\n  dunedropper = \"Kumul Serpen\",\n  eyeGouger = \"Göz Oyan\",\n  feignFly = \"Sinek Taklitçisi\",\n  firetip = \"Ateş Uçlu\",\n  fleshCarver = \"Et Oymacı\",\n  gelidburrower = \"Buz Kazıcısı\",\n  goldensaint = \"Altın Aziz\",\n  gunkMucker = \"Çamur Eşici\",\n  harrowwing = \"Tırmıkkanat\",\n  honey = \"Bal\",\n  inventor = \"Mucit\",\n  ironmason = \"Demir Duvarcı\",\n  lacedLady = \"Dantelli Hanım\",\n  leafcutter = \"Yaprak Kesici\",\n  loamzipper = \"Toprak Yarıcı\",\n  mariner = \"Denizci\",\n  mason = \"Duvarcı\",\n  meanderer = \"Gezgin\",\n  mincer = \"Kıyıcı\",\n  miner = \"Madenci\",\n  orchid = \"Orkide\",\n  oremason = \"Cevher Duvarcısı\",\n  pesterer = \"Musallat\",\n  plasterer = \"Sıvacı\",\n  platedHoneybee = \"Zırhlı Bal Arısı\",\n  puker = \"Kusucu\",\n  purewing = \"Safkanat\",\n  reaper = \"Biçici\",\n  redbanded = \"Kırmızı Bantlı\",\n  rimewing = \"Kırağıkanat\",\n  sandprowler = \"Kum Pusucusu\",\n  scoria = \"Cüruf\",\n  shrouded = \"Örtülü\",\n  shuttershard = \"Kristal Kıymığı\",\n  snatchling = \"Kapkaççı\",\n  snowStalker = \"Kar Pusucusu\",\n  squash = \"Kabak\",\n  stalkerBee = \"İz Sürücü Arı\",\n  stalwart = \"Sağlam\",\n  stellar = \"Yıldız\",\n  sweat = \"Ter\",\n  veilFlush = \"Peçe Kaldıran\",\n  windsweeper = \"Rüzgâr Süpüren\",\n  woodCarver = \"Ahşap Oymacı\",\n  workman = \"Emekçi\",\n}\n\n-- This builder handles the tooltip and default genome generation\n",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\t\tsubtype = string.gsub(subtype, \".\", string.upper, 1)\n",
+          "new": "\t\t\t\tsubtype = fuTrSubtypeLabels[subtype] or string.gsub(subtype, \".\", string.upper, 1)\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "objects/power/isn_atmoscondenser/isn_resource_generator.lua",
+      "reason": "Üretim listesindeki nadirlikleri karttaki Türkçe adlarıyla göster. Ağırlıkları ve çıktı listelerini koru.",
+      "source_blob_sha": "46a61d140da0c98cfca260be011bd516e529cbb0",
+      "replacements": [
+        {
+          "old": "\t\t\t\tbuffer2[1]=\"^reset;\"..firstToUpper(weight)..\"^gray;: \"..buffer[weight]..\"^reset;\"\n",
+          "new": "\t\t\t\tbuffer2[1]=\"^reset;\"..\"Yaygın\"..\"^gray;: \"..buffer[weight]..\"^reset;\"\n",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\t\tbuffer2[2]=\"^green;\"..firstToUpper(weight)..\"^gray;: \"..buffer[weight]..\"^reset;\"\n",
+          "new": "\t\t\t\tbuffer2[2]=\"^green;\"..\"Sıra Dışı\"..\"^gray;: \"..buffer[weight]..\"^reset;\"\n",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\t\tbuffer2[3]=\"^cyan;\"..firstToUpper(weight)..\"^gray;: \"..buffer[weight]..\"^reset;\"\n",
+          "new": "\t\t\t\tbuffer2[3]=\"^cyan;\"..\"Nadir\"..\"^gray;: \"..buffer[weight]..\"^reset;\"\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "objects/ship/fu_crewdeed/fu_crewdeed.lua",
+      "reason": "Odada eksik olan nesnenin adını yalnızca uyarı metninde çevir. Etiketin kendisini koru.",
+      "source_blob_sha": "ad89e82ca1a11a0a3430c16a7cd6fbc4061c0bc4",
+      "replacements": [
+        {
+          "old": "end\n\nfunction displayGrumbles()\n",
+          "new": "end\n\nlocal fuTrRoomTags = {light = \"ışık kaynağı\", door = \"kapı\", bed = \"yatak\"}\n\nfunction displayGrumbles()\n",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tgrumbleDisplay = grumbleDisplay .. \"\\n\" .. grumbleDisplayText:gsub(\"<tagAmount>\", tostring(grumble[3])):gsub(\"<tagName>\", tostring(grumble[2]))\t--Improve in the future\n",
+          "new": "\t\tgrumbleDisplay = grumbleDisplay .. \"\\n\" .. grumbleDisplayText:gsub(\"<tagAmount>\", tostring(grumble[3])):gsub(\"<tagName>\", tostring(fuTrRoomTags[grumble[2]] or grumble[2]))\t--Improve in the future\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "frackinship/stagehands/frackinshiphandler.lua",
+      "reason": "Gemi parçalarının görünen adında ırk kimliği yerine seçim ekranındaki adı kullan. Parça, ırk ve gemi kimliklerini koru.",
+      "source_blob_sha": "f19d8201fcce135534a1de568791a1907802bb85",
+      "replacements": [
+        {
+          "old": "\t\tself.racialiseRace = raceTableOverride[self.racialiseRace].race\n\tend\n\tfor _, object in ipairs (objects) do\n",
+          "new": "\t\tself.racialiseRace = raceTableOverride[self.racialiseRace].race\n\tend\n\tlocal raceLabel = self.racialiseRace\n\tlocal options = root.assetJson(\"/interface/objectcrafting/fu_racialiser/fu_raceinfo.config\")\n\tfor _, option in ipairs(options.raceInfo or {}) do\n\t\tif option.race == self.racialiseRace and option.name then\n\t\t\traceLabel = option.name\n\t\t\tbreak\n\t\tend\n\tend\n\tfor _, object in ipairs (objects) do\n",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\t\tnewParameters.shortdescription = world.getObjectParameter(object, \"shortdescription\") .. \" (\" .. self.racialiseRace .. \")\"\n",
+          "new": "\t\t\t\tnewParameters.shortdescription = world.getObjectParameter(object, \"shortdescription\") .. \" (\" .. raceLabel .. \")\"\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/active/unsorted/kheAA/pointsensor/pointsensor.lua",
+      "reason": "Tarayıcıda tanınan koloni etiketlerinin Türkçe adını göster. Sorgu, kimlikler ve tanınmayan etiketler aynı kalır.",
+      "source_blob_sha": "86cd21a7e1f02991b1bd7f74adab4fb827a061f0",
+      "replacements": [
+        {
+          "old": "function init()\n",
+          "new": "-- Localize only the sensor readout. Unknown colony tags pass through unchanged.\nlocal tagLabels = {\n  [\"Rounded\"] = \"Yuvarlak\",\n  [\"aether\"] = \"Aether\",\n  [\"agaran\"] = \"Agaran\",\n  [\"akkimari\"] = \"Akkimari\",\n  [\"alien\"] = \"Uzaylı\",\n  [\"alpine\"] = \"Dağ\",\n  [\"ancient\"] = \"Antik\",\n  [\"apex\"] = \"Apex\",\n  [\"apexcamp\"] = \"Apex Kampı\",\n  [\"apexmansion\"] = \"Apex Malikânesi\",\n  [\"apexresearchlab\"] = \"Apex Araştırma Laboratuvarı\",\n  [\"apexvillage\"] = \"Apex Köyü\",\n  [\"arboreal\"] = \"Orman\",\n  [\"art\"] = \"Sanat\",\n  [\"astro\"] = \"Uzay\",\n  [\"atropus\"] = \"Atropus\",\n  [\"avali\"] = \"Avali\",\n  [\"avalicamp\"] = \"Avali Kampı\",\n  [\"avian\"] = \"Avian\",\n  [\"avianairship\"] = \"Avian Hava Gemisi\",\n  [\"avianbasket\"] = \"Avian Sepeti\",\n  [\"aviantemple\"] = \"Avian Tapınağı\",\n  [\"aviantomb\"] = \"Avian Mezarı\",\n  [\"avianvillage\"] = \"Avian Köyü\",\n  [\"avikan\"] = \"Avikan\",\n  [\"bar\"] = \"Bar\",\n  [\"barracks\"] = \"Kışla\",\n  [\"bed\"] = \"Yatak\",\n  [\"bees\"] = \"Arılar\",\n  [\"bone\"] = \"Kemik\",\n  [\"bookcase\"] = \"Kitaplık\",\n  [\"booze\"] = \"İçki\",\n  [\"boreal\"] = \"Kuzey\",\n  [\"box\"] = \"Kutu\",\n  [\"broken\"] = \"Kırık\",\n  [\"bunny\"] = \"Tavşan\",\n  [\"byos\"] = \"BYOS\",\n  [\"cabinet\"] = \"Dolap\",\n  [\"cafe\"] = \"Kafe\",\n  [\"carbon\"] = \"Karbon\",\n  [\"cat\"] = \"Kedi\",\n  [\"catacombs\"] = \"Yeraltı Mezarları\",\n  [\"centens\"] = \"Centensian\",\n  [\"chair\"] = \"Sandalye\",\n  [\"chairs\"] = \"Sandalyeler\",\n  [\"christmas\"] = \"Noel\",\n  [\"cloud\"] = \"Bulut\",\n  [\"coffee\"] = \"Kahve\",\n  [\"colorful\"] = \"Renkli\",\n  [\"colourful\"] = \"Renkli\",\n  [\"combat\"] = \"Savaş\",\n  [\"commerce\"] = \"Ticaret\",\n  [\"common\"] = \"Yaygın\",\n  [\"computer\"] = \"Bilgisayar\",\n  [\"container\"] = \"Depo\",\n  [\"cooking\"] = \"Yemek Pişirme\",\n  [\"corsair\"] = \"Korsan\",\n  [\"crafting\"] = \"Üretim\",\n  [\"creative\"] = \"Yaratıcı\",\n  [\"creepy\"] = \"Ürkütücü\",\n  [\"crystal\"] = \"Kristal\",\n  [\"cultist\"] = \"Tarikat Üyesi\",\n  [\"cute\"] = \"Sevimli\",\n  [\"dark\"] = \"Karanlık\",\n  [\"death\"] = \"Ölüm\",\n  [\"decor\"] = \"Dekor\",\n  [\"decoration\"] = \"Dekorasyon\",\n  [\"decorative\"] = \"Dekoratif\",\n  [\"densealloy\"] = \"Yoğun Alaşım\",\n  [\"densinium\"] = \"Densinium\",\n  [\"dev\"] = \"Geliştirici\",\n  [\"diner\"] = \"Lokanta\",\n  [\"dinosaur\"] = \"Dinozor\",\n  [\"donkey\"] = \"Eşek\",\n  [\"doom\"] = \"Kıyamet\",\n  [\"door\"] = \"Kapı\",\n  [\"drunkard\"] = \"Ayyaş\",\n  [\"effigium\"] = \"Effigium\",\n  [\"elder\"] = \"Kadim\",\n  [\"elduukhar\"] = \"Elduukhar\",\n  [\"electronic\"] = \"Elektronik\",\n  [\"energywood\"] = \"Enerji Ağacı\",\n  [\"evil\"] = \"Kötülük\",\n  [\"ewfuckthat\"] = \"İğrenç\",\n  [\"exonite\"] = \"Exonite\",\n  [\"explorer\"] = \"Kâşif\",\n  [\"eyepatch\"] = \"Göz Bölgesi\",\n  [\"farm\"] = \"Çiftlik\",\n  [\"farming\"] = \"Çiftçilik\",\n  [\"fastfood\"] = \"Hazır Yemek\",\n  [\"fenerox\"] = \"Fenerox\",\n  [\"flesh\"] = \"Et\",\n  [\"floran\"] = \"Floran\",\n  [\"floranhuntinggrounds\"] = \"Floran Av Sahası\",\n  [\"floranprison\"] = \"Floran Hapishanesi\",\n  [\"floranvillage\"] = \"Floran Köyü\",\n  [\"food\"] = \"Yiyecek\",\n  [\"fossil\"] = \"Fosil\",\n  [\"foundry\"] = \"Dökümhane\",\n  [\"fu\"] = \"FU\",\n  [\"fukirhos\"] = \"Kirhos (FU)\",\n  [\"fun\"] = \"Eğlence\",\n  [\"fupeglaci\"] = \"Peglaci (FU)\",\n  [\"furniture\"] = \"Mobilya\",\n  [\"generic\"] = \"Genel\",\n  [\"genetics\"] = \"Genetik\",\n  [\"geode\"] = \"Jeot\",\n  [\"geometric\"] = \"Geometrik\",\n  [\"giantflower\"] = \"Dev Çiçek\",\n  [\"glitch\"] = \"Glitch\",\n  [\"glitchcastle\"] = \"Glitch Kalesi\",\n  [\"glitchsewer\"] = \"Glitch Kanalizasyonu\",\n  [\"glitchvillage\"] = \"Glitch Köyü\",\n  [\"gnome\"] = \"Gnom\",\n  [\"gothic\"] = \"Gotik\",\n  [\"happy\"] = \"Mutlu\",\n  [\"heck\"] = \"Heck\",\n  [\"hellfire\"] = \"Cehennem Ateşi\",\n  [\"hideous\"] = \"Korkunç\",\n  [\"hitech\"] = \"İleri Teknoloji\",\n  [\"hive\"] = \"Kovan\",\n  [\"hoard\"] = \"Hazine\",\n  [\"hospital\"] = \"Hastane\",\n  [\"human\"] = \"İnsan\",\n  [\"humanbunker\"] = \"İnsan Sığınağı\",\n  [\"humanprison\"] = \"İnsan Hapishanesi\",\n  [\"humanvillage\"] = \"İnsan Köyü\",\n  [\"hydrangea\"] = \"Ortanca\",\n  [\"hylotl\"] = \"Hylotl\",\n  [\"hylotlbasket\"] = \"Hylotl Sepeti\",\n  [\"hylotloceancity\"] = \"Hylotl Okyanus Şehri\",\n  [\"hylotlvillage\"] = \"Hylotl Köyü\",\n  [\"ice\"] = \"Buz\",\n  [\"imperial\"] = \"İmparatorluk\",\n  [\"imperialvillage\"] = \"İmparatorluk Köyü\",\n  [\"industrial\"] = \"Endüstriyel\",\n  [\"industrialkitchen\"] = \"Sanayi Mutfağı\",\n  [\"insanity\"] = \"Delilik\",\n  [\"insects\"] = \"Böcekler\",\n  [\"irradium\"] = \"Irradium\",\n  [\"island\"] = \"Ada\",\n  [\"isogen\"] = \"Isogen\",\n  [\"jelly\"] = \"Jöle\",\n  [\"joja\"] = \"Joja\",\n  [\"jungle\"] = \"Tropik Orman\",\n  [\"juux\"] = \"Juux\",\n  [\"kirhos\"] = \"Kirhos\",\n  [\"kirhosvillage\"] = \"Kirhos Köyü\",\n  [\"kitchen\"] = \"Mutfak\",\n  [\"knowledge\"] = \"Bilgi\",\n  [\"lab\"] = \"Laboratuvar\",\n  [\"laser\"] = \"Lazer\",\n  [\"light\"] = \"Işık\",\n  [\"lowtech\"] = \"Basit Teknoloji\",\n  [\"lunarbase\"] = \"Ay Üssü\",\n  [\"lunari\"] = \"Lunari\",\n  [\"macabre\"] = \"Dehşet\",\n  [\"machines\"] = \"Makineler\",\n  [\"madness\"] = \"Delilik\",\n  [\"magma\"] = \"Magma\",\n  [\"mantizi\"] = \"Mantizi\",\n  [\"mantizivilla\"] = \"Mantizi Villası\",\n  [\"mantizivillage\"] = \"Mantizi Köyü\",\n  [\"market\"] = \"Pazar\",\n  [\"mech\"] = \"Mech\",\n  [\"mechanical\"] = \"Mekanik\",\n  [\"medbay\"] = \"Revir\",\n  [\"medical\"] = \"Tıbbi\",\n  [\"metallic\"] = \"Metalik\",\n  [\"mining\"] = \"Madencilik\",\n  [\"misc\"] = \"Çeşitli\",\n  [\"modernalpine\"] = \"Modern Dağ\",\n  [\"moderncheckered\"] = \"Modern Damalı\",\n  [\"monstrous\"] = \"Canavarımsı\",\n  [\"mushroompatch\"] = \"Mantar Bölgesi\",\n  [\"musical\"] = \"Müzik\",\n  [\"natural\"] = \"Doğal\",\n  [\"nature\"] = \"Doğa\",\n  [\"neon\"] = \"Neon\",\n  [\"nightar\"] = \"Nightar\",\n  [\"nightarblacksmith\"] = \"Nightar Demirci\",\n  [\"nightarcastle\"] = \"Nightar Kalesi\",\n  [\"nightarvillage\"] = \"Nightar Köyü\",\n  [\"nocxium\"] = \"Nocxium\",\n  [\"novakid\"] = \"Novakid\",\n  [\"novakidbasket\"] = \"Novakid Sepeti\",\n  [\"novakidvillage\"] = \"Novakid Köyü\",\n  [\"oasis\"] = \"Vaha\",\n  [\"object\"] = \"Nesne\",\n  [\"ocean\"] = \"Okyanus\",\n  [\"odd\"] = \"Tuhaf\",\n  [\"outdoor\"] = \"Açık Hava\",\n  [\"outpost\"] = \"Karakol\",\n  [\"painting\"] = \"Tablo\",\n  [\"parlor\"] = \"Salon\",\n  [\"peacekeeper\"] = \"Barış Muhafızı\",\n  [\"peglaci\"] = \"Peglaci\",\n  [\"peglacivillage\"] = \"Peglaci Köyü\",\n  [\"penumbrite\"] = \"Penumbrite\",\n  [\"phox\"] = \"Phox\",\n  [\"plants\"] = \"Bitkiler\",\n  [\"power\"] = \"Güç\",\n  [\"precursor\"] = \"Precursor\",\n  [\"pretty\"] = \"Güzel\",\n  [\"primal\"] = \"İlkel\",\n  [\"prism\"] = \"Prizma\",\n  [\"prison\"] = \"Hapishane\",\n  [\"pristine\"] = \"Kusursuz\",\n  [\"protectorate\"] = \"Protectorate\",\n  [\"psionics\"] = \"Psiyonik\",\n  [\"pyreite\"] = \"Pyreite\",\n  [\"radiation\"] = \"Radyasyon\",\n  [\"radien\"] = \"Radien\",\n  [\"radioactive\"] = \"Radyoaktif\",\n  [\"rails\"] = \"Raylar\",\n  [\"research\"] = \"Araştırma\",\n  [\"rich\"] = \"Zengin\",\n  [\"rococo\"] = \"Rokoko\",\n  [\"roman\"] = \"Roma\",\n  [\"rounded\"] = \"Yuvarlak\",\n  [\"rust\"] = \"Pas\",\n  [\"rusted\"] = \"Paslı\",\n  [\"saloon\"] = \"Meyhane\",\n  [\"sandstone\"] = \"Kumtaşı\",\n  [\"science\"] = \"Bilim\",\n  [\"scienceoutpost\"] = \"Bilim Karakolu\",\n  [\"scorched\"] = \"Kavrulmuş\",\n  [\"sea\"] = \"Deniz\",\n  [\"serene\"] = \"Sakin\",\n  [\"shadow\"] = \"Gölge\",\n  [\"ship\"] = \"Gemi\",\n  [\"sign\"] = \"Tabela\",\n  [\"skath\"] = \"Skath\",\n  [\"skathoceancity\"] = \"Skath Okyanus Şehri\",\n  [\"skellie\"] = \"İskelet\",\n  [\"slime\"] = \"Balçık\",\n  [\"slimenpc\"] = \"Balçık NPC\",\n  [\"slimenpchuman\"] = \"İnsansı Balçık NPC\",\n  [\"slimeperson\"] = \"Balçık İnsanı\",\n  [\"slimevillage\"] = \"Balçık Köyü\",\n  [\"sloppy\"] = \"Özensiz\",\n  [\"smart\"] = \"Akıllı\",\n  [\"space\"] = \"Uzay\",\n  [\"spooky\"] = \"Tekinsiz\",\n  [\"spring\"] = \"Bahar\",\n  [\"station\"] = \"İstasyon\",\n  [\"statue\"] = \"Heykel\",\n  [\"steampunk\"] = \"Steampunk\",\n  [\"steamspring\"] = \"Steamspring\",\n  [\"storage\"] = \"Depolama\",\n  [\"survival\"] = \"Hayatta Kalma\",\n  [\"sushibar\"] = \"Suşi Barı\",\n  [\"swamp\"] = \"Bataklık\",\n  [\"sweets\"] = \"Tatlılar\",\n  [\"table\"] = \"Masa\",\n  [\"tables\"] = \"Masalar\",\n  [\"tar\"] = \"Katran\",\n  [\"tech\"] = \"Tech\",\n  [\"technology\"] = \"Teknoloji\",\n  [\"telebrium\"] = \"Telebrium\",\n  [\"tenebrhae\"] = \"Tenebrhae\",\n  [\"tent\"] = \"Çadır\",\n  [\"thelusian\"] = \"Thelusian\",\n  [\"thelusiandesk\"] = \"Thelusian Masası\",\n  [\"thickjungle\"] = \"Sık Tropik Orman\",\n  [\"tier2\"] = \"Kademe 2\",\n  [\"tier3\"] = \"Kademe 3\",\n  [\"tool\"] = \"Alet\",\n  [\"toxic\"] = \"Zehirli\",\n  [\"trap\"] = \"Tuzak\",\n  [\"traveller\"] = \"Gezgin\",\n  [\"trianglium\"] = \"Trianglium\",\n  [\"twilek\"] = \"Twi'lek\",\n  [\"valuable\"] = \"Değerli\",\n  [\"vehicle\"] = \"Araç\",\n  [\"veluu\"] = \"Veluu\",\n  [\"volcanic\"] = \"Volkanik\",\n  [\"wasteland\"] = \"Çorak Dünya\",\n  [\"weathered\"] = \"Yıpranmış\",\n  [\"weird\"] = \"Garip\",\n  [\"wired\"] = \"Kablolu\",\n  [\"wizard\"] = \"Büyücü\",\n  [\"wood\"] = \"Ahşap\",\n  [\"wreck\"] = \"Enkaz\",\n  [\"wtf\"] = \"Bu da Ne?\",\n  [\"xi\"] = \"X'ian\",\n  [\"xithricite\"] = \"Xithricite\",\n  [\"zerchesium\"] = \"Zerchesium\",\n}\n\nfunction init ()\n",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\t\t\t\tmessage=message..tag..\"^reset;\\r\\n\"\n",
+          "new": "\t\t\t\t\t\tmessage=message..(tagLabels[tag] or tag)..\"^reset;\\r\\n\"\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/active/weapons/other/skittlegun/skittlegun.lua",
+      "reason": "Renkli konuşmadaki Türkçe kelimeleri büyük harfle yazarken çok baytlı karakterleri koru.",
+      "source_blob_sha": "ee530d98375b6ca0cd023aa4a7a80cfed55d7585",
+      "replacements": [
+        {
+          "old": "\t\t\trWord=string.upper(rWord)\n",
+          "new": "\t\t\trWord=(rWord==\"gökkuşağı\" and \"GÖKKUŞAĞI\") or (rWord==\"eşek\" and \"EŞEK\") or string.upper(rWord)\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "items/augments/ammo/fuammo.lua",
+      "reason": "Mühimmat adını bilgi kartında Türkçe göster, mermi türünü değiştirme.",
+      "source_blob_sha": "951fe0c1042e9790b0f10fc95cb42da2a2d0030e",
+      "replacements": [
+        {
+          "old": "function apply(input)\n",
+          "new": "local ammoLabels = {\n  [\"Cryokinesis\"] = \"Kriyokinezi\",\n  [\"Kinetic Platform\"] = \"Kinetik Platform\",\n  [\"Mental Blast\"] = \"Zihin Patlaması\",\n  [\"Overload\"] = \"Aşırı Yük\",\n  [\"Psionic Charge\"] = \"Psiyonik Yük\",\n  [\"Psionic Heal\"] = \"Psiyonik İyileştirme\",\n  [\"Pyrokinesis\"] = \"Pirokinezi\",\n}\n\nfunction apply (input)\n",
+          "expected_count": 1
+        },
+        {
+          "old": "\toutput:setInstanceValue(\"tooltipFields\",{ammoNameLabel = config.getParameter(\"ammoName\"),ammoIconImage = config.getParameter(\"ammoIcon\")})\n",
+          "new": "\tlocal label = config.getParameter(\"ammoName\")\n\toutput:setInstanceValue(\"tooltipFields\",{ammoNameLabel = ammoLabels[label] or label,ammoIconImage = config.getParameter(\"ammoIcon\")})\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "stats/effects/fu_effects/adaptiveresistance/fuadaptiveresistance.lua",
+      "reason": "Direnç bildiriminde etki türünün yerelleştirilmiş adını göster. Etki kimliğine dokunma.",
+      "source_blob_sha": "bd7557a641fef262f62f5a151f379f457b945041",
+      "replacements": [
+        {
+          "old": "function init()\n",
+          "new": "local elementLabels = {\n  [\"Cosmic\"] = \"Kozmik\",\n  [\"Electric\"] = \"Elektrik\",\n  [\"Fire\"] = \"Ateş\",\n  [\"Ice\"] = \"Buz\",\n  [\"Physical\"] = \"Fiziksel\",\n  [\"Poison\"] = \"Zehir\",\n  [\"Radioactive\"] = \"Radyasyon\",\n  [\"Shadow\"] = \"Gölge\",\n}\n\nfunction init ()\n",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\tindicatorParticle(entity.position(),glitchelement,dt,glitchelementcolor)\n",
+          "new": "\t\tindicatorParticle(entity.position(),elementLabels[glitchelement] or glitchelement,dt,glitchelementcolor)\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "stats/effects/fu_weaponeffects/Skittles/marvinSkittles.lua",
+      "reason": "Karakterin bağırdığı Türkçe kelimelerde büyük harfleri doğru göster.",
+      "source_blob_sha": "d1b2a9c5f8a6dc5fb32652a259447fe9f50369ee",
+      "replacements": [
+        {
+          "old": "\t\t\trWord=string.upper(rWord)\n",
+          "new": "\t\t\trWord=(rWord==\"gökkuşağı\" and \"GÖKKUŞAĞI\") or (rWord==\"eşek\" and \"EŞEK\") or string.upper(rWord)\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "stats/effects/fu_weaponeffects/Skittles/timefreezeSkittles.lua",
+      "reason": "Konuşma metnini ters yazarken UTF-8 karakterlerini bölme. Büyük harfli metni Türkçe göster.",
+      "source_blob_sha": "839e6bc838a093d2fa27f2f954858b644e80ff31",
+      "replacements": [
+        {
+          "old": "\t\t\trWord=string.upper(rWord)\n",
+          "new": "\t\t\trWord=(rWord==\"gökkuşağı\" and \"GÖKKUŞAĞI\") or (rWord==\"eşek\" and \"EŞEK\") or string.upper(rWord)\n",
+          "expected_count": 1
+        },
+        {
+          "old": "\teffectUtil.say(isGreg and string.reverse(sentence) or sentence)\n",
+          "new": "\tif isGreg then\n\t\t-- Greg speaks backwards. Reverse UTF-8 characters, never the bytes inside one.\n\t\tlocal reversed = {}\n\t\tfor char in sentence:gmatch(\"[%z\\1-\\127\\194-\\244][\\128-\\191]*\") do\n\t\t\ttable.insert(reversed, 1, char)\n\t\tend\n\t\tsentence = table.concat(reversed)\n\tend\n\teffectUtil.say(sentence)\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "stats/typer_particle.lua",
+      "reason": "Beliren metni bayt bayt değil, bir seferde bir tam UTF-8 karakteriyle göster.",
+      "source_blob_sha": "2befc0a8022d74c40aeb37a2ec3a090f3e48d65a",
+      "replacements": [
+        {
+          "old": "\t\t\ttyperParticle.cfg.particle.text = string.sub(data.text, data.index, data.index)\n",
+          "new": "\t\t\t-- Emit a complete UTF-8 character with one particle and one advance.\n\t\t\tlocal nextIndex = data.index + 1\n\t\t\twhile nextIndex <= #data.text and math.floor(data.text:byte(nextIndex) / 64) == 2 do\n\t\t\t\tnextIndex = nextIndex + 1\n\t\t\tend\n\t\t\ttyperParticle.cfg.particle.text = string.sub(data.text, data.index, nextIndex - 1)\n",
+          "expected_count": 1
+        },
+        {
+          "old": "\t\t\tdata.index = data.index + 1\n\n",
+          "new": "\t\t\tdata.index = nextIndex\n\n",
+          "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "interface/ai/fu_byosai.lua",
+      "reason": "Gemi türünü yalnızca onay metninde Türkçeleştir. Seçim ve kayıt için özgün değerleri koru.",
+      "source_blob_sha": "0efc9510842db67bfa4467ede16cd9293d254b72",
+      "replacements": [
+        {
+          "old": "\t\t\t\ttext = text:gsub(\"<shipName>\", tostring(ship.selectedShip.name)):gsub(\"<shipMode>\", tostring(ship.selectedShip.mode))\n",
+          "new": "\t\t\t\ttext = text:gsub(\"<shipName>\", tostring(ship.selectedShip.name)):gsub(\"<shipMode>\", ({Buildable = \"İnşa Edilebilir\", Upgradable = \"Yükseltilebilir\"})[ship.selectedShip.mode] or tostring(ship.selectedShip.mode))\n",
           "expected_count": 1
         }
       ]

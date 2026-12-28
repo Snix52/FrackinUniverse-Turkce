@@ -17,7 +17,7 @@ require("/scripts/xcore_customcodex/LoggingOverride.lua") -- tl;dr I can use pri
 ---------------------------
 
 -- Displays on the header when the Frackin' Universe guide button is pressed. "Selected Category: (this string)"
-local FU_GUIDE_CATEGORY_NAME = "Guides"
+local FU_GUIDE_CATEGORY_NAME = "Rehberler"
 
 -- The species name that should be defined in FU guidebook entries' codex json files.
 local FU_GUIDE_RACE_NAME = "fu"
@@ -170,7 +170,7 @@ local function UpdateBasedOnPage(pages, currentPage)
 	NextButtonEnabled = nextEnabled
 	PrevButtonEnabled = prevEnabled
 
-	widget.setText("currentPageLabel", "Page " .. currentPage .. " of " .. numPages)
+	widget.setText("currentPageLabel", "Sayfa " .. currentPage .. " / " .. numPages)
 
 	local pageText = pages[currentPage]
 	widget.setText("codexText.textElement", pageText)
@@ -242,7 +242,7 @@ local function CreateButtonToReadCodex(codexDisplayName, codexData, codexFileInf
 
 	local newButton = widget.addListItem("codexList.entrylist")
 	widget.setData("codexList.entrylist." .. tostring(newButton), {buttonName})
-	widget.setText("codexList.entrylist." .. tostring(newButton) .. ".entryButton", codexData.title or "ERR_NO_TITLE")
+	widget.setText("codexList.entrylist." .. tostring(newButton) .. ".entryButton", codexData.title or "Başlık yok")
 
 	CodexButtonBindings[buttonName] = {codexData, tostring(newButton) .. ".entryButton"}
 	--print("Button " .. buttonName .. " added to codex list children.")
@@ -383,7 +383,7 @@ local function PopulateCategories()
 
 			-- The actual race name is the literal *display name* of the race from the .species file. Its default value is "Ambiguous".
 			-- This value is given to the menu to display text that reflects on what the current selected category is. The "Ambiguous" category is for things without an associated race.
-			local actualRaceName = "Ambiguous"
+			local actualRaceName = "Belirsiz"
 
 			-- Raw JSON of the .species file.
 			local speciesData
@@ -420,7 +420,7 @@ local function PopulateCategories()
 			elseif codexSpecies == "fu" then
 				actualRaceName = FU_GUIDE_CATEGORY_NAME -- A bit of a hack but this is what's done.
 			elseif codexSpecies == "elder" then
-				actualRaceName = "Maddening Tomes" -- Dividing elder tomes into their own section
+				actualRaceName = "Delilik Kitapları" -- Dividing elder tomes into their own section
 			end
 
 			-- Have we already made a button for this race? The player is probably going to have more than one codex entry for a given race.

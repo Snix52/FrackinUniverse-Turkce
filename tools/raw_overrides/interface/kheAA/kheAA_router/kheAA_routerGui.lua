@@ -256,7 +256,7 @@ end
 function roundRobinSlotToggle(name)
 	if helpMode then
 		widget.setText("filterFunctionsLabel2","Yuvaya Böl: Bir yığını aynı depodaki yuvalara böler.")
-		widget.setText("filterFunctionsLabel","^orange;Yığınla ile birlikte kullanılamaz^reset;")
+		widget.setText("filterFunctionsLabel","^orange;“Yığınla” seçeneğiyle birlikte kullanılamaz.^reset;")
 		return
 	end
 	local buttonState = widget.getChecked(buttonNames.slotSplit)
@@ -280,7 +280,7 @@ end
 function onlyStackToggle(name)
 	if helpMode then
 		widget.setText("filterFunctionsLabel2","Yığınla: Yalnızca mevcut yığınlara eklemeyi dener.")
-		widget.setText("filterFunctionsLabel","^orange;Yalnızca tek bir eşya ile eşleşir^reset;. ^orange;Yuvaya Böl ile birlikte kullanılamaz^reset;.")
+		widget.setText("filterFunctionsLabel","^orange;Yalnızca tek bir eşyayla eşleşir^reset;. ^orange;“Yuvaya Böl” seçeneğiyle birlikte kullanılamaz^reset;.")
 		return
 	end
 

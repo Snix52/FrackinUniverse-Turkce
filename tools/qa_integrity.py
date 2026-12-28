@@ -41,6 +41,38 @@ def bound_exception(row: dict, exception: dict) -> bool:
         row.get(k) == exception.get(k) for k in ('asset', 'pointer', 'en', 'tr'))
 
 
+def numeric_source(row: dict) -> str:
+    # Two research labels include a hyphenated isotope or model number.
+    # The exact text pair is pinned by the inventory release and its source gate.
+    if (row['asset'], row['pointer']) == ('zb/researchTree/fu_power.config', '/strings/research/fusion/1') and 'Helyum-3' in row['tr']:
+        return row['en'].replace('Helium 3', 'Helium-3')
+    if (row['asset'], row['pointer']) == ('zb/researchTree/madness.config', '/strings/research/psionics2/1') and 'Psi-1 Enerjisi' in row['tr']:
+        return row['en'].replace('Psionic Energy', 'Psi-1 Energy')
+    # FU's Indix tooltip swallows the +25 bonus in a malformed color tag.
+    # Keep the sign and the value subject to the same check as other bonuses.
+    if (row['asset'], row['pointer']) == ('species/indix.species', '/charCreationTooltip/description'):
+        return row['en'].replace('+^green25^reset;% Crit Damage', '+^green;25^reset;% Crit Damage')
+    # Only these FU sentences quote a different sign or percentage from the
+    # implemented effect. The full EN/TR pair is pinned in text_integrity.json.
+    text = row['en']
+    if row['pointer'] == '/charCreationTooltip/description':
+        if row['asset'] == 'species/novali.species':
+            return text.replace('-^red;50^reset;% Shadow', '-^red;40^reset;% Shadow').replace(
+                '-^red;15^reset;% Electrical', '+^green;25^reset;% Electrical')
+        if row['asset'] == 'species/inkling.species':
+            return text.replace('-^red;30^reset;% Ice & Electric', '-^red;20^reset;% Ice & Electric')
+        if row['asset'] == 'species/octoling.species':
+            return text.replace('-^red;20^reset;% Ice & Electric', '-^red;30^reset;% Ice & Cosmic')
+        if row['asset'] == 'species/lutrin.species':
+            return text.replace('x^orange;0.9^reset;% or x^red;0.8^reset;%',
+                                'x^orange;0.9^reset; or x^red;0.8^reset;')
+    if (row['asset'], row['pointer']) == ('interface/scripted/spaceStation/spaceStationData.config', '/medical/8/4'):
+        return text.replace('+67% speed', '+167% speed')
+    if (row['asset'], row['pointer']) == ('codex/documents/ffguide4.codex', '/longContentPages/0'):
+        return text.replace('+^green;67^reset;% speed', '+^green;167^reset;% speed')
+    return text
+
+
 def validate_format(row: dict, policy: dict) -> None:
     en, tr = row['en'], row['tr']
     if not isinstance(en, str) or not isinstance(tr, str) or not tr.strip():
@@ -53,7 +85,7 @@ def validate_format(row: dict, policy: dict) -> None:
         if signature(en) != signature(tr):
             if not any(bound_exception(row, x) for x in policy.get(name + '_exceptions', [])):
                 raise ValueError(name.title() + ' mismatch without bound exception: ' + where)
-    if signed_numbers(en) != signed_numbers(tr):
+    if signed_numbers(numeric_source(row)) != signed_numbers(tr):
         raise ValueError('Signed number mismatch: ' + where)
     if tab_signature(en) != tab_signature(tr):
         if not any(bound_exception(row, x) for x in policy.get('tab_exceptions', [])):

@@ -33,8 +33,10 @@ def validate_manifest(manifest, catalog, inactive):
             or {r['asset'] for r in parked} != set(build.V019_DEAD_CRAFTING_ITEM_ASSETS)):
         raise ValueError('Inactive inventory drift')
     index = {(r['asset'], r['pointer']): r for r in catalog['translations']}
-    if any((r['asset'], r['pointer']) in index for r in parked):
-        raise ValueError('Inactive field in live catalog')
+    for row in parked:
+        current = index.get((row['asset'], row['pointer']))
+        if current is not None and not build.reviewed_legacy_text(current):
+            raise ValueError('Unreviewed inactive field in live catalog')
     if sum(r['asset'] == CATEGORIES for r in rows) != 56:
         raise ValueError('Missing category labels')
     policy = read(TOOLS / 'rules/text_integrity.json')

@@ -25,7 +25,14 @@ def validate_manifest(manifest, catalog):
             or digest(identifiers) != IDENTIFIERS or digest(retained) != RETAINED):
         raise ValueError('v0.117 inventory drift')
     index = {(r['asset'], r['pointer']): r for r in catalog['translations']}
-    if any((r['asset'], r['pointer']) in index for r in identifiers + retained):
+    # The spawner's display name now follows the translated Brain Ghast.
+    ghast = ('spawners/madness/gene/madnessbrainbeast/madnessbrainbeast.object', '/shortdescription')
+    for row in identifiers + retained:
+        key = row['asset'], row['pointer']
+        if key not in index:
+            continue
+        if key == ghast and row['en'] == 'Ghast' and index[key] == build.V124_FIELDS.get(key):
+            continue
         raise ValueError('Reserved identifier or original text overwritten')
     for row in rows:
         key = row['asset'], row['pointer']

@@ -164,7 +164,7 @@ function questlineSelected()
 			id = string.gsub(id, GD.unavailableQuestlineString.."_", "")
 			widget.setText("questTitle", tostring(QD.strings.questlines[id].title))
 
-			local text = "^red;UNAVAILABLE!^reset;\nRequirements:"
+			local text = "^red;KİLİTLİ!^reset;\nÖn koşullar:"
 			for loc, tbl in ipairs(QD.lines) do
 				if tbl.id == id then
 					for _, quest in ipairs(QD.lines[loc].requirements) do
@@ -438,7 +438,7 @@ function questSelected()
 					else
 						widget.setText("questTitle", tostring(config.title))
 
-						local text = "^red;UNAVAILABLE!^reset;\nRequirements:"
+						local text = "^red;KİLİTLİ!^reset;\nÖn koşullar:"
 						for _, quest in ipairs(config.prerequisites) do
 							local tempConfig = root.questConfig(quest)
 

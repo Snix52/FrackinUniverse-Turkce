@@ -9,9 +9,9 @@
         {
           "old": "widget.setText(\"title\", \"Zoom to a research by clicking on it in the list\")",
           "display_en": "Zoom to a research by clicking on it in the list",
-          "display_tr": "Listeden bir araştırmaya tıklayarak görünümü ona odakla",
+          "display_tr": "Bir araştırmaya yakınlaşmak için listedeki adına tıkla",
           "expected_count": 1,
-          "new": "widget.setText(\"title\", \"Listeden bir araştırmaya tıklayarak görünümü ona odakla\")",
+          "new": "widget.setText(\"title\", \"Bir araştırmaya yakınlaşmak için listedeki adına tıkla\")",
           "text_literals": [
             1
           ]
@@ -315,9 +315,9 @@
         {
           "old": "widget.setText(\"filterFunctionsLabel\",\"^orange;Mutually exclusive with Stack Only^reset;\")",
           "display_en": "Mutually exclusive with Stack Only",
-          "display_tr": "Yığınla ile birlikte kullanılamaz",
+          "display_tr": "“Yığınla” seçeneğiyle birlikte kullanılamaz.",
           "expected_count": 1,
-          "new": "widget.setText(\"filterFunctionsLabel\",\"^orange;Yığınla ile birlikte kullanılamaz^reset;\")",
+          "new": "widget.setText(\"filterFunctionsLabel\",\"^orange;“Yığınla” seçeneğiyle birlikte kullanılamaz.^reset;\")",
           "text_literals": [
             1
           ]
@@ -355,9 +355,9 @@
         {
           "old": "widget.setText(\"filterFunctionsLabel\",\"^orange;Only matches a single item^reset;. ^orange;Mutually exclusive with Slot Split^reset;.\")",
           "display_en": "Only matches a single item. Mutually exclusive with Slot Split.",
-          "display_tr": "Yalnızca tek bir eşya ile eşleşir. Yuvaya Böl ile birlikte kullanılamaz.",
+          "display_tr": "Yalnızca tek bir eşyayla eşleşir. “Yuvaya Böl” seçeneğiyle birlikte kullanılamaz.",
           "expected_count": 1,
-          "new": "widget.setText(\"filterFunctionsLabel\",\"^orange;Yalnızca tek bir eşya ile eşleşir^reset;. ^orange;Yuvaya Böl ile birlikte kullanılamaz^reset;.\")",
+          "new": "widget.setText(\"filterFunctionsLabel\",\"^orange;Yalnızca tek bir eşyayla eşleşir^reset;. ^orange;“Yuvaya Böl” seçeneğiyle birlikte kullanılamaz^reset;.\")",
           "text_literals": [
             1
           ]
@@ -457,9 +457,9 @@
         {
           "old": "\"No item selected.\\nHow the fuck did you achieve this?\\nSeriously, I'm impressed.\\n\\nReport this I guess?\"",
           "display_en": "No item selected. How the fuck did you achieve this? Seriously, I'm impressed. Report this I guess?",
-          "display_tr": "Hiçbir eşya seçilmedi. Bunu nasıl becerdin lan? Cidden etkilendim. Sanırım bunu raporla?",
+          "display_tr": "Hiçbir eşya seçilmedi. Bunu nasıl becerdin lan? Cidden etkilendim. Bence bu hatayı bildir.",
           "expected_count": 3,
-          "new": "\"Hiçbir eşya seçilmedi.\\nBunu nasıl becerdin lan?\\nCidden etkilendim.\\n\\nSanırım bunu raporla?\"",
+          "new": "\"Hiçbir eşya seçilmedi.\\nBunu nasıl becerdin lan?\\nCidden etkilendim.\\n\\nBence bu hatayı bildir.\"",
           "text_literals": [
             0
           ]
@@ -1197,6 +1197,58 @@
           "text_literals": [
             0
           ]
+        },
+        {
+          "old": "    return \"Year \"..year..\", Month \"..month..\" and Day \"..days",
+          "new": "    return \"Yıl \"..year..\", Ay \"..month..\", Gün \"..days",
+          "display_en": "Year  | , Month  |  and Day ",
+          "display_tr": "Yıl  | , Ay  | , Gün ",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "old": "local enviro=\"None\"",
+          "new": "local enviro=\"Yok\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "None",
+          "display_tr": "Yok"
+        },
+        {
+          "old": "if enviro==\"None\" then",
+          "new": "if enviro==\"Yok\" then",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "None",
+          "display_tr": "Yok"
+        },
+        {
+          "old": "hubTimeModifier = \" pm\"",
+          "new": "hubTimeModifier = \" ÖS\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": " pm",
+          "display_tr": " ÖS"
+        },
+        {
+          "old": "hubTimeModifier = \" am\"",
+          "new": "hubTimeModifier = \" ÖÖ\"",
+          "expected_count": 2,
+          "text_literals": [
+            0
+          ],
+          "display_en": " am",
+          "display_tr": " ÖÖ"
         }
       ]
     },
@@ -1775,6 +1827,57 @@
             1
           ],
           "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"currentPageLabel\", \"Page \" .. currentPage .. \" of \" .. numPages)",
+          "new": "widget.setText(\"currentPageLabel\", \"Sayfa \" .. currentPage .. \" / \" .. numPages)",
+          "display_en": "Page … of …",
+          "display_tr": "Sayfa … / …",
+          "text_literals": [
+            1,
+            2
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "local FU_GUIDE_CATEGORY_NAME = \"Guides\"",
+          "new": "local FU_GUIDE_CATEGORY_NAME = \"Rehberler\"",
+          "display_en": "Guides",
+          "display_tr": "Rehberler",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "local actualRaceName = \"Ambiguous\"",
+          "new": "local actualRaceName = \"Belirsiz\"",
+          "display_en": "Ambiguous",
+          "display_tr": "Belirsiz",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "actualRaceName = \"Maddening Tomes\"",
+          "new": "actualRaceName = \"Delilik Kitapları\"",
+          "display_en": "Maddening Tomes",
+          "display_tr": "Delilik Kitapları",
+          "text_literals": [
+            0
+          ],
+          "expected_count": 1
+        },
+        {
+          "old": "widget.setText(\"codexList.entrylist.\" .. tostring(newButton) .. \".entryButton\", codexData.title or \"ERR_NO_TITLE\")",
+          "new": "widget.setText(\"codexList.entrylist.\" .. tostring(newButton) .. \".entryButton\", codexData.title or \"Başlık yok\")",
+          "expected_count": 1,
+          "text_literals": [
+            2
+          ],
+          "display_en": "ERR_NO_TITLE",
+          "display_tr": "Başlık yok"
         }
       ]
     },
@@ -1827,6 +1930,57 @@
             0
           ],
           "expected_count": 1
+        },
+        {
+          "old": "gregese={words={\"@#$@$#@\",\"greeeeg\",\"greg\",\"gregga\",\"gregggggga\",\"gregogreg\",\"pft\",\"rainbow\",\"donkey\",\"ahahaha\"},punct={\" \",\"...\",\"?!\",\"?!?\",\"!!!\",\"!\",\"?\",\"!!\",\"!?\"}}",
+          "new": "gregese={words={\"@#$@$#@\",\"greeeeg\",\"greg\",\"gregga\",\"gregggggga\",\"gregogreg\",\"pft\",\"gökkuşağı\",\"eşek\",\"ahahaha\"},punct={\" \",\"...\",\"?!\",\"?!?\",\"!!!\",\"!\",\"?\",\"!!\",\"!?\"}}",
+          "expected_count": 1,
+          "text_literals": [
+            7,
+            8
+          ],
+          "display_en": "rainbow | donkey",
+          "display_tr": "gökkuşağı | eşek"
+        },
+        {
+          "old": "effectUtil.messageParticle(firePosition(),\"Donkey!\",{150,75,0},0.6,nil,4,nil)",
+          "new": "effectUtil.messageParticle(firePosition(),\"Eşek!\",{150,75,0},0.6,nil,4,nil)",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Donkey!",
+          "display_tr": "Eşek!"
+        },
+        {
+          "old": "message=\"Gregga greg. Donkey...RAINBOW RAINBOW RAINBOW!!!\"",
+          "new": "message=\"Gregga greg. Eşek...GÖKKUŞAĞI GÖKKUŞAĞI GÖKKUŞAĞI!!!\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Gregga greg. Donkey...RAINBOW RAINBOW RAINBOW!!!",
+          "display_tr": "Gregga greg. Eşek...GÖKKUŞAĞI GÖKKUŞAĞI GÖKKUŞAĞI!!!"
+        },
+        {
+          "old": "message=\"BANANA! BANANA! BANANA!\"",
+          "new": "message=\"MUZ! MUZ! MUZ!\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "BANANA! BANANA! BANANA!",
+          "display_tr": "MUZ! MUZ! MUZ!"
+        },
+        {
+          "old": "message=\"Banana? Heh. Rainbow.\"",
+          "new": "message=\"Muz? Heh. Gökkuşağı.\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Banana? Heh. Rainbow.",
+          "display_tr": "Muz? Heh. Gökkuşağı."
         }
       ]
     },
@@ -2159,6 +2313,17 @@
             0
           ],
           "expected_count": 1
+        },
+        {
+          "old": "gregese={words={\"@#$@$#@\",\"greeeeg\",\"greg\",\"gregga\",\"gregggggga\",\"gregogreg\",\"pft\",\"rainbow\",\"donkey\",\"ahahaha\"},punct={\" \",\"...\",\"?!\",\"?!?\",\"!!!\",\"!\",\"?\",\"!!\",\"!?\"}}",
+          "new": "gregese={words={\"@#$@$#@\",\"greeeeg\",\"greg\",\"gregga\",\"gregggggga\",\"gregogreg\",\"pft\",\"gökkuşağı\",\"eşek\",\"ahahaha\"},punct={\" \",\"...\",\"?!\",\"?!?\",\"!!!\",\"!\",\"?\",\"!!\",\"!?\"}}",
+          "expected_count": 1,
+          "text_literals": [
+            7,
+            8
+          ],
+          "display_en": "rainbow | donkey",
+          "display_tr": "gökkuşağı | eşek"
         }
       ]
     },
@@ -2470,6 +2635,16 @@
             1
           ],
           "expected_count": 1
+        },
+        {
+          "old": "local text = \"^red;UNAVAILABLE!^reset;\\nRequirements:\"",
+          "new": "local text = \"^red;KİLİTLİ!^reset;\\nÖn koşullar:\"",
+          "expected_count": 2,
+          "text_literals": [
+            0
+          ],
+          "display_en": "^red;UNAVAILABLE!^reset;\nRequirements:",
+          "display_tr": "^red;KİLİTLİ!^reset;\nÖn koşullar:"
         }
       ]
     },
@@ -2552,6 +2727,2708 @@
             0
           ],
           "expected_count": 1
+        }
+      ]
+    },
+    {
+      "asset": "bees/beeBuilder.lua",
+      "source_blob_sha": "38648cce0ead66f68ae0d6baceb336e470a7e479",
+      "replacements": [
+        {
+          "old": "\t\t\t\tconfig.tooltipFields.subTitle = \"Subtype: \"..subtype",
+          "new": "\t\t\t\tconfig.tooltipFields.subTitle = \"Alt tür: \"..subtype",
+          "display_en": "Subtype: ",
+          "display_tr": "Alt tür: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\t\t\tconfig.tooltipFields[stat..\"Label\"] = \"Day\"",
+          "new": "\t\t\t\t\tconfig.tooltipFields[stat..\"Label\"] = \"Gündüz\"",
+          "display_en": "Day",
+          "display_tr": "Gündüz",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ]
+        },
+        {
+          "old": "\t\t\t\t\tconfig.tooltipFields[stat..\"Label\"] = \"Night\"",
+          "new": "\t\t\t\t\tconfig.tooltipFields[stat..\"Label\"] = \"Gece\"",
+          "display_en": "Night",
+          "display_tr": "Gece",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ]
+        },
+        {
+          "old": "\t\t\t\t\tconfig.tooltipFields[stat..\"Label\"] = \"Day & Night\"",
+          "new": "\t\t\t\t\tconfig.tooltipFields[stat..\"Label\"] = \"Gece gündüz\"",
+          "display_en": "Day & Night",
+          "display_tr": "Gece gündüz",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ]
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.genomeLabel = \"^gray;Genome: \"..formatedGenome",
+          "new": "\t\tconfig.tooltipFields.genomeLabel = \"^gray;Genom: \"..formatedGenome",
+          "display_en": "^gray;Genome: ",
+          "display_tr": "^gray;Genom: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.subTitle = \"Unknown Subtype\"",
+          "new": "\t\tconfig.tooltipFields.subTitle = \"Alt tür bilinmiyor\"",
+          "display_en": "Unknown Subtype",
+          "display_tr": "Alt tür bilinmiyor",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\tconfig.tooltipFields.genomeLabel = \"^gray;Unidentified Bee\"",
+          "new": "\t\tconfig.tooltipFields.genomeLabel = \"^gray;Tanımlanmamış Arı\"",
+          "display_en": "^gray;Unidentified Bee",
+          "display_tr": "^gray;Tanımlanmamış Arı",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "interface/chests/ContainerControl.lua",
+      "source_blob_sha": "8fad4ffc28c1dc750ee8bc8547f88e1de2137cf3",
+      "replacements": [
+        {
+          "old": "\t\tstatusText = statusText .. \"^cornflowerblue;Read \" .. tostring(numLearned) .. \"^reset;\"",
+          "new": "\t\tstatusText = statusText .. \"^cornflowerblue;Okunan: \" .. tostring(numLearned) .. \"^reset;\"",
+          "display_en": "^cornflowerblue;Read ",
+          "display_tr": "^cornflowerblue;Okunan: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\tstatusText = statusText .. \" ^gray;/^reset; \" .. \"^cornflowerblue;Knew \" .. tostring(numAlreadyKnew) .. \"^reset;\"",
+          "new": "\t\t\tstatusText = statusText .. \" ^gray;/^reset; \" .. \"^cornflowerblue;Bilinen: \" .. tostring(numAlreadyKnew) .. \"^reset;\"",
+          "display_en": "^cornflowerblue;Knew ",
+          "display_tr": "^cornflowerblue;Bilinen: ",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ]
+        },
+        {
+          "old": "\t\t\tstatusText = statusText .. \"^cornflowerblue;Already Knew \" .. tostring(numAlreadyKnew) .. \"^reset;\"",
+          "new": "\t\t\tstatusText = statusText .. \"^cornflowerblue;Önceden okunan: \" .. tostring(numAlreadyKnew) .. \"^reset;\"",
+          "display_en": "^cornflowerblue;Already Knew ",
+          "display_tr": "^cornflowerblue;Önceden okunan: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\tstatusText = statusText .. \"^red;\" .. tostring(numErrored) .. \" failed (see log)\"",
+          "new": "\t\tstatusText = statusText .. \"^red;\" .. tostring(numErrored) .. \" kayıt okunamadı (günlüğe bak)\"",
+          "display_en": " failed (see log)",
+          "display_tr": " kayıt okunamadı (günlüğe bak)",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "interface/scripted/fu_craftinfo/fu_craftinfo.lua",
+      "source_blob_sha": "3aedb7552cdb6fd1aa7b9064a03ddf228cbfc3cf",
+      "replacements": [
+        {
+          "old": "\taddTextItem(nil, isInput and \"not processed by this station\" or \"not output by this station\", list)",
+          "new": "\taddTextItem(nil, isInput and \"bu istasyonda işlenmez\" or \"bu istasyonda üretilmez\", list)",
+          "display_en": "not processed by this station | not output by this station",
+          "display_tr": "bu istasyonda işlenmez | bu istasyonda üretilmez",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "interface/scripted/fu_lootbox/fu_lootbox.lua",
+      "source_blob_sha": "7b7ea3807167abf2f24414d366e08ee75565aab5",
+      "replacements": [
+        {
+          "old": "\t\t\treturn {title = \"Bees!\", subtitle = \"Oh no not the bees!\", image = \"/items/bees/bees/normal/queen.png\", textColor = \"#FFFF00\", flashColor = \"#FF0000\" }",
+          "new": "\t\t\treturn {title = \"Arılar!\", subtitle = \"Eyvah, arılar olmasın!\", image = \"/items/bees/bees/normal/queen.png\", textColor = \"#FFFF00\", flashColor = \"#FF0000\" }",
+          "display_en": "Bees! | Oh no not the bees!",
+          "display_tr": "Arılar! | Eyvah, arılar olmasın!",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\t\t\treturn {title = \"Poptops!\", subtitle = \"Adorable Rabid Poptops!\", image = \"/items/bees/bees/normal/queen.png\", textColor = \"#FFCCAA\", flashColor = \"#FFCCAA\" }",
+          "new": "\t\t\treturn {title = \"Poptoplar!\", subtitle = \"Sevimli kuduz Poptoplar!\", image = \"/items/bees/bees/normal/queen.png\", textColor = \"#FFCCAA\", flashColor = \"#FFCCAA\" }",
+          "display_en": "Poptops! | Adorable Rabid Poptops!",
+          "display_tr": "Poptoplar! | Sevimli kuduz Poptoplar!",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\t\t\treturn {title = \"Chickens!\", subtitle = \"Aww! Babies!\", image = \"/items/bees/bees/normal/queen.png\", textColor = \"#0000AA\", flashColor = \"#0000AA\" }",
+          "new": "\t\t\treturn {title = \"Tavuklar!\", subtitle = \"Aaa! Civcivler!\", image = \"/items/bees/bees/normal/queen.png\", textColor = \"#0000AA\", flashColor = \"#0000AA\" }",
+          "display_en": "Chickens! | Aww! Babies!",
+          "display_tr": "Tavuklar! | Aaa! Civcivler!",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\t\t\treturn {title = \"Wolves!\", subtitle = \"Rabid Angry Carnivores!\", image = \"/items/bees/bees/normal/queen.png\", textColor = \"#FFFF00\", flashColor = \"#FF0000\" }",
+          "new": "\t\t\treturn {title = \"Kurtlar!\", subtitle = \"Kuduz, öfkeli etoburlar!\", image = \"/items/bees/bees/normal/queen.png\", textColor = \"#FFFF00\", flashColor = \"#FF0000\" }",
+          "display_en": "Wolves! | Rabid Angry Carnivores!",
+          "display_tr": "Kurtlar! | Kuduz, öfkeli etoburlar!",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\t\t\t  return {title = \"Research\", subtitle = \"That's useful!\", image = \"/items/currency/fuscienceresource.png\", textColor = \"#ffffff\", flashColor = \"#FF00AA\" }",
+          "new": "\t\t\t  return {title = \"Araştırma\", subtitle = \"İşte bu işe yarar!\", image = \"/items/currency/fuscienceresource.png\", textColor = \"#ffffff\", flashColor = \"#FF00AA\" }",
+          "display_en": "Research | That's useful!",
+          "display_tr": "Araştırma | İşte bu işe yarar!",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\t\t\t  return {title = \"Essence\", subtitle = \"That's useful!\", image = \"/items/currency/essence.png\", textColor = \"#ffffff\", flashColor = \"#00FFAA\" }",
+          "new": "\t\t\t  return {title = \"Öz\", subtitle = \"İşte bu işe yarar!\", image = \"/items/currency/essence.png\", textColor = \"#ffffff\", flashColor = \"#00FFAA\" }",
+          "display_en": "Essence | That's useful!",
+          "display_tr": "Öz | İşte bu işe yarar!",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "title = \"^FF0000;An Error occured. Report this.\"",
+          "new": "title = \"^FF0000;Hata oluştu. Lütfen bildir.\"",
+          "expected_count": 2,
+          "text_literals": [
+            0
+          ],
+          "display_en": "^FF0000;An Error occured. Report this.",
+          "display_tr": "^FF0000;Hata oluştu. Lütfen bildir."
+        },
+        {
+          "old": "title = \"Tier \"..(lootData.level or itemLevel)..\" \"..title",
+          "new": "title = \"Kademe \"..(lootData.level or itemLevel)..\" \"..title",
+          "expected_count": 2,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Tier ",
+          "display_tr": "Kademe "
+        },
+        {
+          "old": "title = \"No title. Report this.\"",
+          "new": "title = \"Başlık yok. Lütfen bildir.\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "No title. Report this.",
+          "display_tr": "Başlık yok. Lütfen bildir."
+        },
+        {
+          "old": "vfx.title.text = title or \"ERROR - Report what you got\"",
+          "new": "vfx.title.text = title or \"HATA - Aldığın ödülü bildir\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "ERROR - Report what you got",
+          "display_tr": "HATA - Aldığın ödülü bildir"
+        },
+        {
+          "old": "vfx.subtitle.text = subtitle or \"ERROR - Report what you got\"",
+          "new": "vfx.subtitle.text = subtitle or \"HATA - Aldığın ödülü bildir\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "ERROR - Report what you got",
+          "display_tr": "HATA - Aldığın ödülü bildir"
+        },
+        {
+          "old": "vfx.title.text = \"Nothing!\"",
+          "new": "vfx.title.text = \"Boş çıktı!\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Nothing!",
+          "display_tr": "Boş çıktı!"
+        },
+        {
+          "old": "vfx.subtitle.text = \"No lootbox, no loot.\"",
+          "new": "vfx.subtitle.text = \"Kutu yoksa ödül de yok.\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "No lootbox, no loot.",
+          "display_tr": "Kutu yoksa ödül de yok."
+        }
+      ]
+    },
+    {
+      "asset": "interface/scripted/sbvn/pandorasboxsbvngui.lua",
+      "source_blob_sha": "b98a5e5421360fb8aa6216d33299379d3e38f4d8",
+      "replacements": [
+        {
+          "old": "    {\"New Game\", \"NEW\"}",
+          "new": "    {\"Yeni Oyun\", \"NEW\"}",
+          "display_en": "New Game",
+          "display_tr": "Yeni Oyun",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "    table.insert(titleScene.options, {\"Continue\", \"LOAD\", savedState})",
+          "new": "    table.insert(titleScene.options, {\"Devam Et\", \"LOAD\", savedState})",
+          "display_en": "Continue",
+          "display_tr": "Devam Et",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "interface/scripted/stickynotepadfu/stickynotepadfu.lua",
+      "source_blob_sha": "2d63dfd2ac0586a7818e7f67e52af79265bf6e15",
+      "replacements": [
+        {
+          "old": "\t\tnote.parameters.description = \"I maybe should have written something before I peeled this off...\"",
+          "new": "\t\tnote.parameters.description = \"Galiba bu notu koparmadan önce üstüne bir şeyler yazmalıydım...\"",
+          "display_en": "I maybe should have written something before I peeled this off...",
+          "display_tr": "Galiba bu notu koparmadan önce üstüne bir şeyler yazmalıydım...",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\tnote.parameters.description = \"It says, '\" .. text .. \"'\"",
+          "new": "\t\tnote.parameters.description = \"Notta şöyle yazıyor: '\" .. text .. \"'\"",
+          "display_en": "It says, '",
+          "display_tr": "Notta şöyle yazıyor: '",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "interface/scripted/techshop/techshop.lua",
+      "source_blob_sha": "03a640e6e6e68dcd95ee281ac05599bb7b13636c",
+      "replacements": [
+        {
+          "old": "\t\t\twidget.setText(\"techDescription\", \"^red;Preliminary research required:\\n\"..missing..\"^reset;\")",
+          "new": "\t\t\twidget.setText(\"techDescription\", \"^red;Gerekli ön araştırmalar:\\n\"..missing..\"^reset;\")",
+          "display_en": "^red;Preliminary research required:\n",
+          "display_tr": "^red;Gerekli ön araştırmalar:\n",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "items/active/unsorted/fu_monsterinspector/inspector.lua",
+      "source_blob_sha": "13b215c525d1ed1b1ca494ef508503f0ca0243c0",
+      "replacements": [
+        {
+          "old": "\t\t\t\t\t\tmessage=message..\"\\n^green;Capturable^reset;, ^green;Relocatable^reset;.\"",
+          "new": "\t\t\t\t\t\tmessage=message..\"\\n^green;Yakalanabilir^reset;, ^green;taşınabilir^reset;.\"",
+          "display_en": "\n^green;Capturable^reset;, ^green;Relocatable^reset;.",
+          "display_tr": "\n^green;Yakalanabilir^reset;, ^green;taşınabilir^reset;.",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\t\t\t\tmessage=message..\"\\n^green;Capturable^reset;.\"",
+          "new": "\t\t\t\t\t\tmessage=message..\"\\n^green;Yakalanabilir^reset;.\"",
+          "display_en": "\n^green;Capturable^reset;.",
+          "display_tr": "\n^green;Yakalanabilir^reset;.",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\t\t\t\tmessage=message..\"\\n^green;Relocatable^reset;.\"",
+          "new": "\t\t\t\t\t\tmessage=message..\"\\n^green;Taşınabilir^reset;.\"",
+          "display_en": "\n^green;Relocatable^reset;.",
+          "display_tr": "\n^green;Taşınabilir^reset;.",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "monsters/boss/ancientsentry/ancientsentry.lua",
+      "source_blob_sha": "95cee3cb026be1ab814d3c05a1cc754c3d456669",
+      "replacements": [
+        {
+          "old": "  monster.setName(\"Aberrant Sentry\")",
+          "new": "  monster.setName(\"Bozulmuş Nöbetçi\")",
+          "display_en": "Aberrant Sentry",
+          "display_tr": "Bozulmuş Nöbetçi",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "monsters/boss/infernusbot/monster.lua",
+      "source_blob_sha": "68a791409b8186cd54c35905efcb5cd9151e3b35",
+      "replacements": [
+        {
+          "old": "  monster.setName(\"Pyrobot\")",
+          "new": "  monster.setName(\"Ateş Botu\")",
+          "display_en": "Pyrobot",
+          "display_tr": "Ateş Botu",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "monsters/boss/megaspider/monster.lua",
+      "source_blob_sha": "9653ae589f242e241a2a8397e3106647cd56b290",
+      "replacements": [
+        {
+          "old": "  monster.setName(\"Megarachnid\")",
+          "new": "  monster.setName(\"Dev Örümceğimsi\")",
+          "display_en": "Megarachnid",
+          "display_tr": "Dev Örümceğimsi",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "monsters/boss/megaspiderbaby/monster.lua",
+      "source_blob_sha": "9653ae589f242e241a2a8397e3106647cd56b290",
+      "replacements": [
+        {
+          "old": "  monster.setName(\"Megarachnid\")",
+          "new": "  monster.setName(\"Dev Örümceğimsi\")",
+          "display_en": "Megarachnid",
+          "display_tr": "Dev Örümceğimsi",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "monsters/boss/megaspiderradbaby/monster.lua",
+      "source_blob_sha": "9653ae589f242e241a2a8397e3106647cd56b290",
+      "replacements": [
+        {
+          "old": "  monster.setName(\"Megarachnid\")",
+          "new": "  monster.setName(\"Dev Örümceğimsi\")",
+          "display_en": "Megarachnid",
+          "display_tr": "Dev Örümceğimsi",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "monsters/boss/precursorwarbot/monster.lua",
+      "source_blob_sha": "7be01dec2328b3c4c59d0dec5c11b1d12679af1b",
+      "replacements": [
+        {
+          "old": "  monster.setName(\"Precursor War Bot\")",
+          "new": "  monster.setName(\"Precursor Savaş Botu\")",
+          "display_en": "Precursor War Bot",
+          "display_tr": "Precursor Savaş Botu",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "monsters/boss/shoggoth/bossmonster.lua",
+      "source_blob_sha": "ff5924795773c59e034080971f1c52f60d292b3f",
+      "replacements": [
+        {
+          "old": "\tmonster.setName(\"Shoggoth, Formless Horror\")",
+          "new": "\tmonster.setName(\"Shoggoth, Biçimsiz Dehşet\")",
+          "display_en": "Shoggoth, Formless Horror",
+          "display_tr": "Shoggoth, Biçimsiz Dehşet",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "monsters/boss/shoggoth2/monster.lua",
+      "source_blob_sha": "41c3ef92f36f6a72f5c6f3c9dc845e99eb75e53e",
+      "replacements": [
+        {
+          "old": "  monster.setName(\"The Shoggoth, Formless Horror\")",
+          "new": "  monster.setName(\"Shoggoth, Biçimsiz Dehşet\")",
+          "display_en": "The Shoggoth, Formless Horror",
+          "display_tr": "Shoggoth, Biçimsiz Dehşet",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "monsters/boss/warbot/monster.lua",
+      "source_blob_sha": "2344b4ab7ea67a4fe104a9044528ae3aa0fe6ef0",
+      "replacements": [
+        {
+          "old": "  monster.setName(\"War Bot\")",
+          "new": "  monster.setName(\"Savaş Botu\")",
+          "display_en": "War Bot",
+          "display_tr": "Savaş Botu",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/augmentextractor/aex.lua",
+      "source_blob_sha": "6538818dd5f84a2bb0a0dca7166da5cf1b2571e3",
+      "replacements": [
+        {
+          "old": "\t\t\t\t\tshortdescription = \"Extracted Augment\",",
+          "new": "\t\t\t\t\tshortdescription = \"Sökülen Eklenti\",",
+          "display_en": "Extracted Augment",
+          "display_tr": "Sökülen Eklenti",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\tstorage.item.parameters.tooltipFields.noCollarLabel = \"NO COLLAR WORN\"",
+          "new": "\t\tstorage.item.parameters.tooltipFields.noCollarLabel = \"TASMA TAKILI DEĞİL\"",
+          "display_en": "NO COLLAR WORN",
+          "display_tr": "TASMA TAKILI DEĞİL",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\t\t\tshortdescription = \"Extracted Collar\",",
+          "new": "\t\t\t\t\tshortdescription = \"Sökülen Tasma\",",
+          "display_en": "Extracted Collar",
+          "display_tr": "Sökülen Tasma",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\tshortdescription = \"Extracted Reel\",",
+          "new": "\t\t\tshortdescription = \"Sökülen Makara\",",
+          "display_en": "Extracted Reel",
+          "display_tr": "Sökülen Makara",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\tshortdescription = \"Extracted Lure\",",
+          "new": "\t\t\tshortdescription = \"Sökülen Yem\",",
+          "display_en": "Extracted Lure",
+          "display_tr": "Sökülen Yem",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/blooddonation/blooddonation.lua",
+      "source_blob_sha": "93fb595b226796defe2004bd5e3bf9f1ebdce785",
+      "replacements": [
+        {
+          "old": "\tlocal tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Tenants: \"",
+          "new": "\tlocal tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Kiracılar: \"",
+          "display_en": "^white;Range:^gray;  | \n^white;Tenants: ",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Kiracılar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Yield: x\"",
+          "new": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Verim: x\"",
+          "display_en": " ^white;(Yield: x",
+          "display_tr": " ^white;(Verim: x",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nSimilar Objects: \"",
+          "new": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nBenzer Nesneler: \"",
+          "display_en": "^white;)\nSimilar Objects: ",
+          "display_tr": "^white;)\nBenzer Nesneler: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Happiness: \"",
+          "new": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Mutluluk: \"",
+          "display_en": "\n^white;Happiness: ",
+          "display_tr": "\n^white;Mutluluk: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/communitygarden/communitygarden.lua",
+      "source_blob_sha": "5a09c4523b87945b9306eb5c13576fa5a28b0242",
+      "replacements": [
+        {
+          "old": "\t\tgrowthString='Growth Rate: ^red;' .. growthrate2 .. \"^reset;\\n\"",
+          "new": "\t\tgrowthString='Büyüme Hızı: ^red;' .. growthrate2 .. \"^reset;\\n\"",
+          "display_en": "Growth Rate: ^red;",
+          "display_tr": "Büyüme Hızı: ^red;",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\tpowerString=powerString..\"Power: ^red;0^reset;/\"..self.requiredPower..\"\\n\"",
+          "new": "\t\tpowerString=powerString..\"Güç: ^red;0^reset;/\"..self.requiredPower..\"\\n\"",
+          "display_en": "Power: ^red;0^reset;/",
+          "display_tr": "Güç: ^red;0^reset;/",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\tgrowthString='Growth Rate: ^green;' .. growthrate .. \"^reset;\\n\"",
+          "new": "\t\tgrowthString='Büyüme Hızı: ^green;' .. growthrate .. \"^reset;\\n\"",
+          "display_en": "Growth Rate: ^green;",
+          "display_tr": "Büyüme Hızı: ^green;",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\tpowerString=powerString..\"Power: 0/\"..self.requiredPower..\"\\n\"",
+          "new": "\t\t\tpowerString=powerString..\"Güç: 0/\"..self.requiredPower..\"\\n\"",
+          "display_en": "Power: 0/",
+          "display_tr": "Güç: 0/",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\tpowerString=powerString..\"Power: ^green;\"..self.requiredPower..\"^reset;/\"..self.requiredPower..\"\\n\"",
+          "new": "\t\t\tpowerString=powerString..\"Güç: ^green;\"..self.requiredPower..\"^reset;/\"..self.requiredPower..\"\\n\"",
+          "display_en": "Power: ^green;",
+          "display_tr": "Güç: ^green;",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\tgrowthString='Growth Rate: ^green;' .. growthrate2 .. \"^reset;\\n\"",
+          "new": "\t\tgrowthString='Büyüme Hızı: ^green;' .. growthrate2 .. \"^reset;\\n\"",
+          "display_en": "Growth Rate: ^green;",
+          "display_tr": "Büyüme Hızı: ^green;",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\tseedString='Seeds Used: ' .. seedUseWith .. seedString .. \"\\n\"",
+          "new": "\tseedString='Tohum Tüketimi: ' .. seedUseWith .. seedString .. \"\\n\"",
+          "display_en": "Seeds Used: ",
+          "display_tr": "Tohum Tüketimi: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\tlocal yieldString='Yield Count: ' .. yieldWith .. \"\\n\"",
+          "new": "\tlocal yieldString='Ürün Sayısı: ' .. yieldWith .. \"\\n\"",
+          "display_en": "Yield Count: ",
+          "display_tr": "Ürün Sayısı: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\tlocal waterUseString='Water Use: ' .. waterUseWith .. \"\\n\"",
+          "new": "\tlocal waterUseString='Su Tüketimi: ' .. waterUseWith .. \"\\n\"",
+          "display_en": "Water Use: ",
+          "display_tr": "Su Tüketimi: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\tlocal waterValueString='Water Value: '",
+          "new": "\tlocal waterValueString='Su Değeri: '",
+          "display_en": "Water Value: ",
+          "display_tr": "Su Değeri: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\tlocal tenantsString = \"\\n^white;Tenants: \"",
+          "new": "\tlocal tenantsString = \"\\n^white;Kiracılar: \"",
+          "display_en": "\n^white;Tenants: ",
+          "display_tr": "\n^white;Kiracılar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttenantsString=tenantsString..tenantNumber..\" ^white;(Yield: x\"",
+          "new": "\ttenantsString=tenantsString..tenantNumber..\" ^white;(Verim: x\"",
+          "display_en": " ^white;(Yield: x",
+          "display_tr": " ^white;(Verim: x",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\tlocal similarObjectsString = \"\\n^white;Similar Objects: \"",
+          "new": "\tlocal similarObjectsString = \"\\n^white;Benzer Nesneler: \"",
+          "display_en": "\n^white;Similar Objects: ",
+          "display_tr": "\n^white;Benzer Nesneler: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\tlocal happinessString = \"\\n^white;Happiness: \"",
+          "new": "\tlocal happinessString = \"\\n^white;Mutluluk: \"",
+          "display_en": "\n^white;Happiness: ",
+          "display_tr": "\n^white;Mutluluk: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/computerlab/computerlab.lua",
+      "source_blob_sha": "6ec3232ac41d3d75b8dfb1dcd7a7079fb61a6ba9",
+      "replacements": [
+        {
+          "old": "\tlocal tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Tenants: \"",
+          "new": "\tlocal tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Kiracılar: \"",
+          "display_en": "^white;Range:^gray;  | \n^white;Tenants: ",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Kiracılar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantNumber..\" ^white;\\nSimilar Objects: \"",
+          "new": "\ttooltipString=tooltipString..tenantNumber..\" ^white;\\nBenzer Nesneler: \"",
+          "display_en": " ^white;\nSimilar Objects: ",
+          "display_tr": " ^white;\nBenzer Nesneler: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Happiness: \"",
+          "new": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Mutluluk: \"",
+          "display_en": "\n^white;Happiness: ",
+          "display_tr": "\n^white;Mutluluk: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..happy..\"\\n^white;Powered: \"",
+          "new": "\ttooltipString=tooltipString..happy..\"\\n^white;Enerji Var mı: \"",
+          "display_en": "\n^white;Powered: ",
+          "display_tr": "\n^white;Enerji Var mı: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..(hasPower>0 and \"True\" or \"False\")..\"^reset;\"",
+          "new": "\ttooltipString=tooltipString..(hasPower>0 and \"Evet\" or \"Hayır\")..\"^reset;\"",
+          "display_en": "True | False",
+          "display_tr": "Evet | Hayır",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/drugdiffuser/drugdiffuser.lua",
+      "source_blob_sha": "d37615d90d37df8514d0342065df7abc105b759a",
+      "replacements": [
+        {
+          "old": "\tlocal tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Tenants: \"",
+          "new": "\tlocal tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Kiracılar: \"",
+          "display_en": "^white;Range:^gray;  | \n^white;Tenants: ",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Kiracılar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Yield: x\"",
+          "new": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Verim: x\"",
+          "display_en": " ^white;(Yield: x",
+          "display_tr": " ^white;(Verim: x",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nSimilar Objects: \"",
+          "new": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nBenzer Nesneler: \"",
+          "display_en": "^white;)\nSimilar Objects: ",
+          "display_tr": "^white;)\nBenzer Nesneler: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Happiness: \"",
+          "new": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Mutluluk: \"",
+          "display_en": "\n^white;Happiness: ",
+          "display_tr": "\n^white;Mutluluk: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..happy..\"\\n^white;Powered: \"",
+          "new": "\ttooltipString=tooltipString..happy..\"\\n^white;Enerji Var mı: \"",
+          "display_en": "\n^white;Powered: ",
+          "display_tr": "\n^white;Enerji Var mı: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..(self.hasPower and \"True\" or \"False\")..\"^reset;\"",
+          "new": "\ttooltipString=tooltipString..(self.hasPower and \"Evet\" or \"Hayır\")..\"^reset;\"",
+          "display_en": "True | False",
+          "display_tr": "Evet | Hayır",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/ftlcommsdish/ftlcommsdish.lua",
+      "source_blob_sha": "b0ac827571913e3e24a4c19c033c6b769f828c49",
+      "replacements": [
+        {
+          "old": "\tlocal tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Tenants: \"",
+          "new": "\tlocal tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Kiracılar: \"",
+          "display_en": "^white;Range:^gray;  | \n^white;Tenants: ",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Kiracılar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantNumber..\" ^white;\\nSimilar Objects: \"",
+          "new": "\ttooltipString=tooltipString..tenantNumber..\" ^white;\\nBenzer Nesneler: \"",
+          "display_en": " ^white;\nSimilar Objects: ",
+          "display_tr": " ^white;\nBenzer Nesneler: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Happiness: \"",
+          "new": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Mutluluk: \"",
+          "display_en": "\n^white;Happiness: ",
+          "display_tr": "\n^white;Mutluluk: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..happy..\"\\n^white;Powered: \"",
+          "new": "\ttooltipString=tooltipString..happy..\"\\n^white;Enerji Var mı: \"",
+          "display_en": "\n^white;Powered: ",
+          "display_tr": "\n^white;Enerji Var mı: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..(hasPower>0 and \"True\" or \"False\")..\"^reset;\"",
+          "new": "\ttooltipString=tooltipString..(hasPower>0 and \"Evet\" or \"Hayır\")..\"^reset;\"",
+          "display_en": "True | False",
+          "display_tr": "Evet | Hayır",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/hiddencameras/hiddencameras.lua",
+      "source_blob_sha": "c9d4964137c5f60bf49c54911bc963679ef734de",
+      "replacements": [
+        {
+          "old": "\tlocal tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Tenants: \"",
+          "new": "\tlocal tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Kiracılar: \"",
+          "display_en": "^white;Range:^gray;  | \n^white;Tenants: ",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Kiracılar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Yield: x\"",
+          "new": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Verim: x\"",
+          "display_en": " ^white;(Yield: x",
+          "display_tr": " ^white;(Verim: x",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nSimilar Objects: \"",
+          "new": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nBenzer Nesneler: \"",
+          "display_en": "^white;)\nSimilar Objects: ",
+          "display_tr": "^white;)\nBenzer Nesneler: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Happiness: \"",
+          "new": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Mutluluk: \"",
+          "display_en": "\n^white;Happiness: ",
+          "display_tr": "\n^white;Mutluluk: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/hobbytable/hobbytable.lua",
+      "source_blob_sha": "a578c83676b33b106d11367f078a4aee04aaa9fa",
+      "replacements": [
+        {
+          "old": "\tlocal tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Tenants: \"",
+          "new": "\tlocal tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Kiracılar: \"",
+          "display_en": "^white;Range:^gray;  | \n^white;Tenants: ",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Kiracılar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantNumber..\" ^white;\\nSimilar Objects: \"",
+          "new": "\ttooltipString=tooltipString..tenantNumber..\" ^white;\\nBenzer Nesneler: \"",
+          "display_en": " ^white;\nSimilar Objects: ",
+          "display_tr": " ^white;\nBenzer Nesneler: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Happiness: \"",
+          "new": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Mutluluk: \"",
+          "display_en": "\n^white;Happiness: ",
+          "display_tr": "\n^white;Mutluluk: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/psionicharvester/psionicharvester.lua",
+      "source_blob_sha": "7f572919cf3529aede88b120cb239d8cab123cb3",
+      "replacements": [
+        {
+          "old": "\tlocal tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Tenants: \"",
+          "new": "\tlocal tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Kiracılar: \"",
+          "display_en": "^white;Range:^gray;  | \n^white;Tenants: ",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Kiracılar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Yield: x\"",
+          "new": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Verim: x\"",
+          "display_en": " ^white;(Yield: x",
+          "display_tr": " ^white;(Verim: x",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nSimilar Objects: \"",
+          "new": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nBenzer Nesneler: \"",
+          "display_en": "^white;)\nSimilar Objects: ",
+          "display_tr": "^white;)\nBenzer Nesneler: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Happiness: \"",
+          "new": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Mutluluk: \"",
+          "display_en": "\n^white;Happiness: ",
+          "display_tr": "\n^white;Mutluluk: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..happy..\"\\n^white;Powered: \"",
+          "new": "\ttooltipString=tooltipString..happy..\"\\n^white;Enerji Var mı: \"",
+          "display_en": "\n^white;Powered: ",
+          "display_tr": "\n^white;Enerji Var mı: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/recyclingcenter/recyclingcenter.lua",
+      "source_blob_sha": "ba29f3030db2dfc5c80423f5751b071e4e646256",
+      "replacements": [
+        {
+          "old": "\tlocal tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Tenants: \"",
+          "new": "\tlocal tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Kiracılar: \"",
+          "display_en": "^white;Range:^gray;  | \n^white;Tenants: ",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Kiracılar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Yield: x\"",
+          "new": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Verim: x\"",
+          "display_en": " ^white;(Yield: x",
+          "display_tr": " ^white;(Verim: x",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nSimilar Objects: \"",
+          "new": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nBenzer Nesneler: \"",
+          "display_en": "^white;)\nSimilar Objects: ",
+          "display_tr": "^white;)\nBenzer Nesneler: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Happiness: \"",
+          "new": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Mutluluk: \"",
+          "display_en": "\n^white;Happiness: ",
+          "display_tr": "\n^white;Mutluluk: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/sewagetreatment/sewagetreatment.lua",
+      "source_blob_sha": "2921ea0917da382f278ca455e3bd819d826e7f82",
+      "replacements": [
+        {
+          "old": "\tlocal tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Tenants: \"",
+          "new": "\tlocal tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Kiracılar: \"",
+          "display_en": "^white;Range:^gray;  | \n^white;Tenants: ",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Kiracılar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Yield: x\"",
+          "new": "\ttooltipString=tooltipString..tenantNumber..\" ^white;(Verim: x\"",
+          "display_en": " ^white;(Yield: x",
+          "display_tr": " ^white;(Verim: x",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nSimilar Objects: \"",
+          "new": "\ttooltipString=tooltipString..tenantModRounded..\"^white;)\\nBenzer Nesneler: \"",
+          "display_en": "^white;)\nSimilar Objects: ",
+          "display_tr": "^white;)\nBenzer Nesneler: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Happiness: \"",
+          "new": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Mutluluk: \"",
+          "display_en": "\n^white;Happiness: ",
+          "display_tr": "\n^white;Mutluluk: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/colonysystem2/addons/subliminalmessaging/subliminalmessaging.lua",
+      "source_blob_sha": "16fe6ecdd192824aadc3d43d02163928a596b0ce",
+      "replacements": [
+        {
+          "old": "\tlocal tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Tenants: \"",
+          "new": "\tlocal tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Kiracılar: \"",
+          "display_en": "^white;Range:^gray;  | \n^white;Tenants: ",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Kiracılar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..tenantNumber..\" ^white;\\nSimilar Objects: \"",
+          "new": "\ttooltipString=tooltipString..tenantNumber..\" ^white;\\nBenzer Nesneler: \"",
+          "display_en": " ^white;\nSimilar Objects: ",
+          "display_tr": " ^white;\nBenzer Nesneler: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Happiness: \"",
+          "new": "\ttooltipString=tooltipString..wellCount..\"\\n^white;Mutluluk: \"",
+          "display_en": "\n^white;Happiness: ",
+          "display_tr": "\n^white;Mutluluk: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..happy..\"\\n^white;Powered: \"",
+          "new": "\ttooltipString=tooltipString..happy..\"\\n^white;Enerji Var mı: \"",
+          "display_en": "\n^white;Powered: ",
+          "display_tr": "\n^white;Enerji Var mı: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\ttooltipString=tooltipString..(hasPower>0 and \"True\" or \"False\")..\"^reset;\"",
+          "new": "\ttooltipString=tooltipString..(hasPower>0 and \"Evet\" or \"Hayır\")..\"^reset;\"",
+          "display_en": "True | False",
+          "display_tr": "Evet | Hayır",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/generic/extractor_research.lua",
+      "source_blob_sha": "97376425cc2571bdcf733a03d00af5930a06eba5",
+      "replacements": [
+        {
+          "old": "\t\t\t\t\tself.errorString=\"^red;Need power: \"..powerConversion",
+          "new": "\t\t\t\t\tself.errorString=\"^red;Gereken güç: \"..powerConversion",
+          "display_en": "^red;Need power: ",
+          "display_tr": "^red;Gereken güç: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\t\t\tself.errorString=\"^red;Insufficient, need: \"..count",
+          "new": "\t\t\t\t\tself.errorString=\"^red;Gereken miktar: \"..count",
+          "display_en": "^red;Insufficient, need: ",
+          "display_tr": "^red;Gereken miktar: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\treturn (self.errorCooldown and (self.errorCooldown>0) and self.errorString) or ((storage.input) and \"^green;Scanning...\") or (\"^yellow;Waiting for subject...\")",
+          "new": "\treturn (self.errorCooldown and (self.errorCooldown>0) and self.errorString) or ((storage.input) and \"^green;Taranıyor...\") or (\"^yellow;Numune bekleniyor...\")",
+          "display_en": "^green;Scanning... | ^yellow;Waiting for subject...",
+          "display_tr": "^green;Taranıyor... | ^yellow;Numune bekleniyor...",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/generic/timeobelisk/obeliskscan.lua",
+      "source_blob_sha": "a9d768cad4e9003f673a739e62f09d19dbbcf318",
+      "replacements": [
+        {
+          "old": "\t\"^green;SENTIENT LIFEFORM DETECTED. RELEASING TIME CAPSULE.^reset;\",",
+          "new": "\t\"^green;BİLİNÇLİ BİR CANLI ALGILANDI. ZAMAN KAPSÜLÜ SERBEST BIRAKILIYOR.^reset;\",",
+          "display_en": "^green;SENTIENT LIFEFORM DETECTED. RELEASING TIME CAPSULE.^reset;",
+          "display_tr": "^green;BİLİNÇLİ BİR CANLI ALGILANDI. ZAMAN KAPSÜLÜ SERBEST BIRAKILIYOR.^reset;",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\"^green;ID POSITIVE: NEW SPECIES RECOGNIZED. RELEASING TIME CAPSULE.^reset;\",",
+          "new": "\t\"^green;KİMLİK DOĞRULANDI. YENİ BİR TÜR TANIMLANDI. ZAMAN KAPSÜLÜ SERBEST BIRAKILIYOR.^reset;\",",
+          "display_en": "^green;ID POSITIVE: NEW SPECIES RECOGNIZED. RELEASING TIME CAPSULE.^reset;",
+          "display_tr": "^green;KİMLİK DOĞRULANDI. YENİ BİR TÜR TANIMLANDI. ZAMAN KAPSÜLÜ SERBEST BIRAKILIYOR.^reset;",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\"^green;PROTOCOL 2 ACTIVATED.^reset;\"",
+          "new": "\t\"^green;PROTOKOL 2 ETKİNLEŞTİRİLDİ.^reset;\"",
+          "display_en": "^green;PROTOCOL 2 ACTIVATED.^reset;",
+          "display_tr": "^green;PROTOKOL 2 ETKİNLEŞTİRİLDİ.^reset;",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/isn_unifiedgrowingtray.lua",
+      "source_blob_sha": "0f00915c9201858d312a3cf67e176079e467a177",
+      "replacements": [
+        {
+          "old": "\t\tgrowthString='Growth Rate: ^red;' .. growthrate2 .. \"^reset;\\n\"",
+          "new": "\t\tgrowthString='Büyüme Hızı: ^red;' .. growthrate2 .. \"^reset;\\n\"",
+          "display_en": "Growth Rate: ^red;",
+          "display_tr": "Büyüme Hızı: ^red;",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\tpowerString=powerString..\"Power: ^red;0^reset;/\"..self.requiredPower..\"\\n\"",
+          "new": "\t\tpowerString=powerString..\"Güç: ^red;0^reset;/\"..self.requiredPower..\"\\n\"",
+          "display_en": "Power: ^red;0^reset;/",
+          "display_tr": "Güç: ^red;0^reset;/",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\tgrowthString='Growth Rate: ^green;' .. growthrate .. \"^reset;\\n\"",
+          "new": "\t\tgrowthString='Büyüme Hızı: ^green;' .. growthrate .. \"^reset;\\n\"",
+          "display_en": "Growth Rate: ^green;",
+          "display_tr": "Büyüme Hızı: ^green;",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\tpowerString=powerString..\"Power: 0/\"..self.requiredPower..\"\\n\"",
+          "new": "\t\t\tpowerString=powerString..\"Güç: 0/\"..self.requiredPower..\"\\n\"",
+          "display_en": "Power: 0/",
+          "display_tr": "Güç: 0/",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\t\tpowerString=powerString..\"Power: ^green;\"..self.requiredPower..\"^reset;/\"..self.requiredPower..\"\\n\"",
+          "new": "\t\t\tpowerString=powerString..\"Güç: ^green;\"..self.requiredPower..\"^reset;/\"..self.requiredPower..\"\\n\"",
+          "display_en": "Power: ^green;",
+          "display_tr": "Güç: ^green;",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\tgrowthString='Growth Rate: ^green;' .. growthrate2 .. \"^reset;\\n\"",
+          "new": "\t\tgrowthString='Büyüme Hızı: ^green;' .. growthrate2 .. \"^reset;\\n\"",
+          "display_en": "Growth Rate: ^green;",
+          "display_tr": "Büyüme Hızı: ^green;",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\tseedString='Seeds Used: ' .. seedUseWith .. seedString .. \"\\n\"",
+          "new": "\tseedString='Tohum Tüketimi: ' .. seedUseWith .. seedString .. \"\\n\"",
+          "display_en": "Seeds Used: ",
+          "display_tr": "Tohum Tüketimi: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\tlocal yieldString='Yield Count: ' .. yieldWith .. \"\\n\"",
+          "new": "\tlocal yieldString='Ürün Sayısı: ' .. yieldWith .. \"\\n\"",
+          "display_en": "Yield Count: ",
+          "display_tr": "Ürün Sayısı: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\tlocal waterUseString='Water Use: ' .. waterUseWith .. \"\\n\"",
+          "new": "\tlocal waterUseString='Su Tüketimi: ' .. waterUseWith .. \"\\n\"",
+          "display_en": "Water Use: ",
+          "display_tr": "Su Tüketimi: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\tlocal waterValueString='Water Value: '",
+          "new": "\tlocal waterValueString='Su Değeri: '",
+          "display_en": "Water Value: ",
+          "display_tr": "Su Değeri: ",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "seedString=seedString..\"Stage ^yellow;\"..storage.currentStage..\"^reset; ^green;\"..math.floor(storage.growth)..\"^reset; / ^green;\"..storage.stage[storage.currentStage].val..\"^reset;\\n\"",
+          "new": "seedString=seedString..\"Aşama ^yellow;\"..storage.currentStage..\"^reset; ^green;\"..math.floor(storage.growth)..\"^reset; / ^green;\"..storage.stage[storage.currentStage].val..\"^reset;\\n\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Stage ^yellow;",
+          "display_tr": "Aşama ^yellow;"
+        }
+      ]
+    },
+    {
+      "asset": "objects/power/isn_battery.lua",
+      "source_blob_sha": "91749c9b0306dbd38eadd9bcc1ea36218427781e",
+      "replacements": [
+        {
+          "old": "\tstr=str..((onDeath and \" ^red;Scan for Info^reset;\") or \"\\n^red;Battery Logic outputs:\\nLeft^reset;: Has Power, ^red;Right^reset;: Is Full\")",
+          "new": "\tstr=str..((onDeath and \" ^red;Bilgi için tara^reset;\") or \"\\n^red;Pil mantık çıkışları:\\nSol^reset;: Enerji var, ^red;Sağ^reset;: Dolu\")",
+          "display_en": " ^red;Scan for Info^reset; | \n^red;Battery Logic outputs:\nLeft^reset;: Has Power, ^red;Right^reset;: Is Full",
+          "display_tr": " ^red;Bilgi için tara^reset; | \n^red;Pil mantık çıkışları:\nSol^reset;: Enerji var, ^red;Sağ^reset;: Dolu",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ]
+        },
+        {
+          "old": "\tstr = str .. (desc ~= '' and \"\\n\" or '') .. \"Power Stored: ^yellow;\"..util.round(power.getStoredEnergy(),1)..\"^reset;/^green;\"..util.round(power.getMaxEnergy(),1)..\"^reset;J (^yellow;\" .. charge .. '^reset;%)'",
+          "new": "\tstr = str .. (desc ~= '' and \"\\n\" or '') .. \"Depolanan Enerji: ^yellow;\"..util.round(power.getStoredEnergy(),1)..\"^reset;/^green;\"..util.round(power.getMaxEnergy(),1)..\"^reset;J (^yellow;\" .. charge .. '^reset;%)'",
+          "display_en": "Power Stored: ^yellow;",
+          "display_tr": "Depolanan Enerji: ^yellow;",
+          "expected_count": 1,
+          "text_literals": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "objects/ship/fu_crewdeed/fu_crewdeed.lua",
+      "source_blob_sha": "ad89e82ca1a11a0a3430c16a7cd6fbc4061c0bc4",
+      "replacements": [
+        {
+          "old": "\tself.notOwnShipMessage = self.notOwnShipMessage or \"Only the owner of the ship can manage crew rooms\"",
+          "new": "\tself.notOwnShipMessage = self.notOwnShipMessage or \"Mürettebat odalarını yalnızca geminin sahibi yönetebilir.\"",
+          "display_en": "Only the owner of the ship can manage crew rooms",
+          "display_tr": "Mürettebat odalarını yalnızca geminin sahibi yönetebilir.",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "grumbleDisplay = \"Issues:\"",
+          "new": "grumbleDisplay = \"Sorunlar:\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Issues:",
+          "display_tr": "Sorunlar:"
+        }
+      ]
+    },
+    {
+      "asset": "zb/newSail/fr_toggleFunction.lua",
+      "source_blob_sha": "3de0ce5bc0f52f770da72aebea67038edf833936",
+      "replacements": [
+        {
+          "old": "\t\ttext = \"^cyan;Disabled FR species-specific effects.^reset;\\n\\nYou have ^yellow;no inherent bonuses or penalties^reset;, including dietary.\"",
+          "new": "\t\ttext = \"^cyan;FR ırk etkileri kapatıldı.^reset;\\n\\nBeslenme dâhil, ırkından gelen ^yellow;hiçbir bonus veya ceza yok^reset;.\"",
+          "display_en": "^cyan;Disabled FR species-specific effects.^reset;\n\nYou have ^yellow;no inherent bonuses or penalties^reset;, including dietary.",
+          "display_tr": "^cyan;FR ırk etkileri kapatıldı.^reset;\n\nBeslenme dâhil, ırkından gelen ^yellow;hiçbir bonus veya ceza yok^reset;.",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        },
+        {
+          "old": "\t\ttext = \"^cyan;Restored FR species-specific effects.^reset;\\n\\nYour biological traits give you many ^green;strengths^reset;, but also inherent ^red;weaknesses^reset;.\"",
+          "new": "\t\ttext = \"^cyan;FR ırk etkileri yeniden açıldı.^reset;\\n\\nBiyolojik özelliklerin sana pek çok ^green;üstünlük^reset; sağlıyor ama beraberinde doğuştan gelen ^red;zayıflıklar^reset; da getiriyor.\"",
+          "display_en": "^cyan;Restored FR species-specific effects.^reset;\n\nYour biological traits give you many ^green;strengths^reset;, but also inherent ^red;weaknesses^reset;.",
+          "display_tr": "^cyan;FR ırk etkileri yeniden açıldı.^reset;\n\nBiyolojik özelliklerin sana pek çok ^green;üstünlük^reset; sağlıyor ama beraberinde doğuştan gelen ^red;zayıflıklar^reset; da getiriyor.",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "zb/newSail/zb_customFunctions.lua",
+      "source_blob_sha": "b9ba65b644b14830f7f95d71c77fdcbea4336347",
+      "replacements": [
+        {
+          "old": "\tlocal text = \"Welcome the new SAIL window! In addition to the new look, this rework provides the following features:\\n\\n > Ability to view non-vanilla currencies (which cannot be displayed in the inventory because of hardcoded limitations)\\n\\n > Missions are split into main and secondary tabs, and replays are labeled as such\\n\\n > Custom functions can be added easily and called through a button in the 'Misc.' menu (See instructions on Ztarbound's mod page)\\n\\n > Full compatibility with Scripted SAIL.\\n\\n Be advised: should some of your crew or missions not be displayed, you can always fall back to the vanilla SAIL through via a function inside the 'MISC.' button.\"",
+          "new": "\tlocal text = \"Yeni SAIL ekranına hoş geldin! Yenilenen görünümle birlikte şu özellikler de eklendi:\\n\\n > Artık modların eklediği para birimlerini görebilirsin. Oyun bu birimlerin envanterde gösterilmesine izin vermiyor.\\n\\n > Ana görevler ve yan görevler ayrı sekmelerde. Tekrar oynanabilen görevler ayrıca işaretli.\\n\\n > Özel işlevler ekleyip bunları DİĞER menüsündeki bir düğmeyle çalıştırabilirsin. Ayrıntılar Ztarbound'un mod sayfasında.\\n\\n > Scripted SAIL ile tam uyumlu.\\n\\n Bazı mürettebat üyeleri veya görevler görünmüyorsa DİĞER menüsünden oyunun özgün SAIL ekranına dönebilirsin.\"",
+          "display_en": "Welcome the new SAIL window! In addition to the new look, this rework provides the following features:\n\n > Ability to view non-vanilla currencies (which cannot be displayed in the inventory because of hardcoded limitations)\n\n > Missions are split into main and secondary tabs, and replays are labeled as such\n\n > Custom functions can be added easily and called through a button in the 'Misc.' menu (See instructions on Ztarbound's mod page)\n\n > Full compatibility with Scripted SAIL.\n\n Be advised: should some of your crew or missions not be displayed, you can always fall back to the vanilla SAIL through via a function inside the 'MISC.' button.",
+          "display_tr": "Yeni SAIL ekranına hoş geldin! Yenilenen görünümle birlikte şu özellikler de eklendi:\n\n > Artık modların eklediği para birimlerini görebilirsin. Oyun bu birimlerin envanterde gösterilmesine izin vermiyor.\n\n > Ana görevler ve yan görevler ayrı sekmelerde. Tekrar oynanabilen görevler ayrıca işaretli.\n\n > Özel işlevler ekleyip bunları DİĞER menüsündeki bir düğmeyle çalıştırabilirsin. Ayrıntılar Ztarbound'un mod sayfasında.\n\n > Scripted SAIL ile tam uyumlu.\n\n Bazı mürettebat üyeleri veya görevler görünmüyorsa DİĞER menüsünden oyunun özgün SAIL ekranına dönebilirsin.",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "bees/beeExaminerITNShell.lua",
+      "source_blob_sha": "6d74526d23821b4f56326bb89e8ed79900c6b7ff",
+      "replacements": [
+        {
+          "old": "object.setConfigParameter('description',desc..\"\\n^red;Highest Output^reset;: Production Status\")",
+          "new": "object.setConfigParameter('description',desc..\"\\n^red;En üst çıkış^reset;: Üretim durumu\")",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "\n^red;Highest Output^reset;: Production Status",
+          "display_tr": "\n^red;En üst çıkış^reset;: Üretim durumu"
+        },
+        {
+          "old": "local desc=\"^blue;Input: ^white;item network^reset;\\n^red;Output: ^white;item network^reset;\"",
+          "new": "local desc=\"^blue;Giriş: ^white;Eşya ağı^reset;\\n^red;Çıkış: ^white;Eşya ağı^reset;\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "^blue;Input: ^white;item network^reset;\n^red;Output: ^white;item network^reset;",
+          "display_tr": "^blue;Giriş: ^white;Eşya ağı^reset;\n^red;Çıkış: ^white;Eşya ağı^reset;"
+        },
+        {
+          "old": "desc=desc..\"\\n^red;Lower output: ^white;item network^reset;\\n^red;Upper outputs: ^white;Item Input/Output Fill^reset;\"",
+          "new": "desc=desc..\"\\n^red;Alt çıkış: ^white;Eşya ağı^reset;\\n^red;Üst çıkışlar: ^white;Giriş/çıkış doluluğu^reset;\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "\n^red;Lower output: ^white;item network^reset;\n^red;Upper outputs: ^white;Item Input/Output Fill^reset;",
+          "display_tr": "\n^red;Alt çıkış: ^white;Eşya ağı^reset;\n^red;Üst çıkışlar: ^white;Giriş/çıkış doluluğu^reset;"
+        }
+      ]
+    },
+    {
+      "asset": "objects/crafting/servitorloader/servitorloader.lua",
+      "source_blob_sha": "158cce6c151f6a126083cde563bdc80b9a25693c",
+      "replacements": [
+        {
+          "old": "local name=data.shortdescription or \"Broken Bot\"",
+          "new": "local name=data.shortdescription or \"Bozuk Robot\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Broken Bot",
+          "display_tr": "Bozuk Robot"
+        },
+        {
+          "old": "local desc=data.description or \"Yup, you broke it.\"",
+          "new": "local desc=data.description or \"Eh, bozdun işte.\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Yup, you broke it.",
+          "display_tr": "Eh, bozdun işte."
+        }
+      ]
+    },
+    {
+      "asset": "objects/minibiome/elder/cultaltar/cultaltar.lua",
+      "source_blob_sha": "5b5466cf7328d5cf812c430ab9d7e94866867c89",
+      "replacements": [
+        {
+          "old": "local tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Cultists: ^\"",
+          "new": "local tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Tarikatçılar: ^\"",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ],
+          "display_en": "^white;Range:^gray;  | \n^white;Cultists: ^",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Tarikatçılar: ^"
+        },
+        {
+          "old": "tooltipString=tooltipString..\";\"..tenantNumber..\" ^white;(Yield Multiplier: ^\"",
+          "new": "tooltipString=tooltipString..\";\"..tenantNumber..\" ^white;(Verim Çarpanı: ^\"",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": " ^white;(Yield Multiplier: ^",
+          "display_tr": " ^white;(Verim Çarpanı: ^"
+        },
+        {
+          "old": "tooltipString=tooltipString..\";\"..tenantModRounded..\"^white;)\\nAdditional Altars:^\"",
+          "new": "tooltipString=tooltipString..\";\"..tenantModRounded..\"^white;)\\nEk Sunaklar:^\"",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "^white;)\nAdditional Altars:^",
+          "display_tr": "^white;)\nEk Sunaklar:^"
+        },
+        {
+          "old": "tooltipString=tooltipString..\"; \"..wellCount..\"\\n^white;Happiness Factor:^\"",
+          "new": "tooltipString=tooltipString..\"; \"..wellCount..\"\\n^white;Mutluluk Katsayısı:^\"",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "\n^white;Happiness Factor:^",
+          "display_tr": "\n^white;Mutluluk Katsayısı:^"
+        }
+      ]
+    },
+    {
+      "asset": "objects/minibiome/lush/poptopcavern.lua",
+      "source_blob_sha": "f7537a1d7ced8bf5c9dcf79aefb0e9400ccc5222",
+      "replacements": [
+        {
+          "old": "name = \"Departure Radar\",",
+          "new": "name = \"Dönüş Radarı\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Departure Radar",
+          "display_tr": "Dönüş Radarı"
+        },
+        {
+          "old": "planetName = \"Beam back...hopefully!\",",
+          "new": "planetName = \"Geri ışınlan... şansın varsa!\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Beam back...hopefully!",
+          "display_tr": "Geri ışınlan... şansın varsa!"
+        },
+        {
+          "old": "name = \"^cyan;Dark Cavern^reset; (^orange;1^reset;)\",",
+          "new": "name = \"^cyan;Karanlık Mağara^reset; (^orange;1^reset;)\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "^cyan;Dark Cavern^reset; (^orange;1^reset;)",
+          "display_tr": "^cyan;Karanlık Mağara^reset; (^orange;1^reset;)"
+        },
+        {
+          "old": "planetName = \"^green;Detected^reset;: Energy Source\",",
+          "new": "planetName = \"^green;Algılandı^reset;: Enerji Kaynağı\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "^green;Detected^reset;: Energy Source",
+          "display_tr": "^green;Algılandı^reset;: Enerji Kaynağı"
+        }
+      ]
+    },
+    {
+      "asset": "objects/pilch_shieldadminconsole/pilch_shieldadminconsole.lua",
+      "source_blob_sha": "29cf2f0fe7920403dbf816b8cb01dd439073fbfe",
+      "replacements": [
+        {
+          "old": "setStatus(\"Found \" .. tostring(count) .. \" fields on this world\", \"green\")",
+          "new": "setStatus(\"Bu dünyada \" .. tostring(count) .. \" alan bulundu.\", \"green\")",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ],
+          "display_en": "Found  |  fields on this world",
+          "display_tr": "Bu dünyada  |  alan bulundu."
+        },
+        {
+          "old": "setStatus(\"Purged \" .. tostring(purged) .. \" fields on this world\", \"red\")",
+          "new": "setStatus(\"Bu dünyada \" .. tostring(purged) .. \" alan temizlendi.\", \"red\")",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ],
+          "display_en": "Purged  |  fields on this world",
+          "display_tr": "Bu dünyada  |  alan temizlendi."
+        }
+      ]
+    },
+    {
+      "asset": "objects/pilch_shieldgenerator/pilch_shieldgeneratorasteroid.lua",
+      "source_blob_sha": "07d8233c19fbce1de9122ae10c334cd4eb57d139",
+      "replacements": [
+        {
+          "old": "setStatus(\"Error: No Suitable DungeonID\", \"red\")",
+          "new": "setStatus(\"Hata: Uygun zindan kimliği yok\", \"red\")",
+          "expected_count": 2,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Error: No Suitable DungeonID",
+          "display_tr": "Hata: Uygun zindan kimliği yok"
+        },
+        {
+          "old": "setStatus(\"Error: Failed to load field region\", \"red\")",
+          "new": "setStatus(\"Hata: Alan bölgesi yüklenemedi\", \"red\")",
+          "expected_count": 2,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Error: Failed to load field region",
+          "display_tr": "Hata: Alan bölgesi yüklenemedi"
+        },
+        {
+          "old": "setStatus(\"Error: Overlapping Fields\", \"red\")",
+          "new": "setStatus(\"Hata: Alanlar çakışıyor\", \"red\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Error: Overlapping Fields",
+          "display_tr": "Hata: Alanlar çakışıyor"
+        },
+        {
+          "old": "setStatus(\"Field Active\", \"green\")",
+          "new": "setStatus(\"Alan etkin\", \"green\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Field Active",
+          "display_tr": "Alan etkin"
+        },
+        {
+          "old": "setStatus(\"Field Inactive\", \"red\")",
+          "new": "setStatus(\"Alan devre dışı\", \"red\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Field Inactive",
+          "display_tr": "Alan devre dışı"
+        }
+      ]
+    },
+    {
+      "asset": "objects/portals/extrateleportradar/extrateleportradar.lua",
+      "source_blob_sha": "ec46494313b71adf396094890c88848bc5bbf67a",
+      "replacements": [
+        {
+          "old": "name = \"Departure Radar\",",
+          "new": "name = \"Dönüş Radarı\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Departure Radar",
+          "display_tr": "Dönüş Radarı"
+        },
+        {
+          "old": "planetName = \"Beam back...hopefully!\",",
+          "new": "planetName = \"Geri ışınlan... şansın varsa!\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Beam back...hopefully!",
+          "display_tr": "Geri ışınlan... şansın varsa!"
+        },
+        {
+          "old": "planetName = \"Unknown Destination\",",
+          "new": "planetName = \"Bilinmeyen Hedef\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Unknown Destination",
+          "display_tr": "Bilinmeyen Hedef"
+        }
+      ]
+    },
+    {
+      "asset": "objects/power/fu_liquidcondenser/isn_resource_generator.lua",
+      "source_blob_sha": "f12b457f71069375590b3d0143870f05f084d5ca",
+      "replacements": [
+        {
+          "old": "local baseMessage=\"^blue;Input^reset;1^blue;:^reset; On/Off Switch\\n^blue;Input^reset;2^blue;:^reset; Power\"",
+          "new": "local baseMessage=\"^blue;Giriş ^reset;1^blue;:^reset; Aç/Kapat\\n^blue;Giriş ^reset;2^blue;:^reset; Güç\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "^blue;Input^reset;1^blue;:^reset; On/Off Switch\n^blue;Input^reset;2^blue;:^reset; Power",
+          "display_tr": "^blue;Giriş ^reset;1^blue;:^reset; Aç/Kapat\n^blue;Giriş ^reset;2^blue;:^reset; Güç"
+        },
+        {
+          "old": "info=\"Atmosphere: \"..color..\"Unusable.^reset;\"",
+          "new": "info=\"Atmosfer: \"..color..\"Kullanılamaz.^reset;\"",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ],
+          "display_en": "Atmosphere:  | Unusable.^reset;",
+          "display_tr": "Atmosfer:  | Kullanılamaz.^reset;"
+        },
+        {
+          "old": "info=\"Atmosphere: \"..color..info.shortdescription..\"^reset;\"",
+          "new": "info=\"Atmosfer: \"..color..info.shortdescription..\"^reset;\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Atmosphere: ",
+          "display_tr": "Atmosfer: "
+        },
+        {
+          "old": "info=\"Atmosphere: \"..color..info.name..\"^reset;\"",
+          "new": "info=\"Atmosfer: \"..color..info.name..\"^reset;\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Atmosphere: ",
+          "display_tr": "Atmosfer: "
+        },
+        {
+          "old": "object.setConfigParameter('description',baseMessage..\"\\n\"..info..\"\\n^red;Range:^gray; \"..wellRange..\"\\n^red;Wells in range:^gray; \"..((wellsDrawing or 0)-1)..\"^reset;\")",
+          "new": "object.setConfigParameter('description',baseMessage..\"\\n\"..info..\"\\n^red;Menzil:^gray; \"..wellRange..\"\\n^red;Menzildeki kuyular:^gray; \"..((wellsDrawing or 0)-1)..\"^reset;\")",
+          "expected_count": 1,
+          "text_literals": [
+            2,
+            3
+          ],
+          "display_en": "\n^red;Range:^gray;  | \n^red;Wells in range:^gray; ",
+          "display_tr": "\n^red;Menzil:^gray;  | \n^red;Menzildeki kuyular:^gray; "
+        }
+      ]
+    },
+    {
+      "asset": "objects/power/isn_atmoscondenser/isn_resource_generator.lua",
+      "source_blob_sha": "46a61d140da0c98cfca260be011bd516e529cbb0",
+      "replacements": [
+        {
+          "old": "buffer2=\"^blue;Outputs:^reset;\\n\"..buffer..\"\\n\"",
+          "new": "buffer2=\"^blue;Ürünler:^reset;\\n\"..buffer..\"\\n\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "^blue;Outputs:^reset;\n",
+          "display_tr": "^blue;Ürünler:^reset;\n"
+        },
+        {
+          "old": "object.setConfigParameter('description',buffer2..\"^red;Well Range:^gray; \"..wellRange..\"\\n^red;Wells in range:^gray; \"..((wellsDrawing or 0)-1)..\"^reset;\")",
+          "new": "object.setConfigParameter('description',buffer2..\"^red;Kuyu Menzili:^gray; \"..wellRange..\"\\n^red;Menzildeki kuyular:^gray; \"..((wellsDrawing or 0)-1)..\"^reset;\")",
+          "expected_count": 1,
+          "text_literals": [
+            1,
+            2
+          ],
+          "display_en": "^red;Well Range:^gray;  | \n^red;Wells in range:^gray; ",
+          "display_tr": "^red;Kuyu Menzili:^gray;  | \n^red;Menzildeki kuyular:^gray; "
+        }
+      ]
+    },
+    {
+      "asset": "objects/scanInteractableExample/scaninteractionexample.lua",
+      "source_blob_sha": "f9de8e30c5b547085e6af34b58b04dd85640d6b5",
+      "replacements": [
+        {
+          "old": "\"Oh yeah baby one more time\",",
+          "new": "\"Ah, evet bebeğim, bir kez daha!\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Oh yeah baby one more time",
+          "display_tr": "Ah, evet bebeğim, bir kez daha!"
+        },
+        {
+          "old": "\"Hhhng, oh yeah thats the spot\",",
+          "new": "\"Hımm, evet, tam orası!\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Hhhng, oh yeah thats the spot",
+          "display_tr": "Hımm, evet, tam orası!"
+        },
+        {
+          "old": "\"Again, AGAIN!\",",
+          "new": "\"Bir daha, BİR DAHA!\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Again, AGAIN!",
+          "display_tr": "Bir daha, BİR DAHA!"
+        },
+        {
+          "old": "\"Scan me like one of your travel suit cases\",",
+          "new": "\"Beni de valizlerinden biri gibi tara.\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Scan me like one of your travel suit cases",
+          "display_tr": "Beni de valizlerinden biri gibi tara."
+        },
+        {
+          "old": "\"Scan every inch of me baby\",",
+          "new": "\"Her yerimi tara bebeğim.\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Scan every inch of me baby",
+          "display_tr": "Her yerimi tara bebeğim."
+        },
+        {
+          "old": "\"Oh yeah thats so hot\",",
+          "new": "\"Ah, evet, çok ateşli!\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Oh yeah thats so hot",
+          "display_tr": "Ah, evet, çok ateşli!"
+        },
+        {
+          "old": "\"Like what you're seeing? ;)\",",
+          "new": "\"Gördüklerin hoşuna gitti mi? ;)\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Like what you're seeing? ;)",
+          "display_tr": "Gördüklerin hoşuna gitti mi? ;)"
+        },
+        {
+          "old": "\"Can I scan whats under your clothing? ;)\",",
+          "new": "\"Kıyafetlerinin altını da tarayabilir miyim? ;)\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Can I scan whats under your clothing? ;)",
+          "display_tr": "Kıyafetlerinin altını da tarayabilir miyim? ;)"
+        },
+        {
+          "old": "\"Don't just scan me, TAKE ME! TAKE ME NOW!\"",
+          "new": "\"Taramakla kalma, AL BENİ! HEMEN AL!\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Don't just scan me, TAKE ME! TAKE ME NOW!",
+          "display_tr": "Taramakla kalma, AL BENİ! HEMEN AL!"
+        }
+      ]
+    },
+    {
+      "asset": "objects/ship/fu_byospethouse/fu_byospethouse.lua",
+      "source_blob_sha": "efc75e610ba80c9b396d5968e7b9d697dfab5068",
+      "replacements": [
+        {
+          "old": "object.setConfigParameter(\"shortdescription\", \"Pet House\")",
+          "new": "object.setConfigParameter(\"shortdescription\", \"Evcil Hayvan Yuvası\")",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "Pet House",
+          "display_tr": "Evcil Hayvan Yuvası"
+        }
+      ]
+    },
+    {
+      "asset": "scripts/colonycorefu.lua",
+      "source_blob_sha": "c3c6e7065838db04b63f2a5e0b0e13de080e3818",
+      "replacements": [
+        {
+          "old": "local tooltipString=\"^white;Range:^gray; \"..wellRange..\"\\n^white;Tenants: \"",
+          "new": "local tooltipString=\"^white;Menzil:^gray; \"..wellRange..\"\\n^white;Kiracılar: \"",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ],
+          "display_en": "^white;Range:^gray;  | \n^white;Tenants: ",
+          "display_tr": "^white;Menzil:^gray;  | \n^white;Kiracılar: "
+        },
+        {
+          "old": "tooltipString=tooltipString..wellsDrawing..\"\\n^white;Total Happiness: \"",
+          "new": "tooltipString=tooltipString..wellsDrawing..\"\\n^white;Toplam Mutluluk: \"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "\n^white;Total Happiness: ",
+          "display_tr": "\n^white;Toplam Mutluluk: "
+        }
+      ]
+    },
+    {
+      "asset": "scripts/companions/capturable.lua",
+      "source_blob_sha": "55a831ed742dec379f1c2902b4c51b2cdb19bba7",
+      "replacements": [
+        {
+          "old": "petName = monster.uniqueParameters().shortdescription or world.entityName(entity.id()) or \"Pet\"",
+          "new": "petName = monster.uniqueParameters().shortdescription or world.entityName(entity.id()) or \"Evcil Hayvan\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Pet",
+          "display_tr": "Evcil Hayvan"
+        },
+        {
+          "old": "if petName==\"\" then petName=\"Pet\" end",
+          "new": "if petName==\"\" then petName=\"Evcil Hayvan\" end",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "Pet",
+          "display_tr": "Evcil Hayvan"
+        }
+      ]
+    },
+    {
+      "asset": "scripts/effectUtil.lua",
+      "source_blob_sha": "867c494f0f781313da2f49bdc19bb3a86b29b3bb",
+      "replacements": [
+        {
+          "old": "text =\ttext or \"default Text\",",
+          "new": "text =\ttext or \"Varsayılan metin\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "default Text",
+          "display_tr": "Varsayılan metin"
+        }
+      ]
+    },
+    {
+      "asset": "scripts/fu_crewoverflow.lua",
+      "source_blob_sha": "79f0ced9f175f642e137146c52ecaa481dbf018c",
+      "replacements": [
+        {
+          "old": "player.interact(\"ShowPopup\", {message = \"Room is valid. Increasing max crew\"}, args.objectId)",
+          "new": "player.interact(\"ShowPopup\", {message = \"Oda uygun. Mürettebat kapasitesi artıyor.\"}, args.objectId)",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "Room is valid. Increasing max crew",
+          "display_tr": "Oda uygun. Mürettebat kapasitesi artıyor."
+        }
+      ]
+    },
+    {
+      "asset": "scripts/fupesttrap.lua",
+      "source_blob_sha": "127a8485b7b82f936984622710b94e731914419e",
+      "replacements": [
+        {
+          "old": "object.setConfigParameter('description',\"^red;Range:^gray; \"..(self.range or 8)..\"\\n^red;Similar traps in range:^gray; \"..((wellsDrawing or 0)-1)..\"^reset;\")",
+          "new": "object.setConfigParameter('description',\"^red;Menzil:^gray; \"..(self.range or 8)..\"\\n^red;Menzildeki benzer tuzaklar:^gray; \"..((wellsDrawing or 0)-1)..\"^reset;\")",
+          "expected_count": 1,
+          "text_literals": [
+            1,
+            2
+          ],
+          "display_en": "^red;Range:^gray;  | \n^red;Similar traps in range:^gray; ",
+          "display_tr": "^red;Menzil:^gray;  | \n^red;Menzildeki benzer tuzaklar:^gray; "
+        }
+      ]
+    },
+    {
+      "asset": "scripts/fuwell.lua",
+      "source_blob_sha": "4a05e4179c2fd51ddfa2be7cdc2194e6fcd3e7b5",
+      "replacements": [
+        {
+          "old": "object.setConfigParameter('description',\"^red;Range:^gray; \"..wellRange..\"\\n^red;Wells in range:^gray; \"..((wellsDrawing or 0)-1)..\"^reset;\")",
+          "new": "object.setConfigParameter('description',\"^red;Menzil:^gray; \"..wellRange..\"\\n^red;Menzildeki kuyular:^gray; \"..((wellsDrawing or 0)-1)..\"^reset;\")",
+          "expected_count": 1,
+          "text_literals": [
+            1,
+            2
+          ],
+          "display_en": "^red;Range:^gray;  | \n^red;Wells in range:^gray; ",
+          "display_tr": "^red;Menzil:^gray;  | \n^red;Menzildeki kuyular:^gray; "
+        }
+      ]
+    },
+    {
+      "asset": "scripts/pandorasbox/objects/pandorasboxkeepcontent.lua",
+      "source_blob_sha": "925cb78b19722d6dc3f6344fc8dee7297ff7e5a0",
+      "replacements": [
+        {
+          "old": "description = (objectType == \"mannequin\") and description or \"^green;^reset; \" .. usedSlots .. \" / \" .. world.containerSize(entity.id()) .. \" slots used\"",
+          "new": "description = (objectType == \"mannequin\") and description or \"^green;^reset; \" .. usedSlots .. \" / \" .. world.containerSize(entity.id()) .. \" yuva dolu\"",
+          "expected_count": 1,
+          "text_literals": [
+            3
+          ],
+          "display_en": " slots used",
+          "display_tr": " yuva dolu"
+        }
+      ]
+    },
+    {
+      "asset": "monsters/dungeon/starspawns/starspawn/monster.lua",
+      "source_blob_sha": "8d14d1da80f51748a9c105c02a868ea13ef0b284",
+      "replacements": [
+        {
+          "old": "monster.setName(\"Star-Spawn Zealot\")",
+          "new": "monster.setName(\"Yıldız Yavrusu Fanatiği\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Star-Spawn Zealot",
+          "display_tr": "Yıldız Yavrusu Fanatiği"
+        }
+      ]
+    },
+    {
+      "asset": "monsters/dungeon/starspawns/starspawn2/monster.lua",
+      "source_blob_sha": "658417970614e75a31590635a885fc44f6a6a5da",
+      "replacements": [
+        {
+          "old": "monster.setName(\"Star-Spawn Acolyte\")",
+          "new": "monster.setName(\"Yıldız Yavrusu Müridi\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Star-Spawn Acolyte",
+          "display_tr": "Yıldız Yavrusu Müridi"
+        }
+      ]
+    },
+    {
+      "asset": "monsters/fish/atropusfish/monster.lua",
+      "source_blob_sha": "0df09684b9cd1f9a66d96c1b75d2bb01f60410be",
+      "replacements": [
+        {
+          "old": "monster.setName(\"Deep Seer\")",
+          "new": "monster.setName(\"Derinlik Kâhini\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Deep Seer",
+          "display_tr": "Derinlik Kâhini"
+        }
+      ]
+    },
+    {
+      "asset": "monsters/flyers/bighairyfrank/monster.lua",
+      "source_blob_sha": "736a36714327fa00d15d327733d0d9e2eef7220e",
+      "replacements": [
+        {
+          "old": "monster.setName(\"Giant Nope\")",
+          "new": "monster.setName(\"Dev Örümcek\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Giant Nope",
+          "display_tr": "Dev Örümcek"
+        }
+      ]
+    },
+    {
+      "asset": "monsters/generated/ground/hugebiped/monster.lua",
+      "source_blob_sha": "2ae84e6c9f885059bb44c27d0091edf90a1ce93c",
+      "replacements": [
+        {
+          "old": "monster.setName(\"Mega-Fauna\")",
+          "new": "monster.setName(\"Mega Fauna\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Mega-Fauna",
+          "display_tr": "Mega Fauna"
+        }
+      ]
+    },
+    {
+      "asset": "monsters/monstersegmentmega.lua",
+      "source_blob_sha": "8be60abeb9d5b0ca91ba9bd5c1e3d8cca09bc8e0",
+      "replacements": [
+        {
+          "old": "monster.setName(\"Doomwyrm\")",
+          "new": "monster.setName(\"Kıyamet Solucanı\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Doomwyrm",
+          "display_tr": "Kıyamet Solucanı"
+        }
+      ]
+    },
+    {
+      "asset": "monsters/space/fuheavydrone/fuheavydrone.lua",
+      "source_blob_sha": "137fc365178e29066b4d09c25d3ae42f05df897b",
+      "replacements": [
+        {
+          "old": "monster.setName(\"Heavy War Drone\")",
+          "new": "monster.setName(\"Ağır Savaş Dronu\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Heavy War Drone",
+          "display_tr": "Ağır Savaş Dronu"
+        }
+      ]
+    },
+    {
+      "asset": "monsters/walkers/adultpoptop/monster.lua",
+      "source_blob_sha": "4aa61da9e8194c6de31ce2c056372dd427f67f84",
+      "replacements": [
+        {
+          "old": "monster.setName(\"Mama Poptop\")",
+          "new": "monster.setName(\"Anne Poptop\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Mama Poptop",
+          "display_tr": "Anne Poptop"
+        }
+      ]
+    },
+    {
+      "asset": "monsters/walkers/adultpoptop/monster3.lua",
+      "source_blob_sha": "c9c39e1ceddedc43b3d9a0bf5e7f738d641a975a",
+      "replacements": [
+        {
+          "old": "monster.setName(\"Megatop\")",
+          "new": "monster.setName(\"Mega Poptop\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Megatop",
+          "display_tr": "Mega Poptop"
+        }
+      ]
+    },
+    {
+      "asset": "monsters/walkers/adultpoptopish/adultpoptopfire/monster.lua",
+      "source_blob_sha": "7b78e55534d91dc4de2d063e103d24a2162bbe40",
+      "replacements": [
+        {
+          "old": "monster.setName(\"Magmatop Alpha\")",
+          "new": "monster.setName(\"Alfa Magmatop\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Magmatop Alpha",
+          "display_tr": "Alfa Magmatop"
+        }
+      ]
+    },
+    {
+      "asset": "monsters/walkers/adultpoptopish/adultpoptopfire/monster2.lua",
+      "source_blob_sha": "0355251c6da0a8ff458bacacf080b83164b98bb8",
+      "replacements": [
+        {
+          "old": "monster.setName(\"Magmatop Omega\")",
+          "new": "monster.setName(\"Omega Magmatop\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Magmatop Omega",
+          "display_tr": "Omega Magmatop"
+        }
+      ]
+    },
+    {
+      "asset": "quests/scripts/items/itemspawn.lua",
+      "source_blob_sha": "57f2e02228fd89c2405efbd590c2912e3606e8d9",
+      "replacements": [
+        {
+          "old": "messageTemp.text=\"Spawning item \"..itemName",
+          "new": "messageTemp.text=\"Eşya oluşturuluyor: \"..itemName",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Spawning item ",
+          "display_tr": "Eşya oluşturuluyor: "
+        }
+      ]
+    },
+    {
+      "asset": "quests/scripts/main.lua",
+      "source_blob_sha": "fb54e548efce5f239c87af5340c00c92b97188c1",
+      "replacements": [
+        {
+          "old": "quest.setFailureText(\"Due to code changes from an exploit fix you need to pick up the quest again. Sorry for the inconvenience. -Kherae\")",
+          "new": "quest.setFailureText(\"Bir oyun açığını giderirken yaptığımız değişiklik nedeniyle görevi yeniden alman gerekiyor. Kusura bakma. -Kherae\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Due to code changes from an exploit fix you need to pick up the quest again. Sorry for the inconvenience. -Kherae",
+          "display_tr": "Bir oyun açığını giderirken yaptığımız değişiklik nedeniyle görevi yeniden alman gerekiyor. Kusura bakma. -Kherae"
+        },
+        {
+          "old": "quest.setFailureText(\"BYOS is not permitted to use ship licenses.\")",
+          "new": "quest.setFailureText(\"BYOS gemilerinde gemi lisansı kullanılamaz.\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "BYOS is not permitted to use ship licenses.",
+          "display_tr": "BYOS gemilerinde gemi lisansı kullanılamaz."
+        }
+      ]
+    },
+    {
+      "asset": "spawners/fubotspawner.lua",
+      "source_blob_sha": "678c1b98b1d1c8ff0f7d981e098328f98120f9c5",
+      "replacements": [
+        {
+          "old": "local name=config.getParameter(\"shortdescription\") or \"Broken Bot\"",
+          "new": "local name=config.getParameter(\"shortdescription\") or \"Bozuk Robot\"",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "Broken Bot",
+          "display_tr": "Bozuk Robot"
+        },
+        {
+          "old": "local desc=config.getParameter(\"description\") or \"Yup, you broke it.\"",
+          "new": "local desc=config.getParameter(\"description\") or \"Eh, bozdun işte.\"",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "Yup, you broke it.",
+          "display_tr": "Eh, bozdun işte."
+        }
+      ]
+    },
+    {
+      "asset": "spawners/fuminionspawner.lua",
+      "source_blob_sha": "e8ccc06b7b74e041198ec24531d71aa1ee4d2d44",
+      "replacements": [
+        {
+          "old": "local name=config.getParameter(\"shortdescription\") or \"Broken Bot\"",
+          "new": "local name=config.getParameter(\"shortdescription\") or \"Bozuk Robot\"",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "Broken Bot",
+          "display_tr": "Bozuk Robot"
+        },
+        {
+          "old": "local desc=config.getParameter(\"description\") or \"Yup, you broke it.\"",
+          "new": "local desc=config.getParameter(\"description\") or \"Eh, bozdun işte.\"",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "Yup, you broke it.",
+          "display_tr": "Eh, bozdun işte."
+        }
+      ]
+    },
+    {
+      "asset": "items/active/unsorted/kheAA/pointsensor/pointsensor.lua",
+      "source_blob_sha": "86cd21a7e1f02991b1bd7f74adab4fb827a061f0",
+      "replacements": [
+        {
+          "old": "local message=\"^cyan;Tags^reset;:\\r\\n\"",
+          "new": "local message=\"^cyan;Etiketler^reset;:\\r\\n\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "^cyan;Tags^reset;:\r\n",
+          "display_tr": "^cyan;Etiketler^reset;:\r\n"
+        },
+        {
+          "old": "message=\"^red;No tags^reset;.\"",
+          "new": "message=\"^red;Etiket yok^reset;.\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "^red;No tags^reset;.",
+          "display_tr": "^red;Etiket yok^reset;."
+        }
+      ]
+    },
+    {
+      "asset": "items/active/weapons/ranged/abilities/reloadammo/reloadammo.lua",
+      "source_blob_sha": "f6100a39b3072e86fbb315ac174b95ec21c8e79d",
+      "replacements": [
+        {
+          "old": "activeItem.setInstanceValue(\"tooltipFields\",{ammoNameLabel = \"empty\",ammoIconImage = \"\"})",
+          "new": "activeItem.setInstanceValue(\"tooltipFields\",{ammoNameLabel = \"Boş\",ammoIconImage = \"\"})",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "empty",
+          "display_tr": "Boş"
+        }
+      ]
+    },
+    {
+      "asset": "items/active/weapons/ranged/gunammo.lua",
+      "source_blob_sha": "3621db4587e32316106df9853abca24745e629ba",
+      "replacements": [
+        {
+          "old": "activeItem.setInstanceValue(\"tooltipFields\",{ammoNameLabel = \"Energy\",ammoIconImage = \"/interface/tooltips/energy.png\"})",
+          "new": "activeItem.setInstanceValue(\"tooltipFields\",{ammoNameLabel = \"Enerji\",ammoIconImage = \"/interface/tooltips/energy.png\"})",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "Energy",
+          "display_tr": "Enerji"
+        },
+        {
+          "old": "extraStorage[\"ammoNameLabel\"] = \"empty\"",
+          "new": "extraStorage[\"ammoNameLabel\"] = \"Boş\"",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "empty",
+          "display_tr": "Boş"
+        }
+      ]
+    },
+    {
+      "asset": "stats/effects/fu_weaponeffects/Skittles/marvinSkittles.lua",
+      "source_blob_sha": "d1b2a9c5f8a6dc5fb32652a259447fe9f50369ee",
+      "replacements": [
+        {
+          "old": "gregese={words={\"@#$@$#@\",\"greeeeg\",\"greg\",\"gregga\",\"gregggggga\",\"gregogreg\",\"pft\",\"rainbow\",\"donkey\",\"ahahaha\"},punct={\" \",\"...\",\"?!\",\"?!?\",\"!!!\",\"!\",\"?\",\"!!\",\"!?\"}}",
+          "new": "gregese={words={\"@#$@$#@\",\"greeeeg\",\"greg\",\"gregga\",\"gregggggga\",\"gregogreg\",\"pft\",\"gökkuşağı\",\"eşek\",\"ahahaha\"},punct={\" \",\"...\",\"?!\",\"?!?\",\"!!!\",\"!\",\"?\",\"!!\",\"!?\"}}",
+          "expected_count": 1,
+          "text_literals": [
+            7,
+            8
+          ],
+          "display_en": "rainbow | donkey",
+          "display_tr": "gökkuşağı | eşek"
+        }
+      ]
+    },
+    {
+      "asset": "fu_metagui/settings/module.lua",
+      "source_blob_sha": "a4f8673b97fed085cccded4627ae91a22ea6c7a3",
+      "replacements": [
+        {
+          "old": "local p = m:page { title = \"UI Themes\", icon = \"themes.png\",",
+          "new": "local p = m:page { title = \"Arayüz Temaları\", icon = \"themes.png\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "UI Themes",
+          "display_tr": "Arayüz Temaları"
+        },
+        {
+          "old": "name = \"Default (%s)\",",
+          "new": "name = \"Varsayılan (%s)\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Default (%s)",
+          "display_tr": "Varsayılan (%s)"
+        },
+        {
+          "old": "description = \"No preference selected\",",
+          "new": "description = \"Tercih yapılmadı\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "No preference selected",
+          "display_tr": "Tercih yapılmadı"
+        },
+        {
+          "old": "local p = m:page { title = \"General\", icon = \"settings.icon.png\",",
+          "new": "local p = m:page { title = \"Genel\", icon = \"settings.icon.png\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "General",
+          "display_tr": "Genel"
+        },
+        {
+          "old": "{ { type = \"checkBox\", id = \"quickbarAutoDismiss\", checked = default(mg.settings.quickbarAutoDismiss, true) }, { type = \"label\", text = \"Dismiss Quickbar on selection\" } },",
+          "new": "{ { type = \"checkBox\", id = \"quickbarAutoDismiss\", checked = default(mg.settings.quickbarAutoDismiss, true) }, { type = \"label\", text = \"Seçince hızlı çubuğu kapat\" } },",
+          "expected_count": 1,
+          "text_literals": [
+            3
+          ],
+          "display_en": "Dismiss Quickbar on selection",
+          "display_tr": "Seçince hızlı çubuğu kapat"
+        },
+        {
+          "old": "{ type = \"label\", text = \"Scrolling mode\", inline = true },",
+          "new": "{ type = \"label\", text = \"Kaydırma\", inline = true },",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "Scrolling mode",
+          "display_tr": "Kaydırma"
+        },
+        {
+          "old": "{ { type = \"checkBox\", id = \"scrollWF\", radioGroup = \"scrollMode\", value = {true, true} }, { type = \"label\", text = \"Wheel & Fling\" } },",
+          "new": "{ { type = \"checkBox\", id = \"scrollWF\", radioGroup = \"scrollMode\", value = {true, true} }, { type = \"label\", text = \"Tekerlek ve sürükleme\" } },",
+          "expected_count": 1,
+          "text_literals": [
+            4
+          ],
+          "display_en": "Wheel & Fling",
+          "display_tr": "Tekerlek ve sürükleme"
+        },
+        {
+          "old": "{ { type = \"checkBox\", id = \"scrollW\", radioGroup = \"scrollMode\", value = {true, false} }, { type = \"label\", text = \"Wheel only\" } },",
+          "new": "{ { type = \"checkBox\", id = \"scrollW\", radioGroup = \"scrollMode\", value = {true, false} }, { type = \"label\", text = \"Yalnız tekerlek\" } },",
+          "expected_count": 1,
+          "text_literals": [
+            4
+          ],
+          "display_en": "Wheel only",
+          "display_tr": "Yalnız tekerlek"
+        },
+        {
+          "old": "{ { type = \"checkBox\", id = \"scrollF\", radioGroup = \"scrollMode\", value = {false, true} }, { type = \"label\", text = \"Fling only\" } },",
+          "new": "{ { type = \"checkBox\", id = \"scrollF\", radioGroup = \"scrollMode\", value = {false, true} }, { type = \"label\", text = \"Yalnız sürükleme\" } },",
+          "expected_count": 1,
+          "text_literals": [
+            4
+          ],
+          "display_en": "Fling only",
+          "display_tr": "Yalnız sürükleme"
+        }
+      ]
+    },
+    {
+      "asset": "interface/ai/fu_byosai.lua",
+      "source_blob_sha": "0efc9510842db67bfa4467ede16cd9293d254b72",
+      "replacements": [
+        {
+          "old": "typeText(text or \"WARNING! MISSING TEXT FOR STATE \" .. tostring(newState))",
+          "new": "typeText(text or \"UYARI! Metni eksik olan aşama: \" .. tostring(newState))",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "WARNING! MISSING TEXT FOR STATE ",
+          "display_tr": "UYARI! Metni eksik olan aşama: "
+        },
+        {
+          "old": "typeText(textData, \"ERROR! \" .. tostring(newState) .. \" STATE NOT DEFINED\")",
+          "new": "typeText(textData, \"HATA! \" .. tostring(newState) .. \" aşaması tanımsız.\")",
+          "expected_count": 1,
+          "text_literals": [
+            0,
+            1
+          ],
+          "display_en": "ERROR!  |  STATE NOT DEFINED",
+          "display_tr": "HATA!  |  aşaması tanımsız."
+        },
+        {
+          "old": "typeText(\"ERROR! INVALID BUTTON PRESSED\")",
+          "new": "typeText(\"HATA! Geçersiz düğme.\")",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "ERROR! INVALID BUTTON PRESSED",
+          "display_tr": "HATA! Geçersiz düğme."
+        }
+      ]
+    },
+    {
+      "asset": "metagui.lua",
+      "source_blob_sha": "662b1d759e35c086b0d949cbf215b99ef6e52f54",
+      "replacements": [
+        {
+          "old": "title = \"metaGUI error\",",
+          "new": "title = \"metaGUI hatası\",",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "metaGUI error",
+          "display_tr": "metaGUI hatası"
+        },
+        {
+          "old": "message = \"Could not detect metaGUI/StardustLib, and interaction does not specify a fallback.\"",
+          "new": "message = \"metaGUI/StardustLib bulunamadı. Bu işlem için alternatif arayüz tanımlanmamış.\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "Could not detect metaGUI/StardustLib, and interaction does not specify a fallback.",
+          "display_tr": "metaGUI/StardustLib bulunamadı. Bu işlem için alternatif arayüz tanımlanmamış."
+        }
+      ]
+    },
+    {
+      "asset": "zb/updateInfoWindow/updateInfoWindowError.lua",
+      "source_blob_sha": "a46131672aa843f7e2cdfd7fd831ec7b36d3de42",
+      "replacements": [
+        {
+          "old": "widget.setText(\"textScrollBox.text\", \"Error initializing update info; Please report this error to the following mod with an attached log:\\n\"..tostring(status.statusProperty(\"zb_updatewindow_error\", \"ztarbound\")))",
+          "new": "widget.setText(\"textScrollBox.text\", \"Güncelleme bilgileri yüklenemedi. Lütfen hatayı günlük dosyasıyla birlikte şu modun ekibine bildir:\\n\"..tostring(status.statusProperty(\"zb_updatewindow_error\", \"ztarbound\")))",
+          "expected_count": 1,
+          "text_literals": [
+            1
+          ],
+          "display_en": "Error initializing update info; Please report this error to the following mod with an attached log:\n",
+          "display_tr": "Güncelleme bilgileri yüklenemedi. Lütfen hatayı günlük dosyasıyla birlikte şu modun ekibine bildir:\n"
+        }
+      ]
+    },
+    {
+      "asset": "zb/zb_textTyper.lua",
+      "source_blob_sha": "2f29461a2c2aeab86970c48fead0bdc5be25e57c",
+      "replacements": [
+        {
+          "old": "textCopy = \"^red;ERROR -^reset;\\ntextTyper.init received a nil value in 'stringToPrint'\"",
+          "new": "textCopy = \"^red;HATA -^reset;\\ntextTyper.init için 'stringToPrint' değeri eksik.\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "^red;ERROR -^reset;\ntextTyper.init received a nil value in 'stringToPrint'",
+          "display_tr": "^red;HATA -^reset;\ntextTyper.init için 'stringToPrint' değeri eksik."
+        },
+        {
+          "old": "textCopy = \"^red;ERROR -^reset;\\ntextTyper.init received a non-string value in 'stringToPrint'\"",
+          "new": "textCopy = \"^red;HATA -^reset;\\ntextTyper.init için 'stringToPrint' değeri metin olmalı.\"",
+          "expected_count": 1,
+          "text_literals": [
+            0
+          ],
+          "display_en": "^red;ERROR -^reset;\ntextTyper.init received a non-string value in 'stringToPrint'",
+          "display_tr": "^red;HATA -^reset;\ntextTyper.init için 'stringToPrint' değeri metin olmalı."
         }
       ]
     }

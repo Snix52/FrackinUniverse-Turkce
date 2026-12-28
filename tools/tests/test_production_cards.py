@@ -18,6 +18,17 @@ class ProductionTests(unittest.TestCase):
 
     def test_text_and_display_are_guarded(self):
         self.assertEqual(len(self.text), 4578)
+        extra = {}
+        for version in range(126, 132):
+            for asset, fields in cards._read_pinned(TOOLS, f'v{version}_translations.json')['display'].items():
+                # The same field may have distinct English and companion-mod
+                # guards, but each source value must select only one translation.
+                for key, pair in fields.items():
+                    for source in {pair['en'], pair.get('also', pair['en'])}:
+                        self.assertNotIn((asset, key, source), extra)
+                        extra[asset, key, source] = pair['tr']
+        # Both representations of material 6223 now use the main catalog.
+        self.assertNotIn('items/materials/nightarpurplewall.matitem', self.text)
         self.assertEqual(len({a.casefold() for a in self.files}), len(self.files))
         for asset, record in self.text.items():
             groups = self.files[asset + '.patch']
@@ -27,13 +38,21 @@ class ProductionTests(unittest.TestCase):
                     if op['op'] == 'test':
                         continue
                     key = op['path']
-                    if key in record.get('text', {}):
+                    if (asset, key, ops[0].get('value')) in extra:
+                        expected = extra[asset, key, ops[0]['value']]
+                        self.assertEqual(ops, [dict(op='test', path=key, value=ops[0]['value']),
+                                               dict(op='replace', path=key, value=expected)])
+                    elif key in record.get('text', {}):
                         source, target = record['text'][key]
                         self.assertEqual(ops[0]['path'], key)
-                        self.assertEqual(ops[0]['value'].splitlines(), source.splitlines())
+                        sources = [source] + record.get('aliases', {}).get(key, [])
+                        self.assertIn(ops[0]['value'].splitlines(), [s.splitlines() for s in sources])
                         self.assertEqual(op['value'], target)
+                    elif key == '/builder' and asset == 'objects/generic/sapling/sapling.object':
+                        self.assertEqual(ops[0]['value'], '/items/buildscripts/buildsapling.lua')
+                        self.assertEqual(op['value'], '/scripts/fu_tr_sapling.lua')
                     elif key == '/builder':
-                        self.assertIn(asset.split('/')[-1], ('startershield.activeitem', 'riotshield.activeitem'))
+                        self.assertIn(asset.split('/')[-1], ('startershield.activeitem', 'riotshield.activeitem', 'mushroomshield.activeitem'))
                         self.assertEqual(ops[0]['value'], '/items/buildscripts/buildunrandshield.lua')
                     else:
                         self.assertIn('/tooltipFields', key)

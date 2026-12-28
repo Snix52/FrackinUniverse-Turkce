@@ -7,7 +7,7 @@ from pathlib import Path
 TOOLS = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(TOOLS))
 import build_validate as build
-from character_layout import COCKPIT, layout_batches, strip_layout
+from character_layout import COCKPIT, DESC, LABELS, layout_batches, strip_layout
 from companion_labels import TEXT_ALIASES
 from write_build_evidence import verified_patch_fields
 
@@ -19,10 +19,24 @@ class LiveTextTests(unittest.TestCase):
         cls.fields = {(r['asset'], r['pointer']): r for r in rows}
 
     def test_known_alternates_only(self):
-        self.assertEqual(len(TEXT_ALIASES), 307)
-        self.assertEqual(sum(map(len, TEXT_ALIASES.values())), 322)
+        self.assertEqual(len(TEXT_ALIASES), 338)
+        self.assertEqual(sum(map(len, TEXT_ALIASES.values())), 353)
         for (asset, path, en, tr), aliases in TEXT_ALIASES.items():
             self.assertEqual(len(aliases), len(set(aliases)))
+            if path.startswith('/charGenTextLabels/'):
+                index = int(path.split('/')[-1])
+                self.assertEqual(LABELS[asset][index], en)
+                row = self.fields[asset, DESC]
+                ops = layout_batches(asset, build.translation_patch(asset, [row]))
+                for value in (en, *aliases, 'Özel metin'):
+                    labels = ['Diğer'] * len(LABELS[asset])
+                    labels[index] = value
+                    expected = labels.copy()
+                    if value != 'Özel metin':
+                        expected[index] = tr
+                    result = build.simulate({'charGenTextLabels': labels}, ops)
+                    self.assertEqual(result['charGenTextLabels'], expected)
+                continue
             row = self.fields[asset, path]
             self.assertEqual((row['en'], row['tr']), (en, tr))
             ops = build.translation_patch(asset, [row])

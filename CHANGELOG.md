@@ -1,5 +1,85 @@
 # Sürüm notları
 
+## v0.133.0 Beta — Eşya adları ve tezgâh kademeleri
+
+Görevler, araştırma ekranı, telsiz mesajları ve envanterdeki adlar eşya kimlikleri üzerinden karşılaştırıldı. 800 metin alanı güncellendi. Gemi görevinde gereken yakıt artık **Kristal Erchius Yakıtı** olarak geçiyor. Aynı tezgâhın farklı kademelerini gerektiren görevlerde ilgili kademenin adı yazıyor.
+
+Otomatik denetim 1.378 metin bağlantısını ve 26 tezgâh kademesini kontrol ediyor. İki kurulumda da 911 araştırma maliyeti, 5.230 açılan eşya kaydı, 159 görünür eşya toplama koşulu ve 240 görev ödülü Starbound motorunda doğrulandı. Tarifler, fiyatlar ve görev koşulları korundu.
+
+## v0.132.0 Beta — Görevler, diyaloglar ve inceleme yorumları
+
+2.624 metin alanında dil ve anlam düzeltmeleri yapıldı. Gemi seçimi ve rehberde **Standart Gemi** adı kullanıldı. Mech Onarım Aleti’nin üretim ve yükseltme yönergeleri düzeltildi. Glitch karakterlerin Lunari mobilyalarını incelerken eşya türünü doğru söylemesi sağlandı.
+
+## v0.131.0 Beta — Satıcılar ve takas
+
+Satıcı konuşmaları, ürün kartları, otomatlar, takas menüleri ve tabela dükkânı Türkçeleştirildi. Günlük değişen ürünler ve farklı ödemeler kullanan satıcılar da denetlendi.
+
+## v0.130.0 Beta — Frögg Mobilya ve Penguen Vork’un Hurdalığı
+
+İki dükkândaki ürün adları ve açıklamaları düzeltildi. Koloni Tapusu’nun adı listeyle kartta eşleştirildi. Açıklamasında kapı ve ışık gereksinimleri netleştirildi.
+
+## v0.129.0 Beta — Fosiller, malzemeler ve yiyecekler
+
+Fosil takımları ve koleksiyon açıklamaları, blok ve malzeme adları ile yiyeceklerin tazelik bilgileri düzenlendi.
+
+## v0.128.0 Beta — Çiftlik ve üretim ekranları
+
+Çiftlik hayvanlarının yumurtaları, görev sonuçları ve yükseltilebilir üretim tezgâhlarının başlıkları Türkçeleştirildi.
+
+## v0.127.0 Beta — Görevler ve sığınak nesneleri
+
+Bazı rastgele görevlerde hedef konumun bulunmasını engelleyen bir hata giderildi. Koruma ve hediye toplama görevlerinde İngilizce kalabilen metinler ile çok oyunculu menüsündeki sunucu alanları Türkçeleştirildi.
+
+İnsan sığınağındaki 37 nesnenin adı, açıklaması ve ırklara özgü 259 inceleme yorumu Türkçeleştirildi. Çevresel Veri Paneli, tıbbi ekranlar, konsollar, tarayıcılar ve mobilyalar bu kapsama giriyor. Temel oyundaki bu 333 metin alanı FU yüzdesinden ayrı sayılıyor.
+
+## v0.126.0 Beta — Rüzgâr Çanı ve bitki incelemeleri
+
+Rüzgâr Çanı ve gölge nesnelerinde 180, yabani ve ekili bitkilerde 528 metin alanı Türkçeleştirildi. Üzüm adı ve Üzüm Tohumu açıklaması eşya kartıyla tutarlı hâle getirildi. Gölgeli İşaret, Siğil Otu ve Pirinç açıklamaları sadeleştirildi. Otomates için FU tarafından eklenen iki Slime inceleme yorumu çevrildi.
+
+## v0.125.0 Beta — Üretim kartları ve bildirimler
+
+Temel oyun için ayrı bir dil yaması kurulmadığında da üretim kartlarındaki kategori adları, malzeme başlığı ve yeni tarif bildirimleri Türkçe gösterilir. Toplu bildirimlerdeki eksik boşluk giderildi. Envanter, başlangıç görevi ve ilgili arayüz metinleri de gözden geçirildi.
+
+## v0.124.0 Beta — Eski kayıtlar ve kalan metinler
+
+Eski kayıtlarda bulunabilen 26 eşya için 50 ad ve açıklama Türkçeleştirildi. Bu değişiklik eski tarifleri etkinleştirmez. İki jel açıklaması, Hortlak adı ve 27 eşya kartındaki nadirlik etiketleri de Türkçeleştirildi.
+
+FU 6.5.8 taramasında kalan 591 alan kontrol edildi. Telsiz mesajlarını ve kategorileri seçen 510 kimlik ile 81 özel ad, yerleşik terim ve kurgu dili örneği korundu.
+
+## v0.123.0 Beta — Irklara özgü inceleme yorumları
+
+1.556 nesneye ait 8.651 inceleme yorumu Türkçeleştirildi. Floranların tıslamaları, Glitchlerin duygu ifadeleri ve Novakidlerin konuşma dili dahil her karakterin anlatımı ayrı ele alındı.
+
+Yükseltme aşamalarındaki yorumlar ve FU'nun başka nesnelere eklediği yorumlar da çeviriye dahil edildi. Üç girişli NXOR kapısında Floran ve Glitch yorumları artık eşyanın adını ve hangi koşulda kapandığını doğru gösteriyor.
+
+## v0.122.0 Beta — Oyun sırasında oluşturulan metinler
+
+GPS'teki konum, biyom ve hava durumu adları, gemi seçimi, ganimet bildirimleri ve görev uyarıları Türkçeleştirildi. Kuyular, tuzaklar ve yoğuşturucular artık menzil ve üretim bilgilerini Türkçe gösteriyor.
+
+Arı alt türlerinin, koloni etiketlerinin ve mühimmatın görünen adları Türkçeleştirildi. Mürettebat Tapusu açıklamaları odada kapı, ışık kaynağı ve yatak gerektiğini belirtiyor. Irka özel nesne inceleme yorumları değiştirilmedi.
+
+## v0.121.0 Beta — Görevler, NPC konuşmaları ve canavar rehberi
+
+Penguin Pete'in 20 Erchius Kristali istediği görevin yönergeleri, rastgele görevlerin hedefleri ve mürettebatın yakıt bonuslarını açıklayan konuşmalar Türkçeleştirildi. Tüccar, kiracı ve muhafız konuşmalarıyla evcil yaratıkların durum mesajları da pakette.
+
+Canavar Saha Rehberi'nin kayıtları, seçenekleri ve okuma ekranı Türkçeleştirildi. Metin belirirken Türkçe harfler artık bölünmüyor. Deep One hikâyesinin mevcut metinleri de çevrildi. FU'nun devre dışı içeriği ve sahne bağlantıları değiştirilmedi.
+
+Yiyecek tazeliği, zırh seti bonusları, arı inceleme sonuçları, depo ve yetiştirme göstergeleri, GPS tarihi ve bazı düşmanların can çubuğu adları düzeltildi. Irklara özel nesne inceleme yorumları bu sürümün dışında.
+
+## v0.120.0 Beta — Kitaplar, tarifler ve karakter özellikleri
+
+Kişisel Tricorder’da 25 kitabın 41 uzun sayfası Türkçeleştirildi. Bunlar arasında sekiz FU rehberi ve iki arıcılık kitabı var. Yemeklerin envanterde ve sunum masasında kullanılan adları 47 tarifte eşleştirildi.
+
+Araştırma yönergeleri, cevher açıklamaları, meyve fidanları, ödül sandıkları ve ışık şeritleri düzeltildi. Yedi ırkın özellikleri ve sağlık istasyonu açıklamaları oyun dosyalarındaki değerlerle eşleştirildi. Değişiklikler yalnızca oyuncuya gösterilen metinleri etkiler.
+
+## v0.119.0 Beta — Anlam ve terim düzeltmeleri
+
+1.510 dosyada 2.138 metin gözden geçirilip düzeltildi. Görevlerdeki menü adımları ve araştırma metinleri netleştirildi. Bitki, malzeme ve istasyon adları envanterle eşleştirildi.
+
+Üretim kartlarında taretler, devreler ve algılayıcıların işlevleri düzeltildi. Karakter oluşturma ekranında silah bonusları, bağışıklıklar ve zayıflıklar daha açık anlatılıyor. Oynanış değerleri değiştirilmedi.
+
+Diğer Türkçe paketlerle birlikte kullanıldığında 13 silah yeteneği ve 18 karakter seçeneği artık FU Türkçe'deki adlarıyla görünüyor. Örneğin Avian karakterlerde “Saç Stili” yerine “Tüy Biçimi” yazıyor.
+
 ## v0.115.0 Beta — İmalat, eşyalar ve gemi sistemleri
 
 1.843 dosyada 7.555 yeni metin Türkçeleştirildi. Bunlar arasında makineler, devreler, malzemeler, gemi sistemleri, nesne incelemeleri ve Bilim Karakolu satıcılarındaki eşyalar var.

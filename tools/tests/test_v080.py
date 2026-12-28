@@ -73,6 +73,9 @@ class V080Tests(unittest.TestCase):
         equipment = read(TOOLS.parent / 'docs/reviews/v116-references.json')['080']
         changes.update({(a, p): (old, new) for a, p, old, new in equipment['changes']
                         if p == '/pickupCinnabar/text'})
+        revisions = read(TOOLS.parent / 'docs/reviews/v119-revisions.json')['v080_translations.json']
+        changes.update({(a, p): (old, new) for a, p, old, new in revisions['changes']
+                        if p in ('/pickupAgaranichor/text', '/pickupCircuitboard/text')})
         for correction in self.review['corrections']:
             row = dict(correction['occurrences'][0], en=correction['en'], tr=correction['after'])
             key = row['asset'], row['pointer']

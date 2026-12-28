@@ -44,7 +44,7 @@ class V082Tests(unittest.TestCase):
         for en,good,bad in [('Crew Beds','Mürettebat Yatakları','Kadro Yatakları'),
                             ('Kinetic Orb Cannon','Kinetik Küre Topu','Kinetik Küre Fırlatıcı'),
                             ('Bounce Pads','Sekme Platformları','Zıplama Rampaları'),
-                            ('Distortion Sphere Tech II','Çarpıtma Küresi Tech II','Çarpıtma Küresi'),
+                            ('Distortion Sphere Tech II','Çarpıtma Küresi II','Çarpıtma Küresi'),
                             ('Welcome Beacon','Karşılama İşaretçisi','Hoşgeldin Feneri')]:
             row=dict(asset='fixture',pointer='/text',en='You found '+en+'.',tr=good+' buldun.')
             engine.validate(row)
@@ -55,7 +55,12 @@ class V082Tests(unittest.TestCase):
         self.assertEqual(len(self.review['corrections']),35)
         engine=Terminology(self.policy)
         for c in self.review['corrections']:
-            row=dict(c['occurrences'][0],en=c['en'],tr=c['after']);engine.validate(row)
+            row = dict(c['occurrences'][0], en=c['en'], tr=c['after'])
+            if row['pointer'] == '/techchallenge_morphball1/text':
+                with self.assertRaisesRegex(ValueError, 'LOCKED'):
+                    engine.validate(row)
+                row = self.row(row['pointer'])
+            engine.validate(row)
             with self.subTest(pointer=row['pointer']),self.assertRaisesRegex(ValueError,'LOCKED'):
                 engine.validate(dict(row,tr=c['before']))
 
@@ -77,7 +82,7 @@ class V082Tests(unittest.TestCase):
 
     def test_real_fire_f_tech_ii_and_source_numbers_are_not_relabelled(self):
         row=self.row('/techchallenge_morphball1/text');validate_format(row,self.format)
-        self.assertIn('F tuşuna',row['tr']);self.assertIn('Tech II',row['tr']);self.assertIn('[Fire]',row['tr'])
+        self.assertIn('F tuşuna',row['tr']);self.assertIn('Çarpıtma Küresi II',row['tr']);self.assertIn('[Fire]',row['tr'])
         with self.assertRaisesRegex(ValueError,'Control token'):
             validate_format(dict(row,tr=row['tr'].replace('[Fire]','[Ateş]')),self.format)
         with self.assertRaisesRegex(ValueError,'LOCKED'):

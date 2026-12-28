@@ -137,6 +137,105 @@ class LuaBehaviorTests(unittest.TestCase):
             assert(labels.altAbilityLabel == "Ayaz Halesi" and labels.primaryAbilityLabel == "other")
         """)
 
+    def test_sapling_names_preserve_the_generated_tree(self):
+        helper = TOOLS / 'custom_assets/scripts/fu_tr_sapling.lua'
+        self.execute("""
+            function require(path) assert(path == '/items/buildscripts/buildsapling.lua') end
+            function build(dir, cfg, p, level, seed)
+                cfg.inventoryIcon = "tree-icon"
+                p.seed = seed
+                return cfg, p
+            end
+        """ + helper.read_text(encoding='utf8') + """
+            for fruit, tr in pairs({Apple="Elma", Peach="Şeftali", Pear="Armut"}) do
+                local name = string.lower(fruit)
+                local p = {stemName=name.."wood", foliageName=name, foliageHueShift=-15, stemHueShift=10}
+                p.shortdescription = fruit.." Sapling"
+                p.description = "^green;Foliage^reset;: "..name.." (Hue:15)\\n^orange;Stem^reset;: "..name.."wood (Hue:10)"
+                local cfg, o = build("/", {}, p, 1, 208)
+                assert(cfg.inventoryIcon == "tree-icon" and o.seed == 208)
+                assert(o.foliageName == name and o.stemName == name.."wood")
+                assert(o.shortdescription == tr.." Fidanı" and o.foliageHueShift == -15)
+                assert(o.description:find("Ton: 15",1,true) and o.description:find("Ton: 10",1,true))
+                o.shortdescription = "Mod"
+                local _, other = build("/", {}, o, 1, 208)
+                assert(other.shortdescription == "Mod")
+            end
+        """)
+
+    def test_particle_codepoints_and_reverse_text(self):
+        self.execute("""require=function()end
+            local text="açığİş\\nüöÇ"
+            local parts={}
+            world={sendEntityMessage=function(_,_,p)
+                assert(utf8.len(p.text)==1)
+                parts[#parts+1]=p.text
+            end}
+            entity={id=function() return 1 end}
+        """ + (MOD/'stats/typer_particle.lua').read_text(encoding='utf8') + """
+            local t=typerParticle
+            t.spawnCooldown=1000
+            t.controllerChain={}
+            t.cfg={particle={},writeInterval=0,spacing={1,2}}
+            t.instances={{position={0,0},origin={0,0},lastTime=0,text=text,index=1}}
+            for i=1,utf8.len(text) do t.update(0.1) end
+            assert(#t.instances==0 and table.concat(parts)=="açığİşüöÇ")
+        """)
+        self.execute("""require=function() end
+            effectUtil={say=function(s) output=s end}
+        """ + (MOD/'stats/effects/fu_weaponeffects/Skittles/timefreezeSkittles.lua').read_text(encoding='utf8') + """
+            isGreg=true
+            skittleSay("İğne!")
+            assert(output=="!enğİ")
+            isGreg=false
+            skittleSay("İğne!")
+            assert(output=="İğne!")
+        """)
+
+    def test_crew_deed_displays_names_without_changing_tags(self):
+        self.execute("""require=function() end
+            self={grumbleText={tagCriteria="<tagAmount> <tagName>"}}
+            storage={grumbles={{"tagCriteria","bed",1},{"tagCriteria","light",2},
+                               {"tagCriteria","door",3},{"tagCriteria","addonTag",4}}}
+        """ + (MOD/'objects/ship/fu_crewdeed/fu_crewdeed.lua').read_text(encoding='utf8') + """
+            local text=displayGrumbles()
+            for _,label in ipairs({"1 yatak","2 ışık kaynağı","3 kapı","4 addonTag"}) do
+                assert(text:find(label,1,true),text)
+            end
+            assert(storage.grumbles[1][2]=="bed")
+        """)
+
+    def test_localized_machine_range_keeps_actual_counts(self):
+        for asset, label in [('scripts/fuwell.lua', 'Menzildeki kuyular:'),
+                             ('scripts/fupesttrap.lua', 'Menzildeki benzer tuzaklar:')]:
+            with self.subTest(asset=asset):
+                self.execute("""require=function()end
+                    self={range=20}
+                    storage={wellPos={}}
+                    object={setConfigParameter=function(k,v) self[k]=v end}
+                """ + (MOD/asset).read_text(encoding='utf8') + """
+                    wellRange=20
+                    wellsDrawing=4
+                    setDesc()
+                    assert(self.description:find("Menzil:^gray; 20",1,true))
+                    assert(self.description:find('""" + label + """^gray; 3',1,true))
+                """)
+
+    def test_mech_fuel_identifiers_and_localized_names(self):
+        self.execute("""require=function()end
+            widget={setText=function(k,v) if k=="lblFuelType" then text=v end end}
+        """ + (MOD/'interface/mechfuel/mechfuel.lua').read_text(encoding='utf8') + """
+            self={fuelTypes={Oil={textColor="gray"},Mod={textColor="red"},
+                            Bio={textColor="cyan",displayName="Özel"}},currentFuelType="Oil"}
+            setFuelTypeText("Oil")
+            assert(text=="YAKIT: ^gray;Yağ" and self.currentFuelType=="Oil")
+            setFuelTypeText("Mod")
+            assert(text=="YAKIT: ^red;Mod")
+            setFuelTypeText("Bio")
+            assert(text=="YAKIT: ^cyan;Özel")
+        """)
+
+
     def test_every_raw_override_is_valid_lua(self):
         files=sorted(MOD.rglob('*.lua'))
         expected={s['asset'] for name in ('raw_text_translations.json','raw_runtime_overrides.json')
