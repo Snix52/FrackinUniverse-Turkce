@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Poison Resist I"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Zehir Direnci I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Provides +10% Poison Resist"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%10 Zehir Direnci sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Poison Resist I"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Zehir Direnci I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

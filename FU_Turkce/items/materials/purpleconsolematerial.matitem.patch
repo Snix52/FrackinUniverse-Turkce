@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Some sort of console screen."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir tür konsol ekranı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Console"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Konsol"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

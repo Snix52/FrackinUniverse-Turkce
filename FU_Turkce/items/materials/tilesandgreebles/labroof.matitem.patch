@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Plasteel roofing."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Plasteel çatı kaplaması."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Plasteel Roofing"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Plasteel Çatısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

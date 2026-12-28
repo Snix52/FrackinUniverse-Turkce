@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Finally I can be a kitty-fairy!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sonunda bir kedi perisi olabilirim!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kitty Butterfly Wings"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kedi Kelebek Kanatları"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

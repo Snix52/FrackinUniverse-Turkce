@@ -14,6 +14,30 @@
   [
     {
       "op": "test",
+      "path": "/description",
+      "value": "Altın madenleri çoğu gezegenin derinliklerinde bulunabilir."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Altın cevheri, her tür yıldızın çevresindeki çoğu gezegende çok derinlerde bulunur."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Altın külçesindeki cevherler çoğu gezegenin derinliklerinde bulunabilir."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Altın cevheri, her tür yıldızın çevresindeki çoğu gezegende çok derinlerde bulunur."
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/shortdescription",
       "value": "Gold Bar"
     },
@@ -21,6 +45,58 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Altın Külçe"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Altın Külçesi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Altın Külçe"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

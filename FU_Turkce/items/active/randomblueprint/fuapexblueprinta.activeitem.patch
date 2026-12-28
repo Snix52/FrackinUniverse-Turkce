@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The blueprints for energetic Apex armour."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Apex ırkının enerji odaklı zırhının planları."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/failMessage",
+      "value": "You already know these recipes!"
+    },
+    {
+      "op": "replace",
+      "path": "/failMessage",
+      "value": "Bu tarifleri zaten biliyorsun!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Apex Schematics (Energy)"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Apex Şemaları (Enerji)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

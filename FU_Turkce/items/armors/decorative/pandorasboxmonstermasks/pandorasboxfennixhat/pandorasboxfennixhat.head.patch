@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This hat will surely warm your noggin!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu şapka kafanı kesin ısıtır!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fennix Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Fennix Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

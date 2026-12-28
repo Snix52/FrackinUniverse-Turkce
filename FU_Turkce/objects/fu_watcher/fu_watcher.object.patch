@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Açık olduğu sürece, sen uzaktayken bile ^blue;20 blok içindeki her şeyi^reset; etkin tutar. Gezegenden ayrıldığında kapanır.^red;\nAşırı kullanma. Performansı etkiler.^reset;"
+      "value": "Açıkken, sen uzakta olsan bile ^blue;20 blokluk alan içindeki her şeyi^reset; etkin tutar. Gezegenden ayrıldığında kapanır.^red;\nFazla kullanırsan performans düşer.^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Açık olduğu sürece, sen uzaktayken bile ^blue;20 blok içindeki her şeyi^reset; etkin tutar. Gezegenden ayrıldığında kapanır.^red;\nAşırı kullanma. Performansı etkiler.^reset;"
+      "value": "Açıkken, sen uzakta olsan bile ^blue;20 blokluk alan içindeki her şeyi^reset; etkin tutar. Gezegenden ayrıldığında kapanır.^red;\nFazla kullanırsan performans düşer.^reset;"
     }
   ],
   [
@@ -33,6 +33,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Gözcü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
     }
   ]
 ]

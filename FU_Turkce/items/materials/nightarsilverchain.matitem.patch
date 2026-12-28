@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A dense chain forged of shining silver."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Parlak gümüşten dövülmüş yoğun bir zincir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Silver Chain"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gümüş Zincir"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

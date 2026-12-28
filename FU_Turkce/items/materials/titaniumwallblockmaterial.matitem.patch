@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A titanium wall."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Titanyum bir duvar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Titanium Wall"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Titanyum Duvar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

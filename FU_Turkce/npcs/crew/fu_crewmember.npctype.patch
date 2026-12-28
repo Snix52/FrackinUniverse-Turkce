@@ -284,7 +284,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/1",
-      "value": "Ben <selfname>; bir gemiye katılmayı çok istiyorum. Beni işe alır mısın?"
+      "value": "Ben <selfname>. Bir geminin mürettebatına katılmayı çok istiyorum. Beni işe alır mısın?"
     }
   ],
   [
@@ -296,7 +296,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/10",
-      "value": "Yıldızlarda sana katılabilir miyim? Sana yardımcı olacak becerilerim var!"
+      "value": "Yıldızlara doğru yol alırken sana eşlik edebilir miyim? İşine yarayacak becerilerim var!"
     }
   ],
   [
@@ -332,7 +332,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/2",
-      "value": "TAM da birlikte çalışmam gereken türden birisin! Beni işe almak ister misin?"
+      "value": "TAM da senin gibi biriyle çalışmak istiyordum! Beni işe alır mısın?"
     }
   ],
   [
@@ -728,7 +728,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/default/default/9",
-      "value": "Korunmaya ihtiyacın olursa nerede olacağımı bil diye burada kalacağım!"
+      "value": "Burada kalacağım. Seni koruyacak biri gerekirse beni nerede bulacağını biliyorsun!"
     }
   ],
   [
@@ -813,6 +813,582 @@
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/default/default/6",
       "value": "İstersen burayı ben korurum, kaptan."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/0",
+      "value": "Second-to-Last <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/0",
+      "value": "Sondan İkinci <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/1",
+      "value": "3rd Technical Assistant <field> Officer"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/1",
+      "value": "3. Teknik Yardımcı <field> Subayı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/10",
+      "value": "Command Master Chief Petty <field> Officer"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/10",
+      "value": "Komuta Kıdemli Başçavuşu, <field> Birimi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/11",
+      "value": "Independent <field> Auditor"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/11",
+      "value": "Bağımsız <field> Denetçisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/12",
+      "value": "Dependant <field> Auditor"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/12",
+      "value": "Bağımlı <field> Denetçisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/13",
+      "value": "Dreadnought <field> Officer"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/13",
+      "value": "Korkusuz <field> Subayı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/14",
+      "value": "Trainee <field> Mastermind"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/14",
+      "value": "Stajyer <field> Dehası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/15",
+      "value": "Head of Petty <field> Arguments"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/15",
+      "value": "Ufak Tefek <field> Tartışmaları Başkanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/16",
+      "value": "Backup <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/16",
+      "value": "Yedek <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/17",
+      "value": "Reliable <field> Lacky"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/17",
+      "value": "Güvenilir <field> Yamağı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/18",
+      "value": "Theoretical <field> Advisor"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/18",
+      "value": "Kuramsal <field> Danışmanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/19",
+      "value": "Reliable <field> Lackey"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/19",
+      "value": "Güvenilir <field> Yamağı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/2",
+      "value": "Assistant Deputy <role> Guy/Gal"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/2",
+      "value": "<role> Yardımcısının Yardımcısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/20",
+      "value": "Head of <field> operations"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/20",
+      "value": "<field> Operasyonları Başkanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/21",
+      "value": "Wild Card <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/21",
+      "value": "Sürpriz <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/22",
+      "value": "Head of <field> Relations"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/22",
+      "value": "<field> İlişkileri Başkanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/23",
+      "value": "Last-Minute <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/23",
+      "value": "Son Dakika <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/24",
+      "value": "Expert in <field> Diplomacy"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/24",
+      "value": "<field> Diplomasisi Uzmanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/25",
+      "value": "<field> Innovation Manager"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/25",
+      "value": "<field> Yenilik Müdürü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/26",
+      "value": "Loose Cannon <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/26",
+      "value": "Başıbozuk <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/27",
+      "value": "Regional <field> Director"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/27",
+      "value": "Bölge <field> Müdürü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/28",
+      "value": "Private <field> Investigator"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/28",
+      "value": "Özel <field> Müfettişi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/29",
+      "value": "Temporal <field> Surveyor"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/29",
+      "value": "Zamansal <field> Araştırmacısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/3",
+      "value": "Trainee Apprentice <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/3",
+      "value": "Stajyer Çırak <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/30",
+      "value": "Radical <field> Innovator"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/30",
+      "value": "Radikal <field> Yenilikçisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/31",
+      "value": "Independent Head of <field> Operations"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/31",
+      "value": "Bağımsız <field> Operasyonları Başkanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/32",
+      "value": "Just your average <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/32",
+      "value": "Sıradan Bir <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/33",
+      "value": "Hobbyist <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/33",
+      "value": "Amatör <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/34",
+      "value": "Master of <field> Matters"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/34",
+      "value": "<field> İşleri Ustası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/35",
+      "value": "Alternative <field> Advisory Representative"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/35",
+      "value": "Alternatif <field> Danışma Temsilcisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/36",
+      "value": "Runner-Up <field> Officer"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/36",
+      "value": "İkincilik Ödüllü <field> Subayı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/37",
+      "value": "Emergency <field> Officer"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/37",
+      "value": "Acil Durum <field> Subayı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/38",
+      "value": "First Mate's Second-Cousin's Third <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/38",
+      "value": "İkinci Kaptanın İkinci Dereceden Kuzeninin Üçüncü <role> Elemanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/39",
+      "value": "Unpaid <field> Intern"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/39",
+      "value": "Ücretsiz <field> Stajyeri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/4",
+      "value": "Temporary Relief <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/4",
+      "value": "Geçici Yedek <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/40",
+      "value": "<field> Student"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/40",
+      "value": "<field> Öğrencisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/41",
+      "value": "<field> Forum Moderator"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/41",
+      "value": "<field> Forumu Moderatörü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/42",
+      "value": "Rogue <field> Profiteer"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/42",
+      "value": "Kaçak <field> Vurguncusu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/43",
+      "value": "Neutral Third Party <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/43",
+      "value": "Tarafsız Üçüncü Kişi <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/44",
+      "value": "Low Quality <field> Negotiations"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/44",
+      "value": "Düşük Kaliteli <field> Müzakereleri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/45",
+      "value": "Armchair <field> Expert"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/45",
+      "value": "Masa Başı <field> Uzmanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/5",
+      "value": "3rd Rear Lieutenant <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/5",
+      "value": "3. Geri Hat Teğmeni <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/6",
+      "value": "64th Commodore <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/6",
+      "value": "64. Komodor <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/7",
+      "value": "Standing <field> Officer"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/7",
+      "value": "Ayakta Duran <field> Subayı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/8",
+      "value": "Sitting <field> Officer"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/8",
+      "value": "Oturan <field> Subayı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/ranks/9",
+      "value": "Executive Coffee-Making <role>"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/ranks/9",
+      "value": "Kahve Yapmaktan Sorumlu Baş <role>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Security"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Güvenlik"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Soldier"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Asker"
     }
   ]
 ]

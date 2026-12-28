@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "These ancient crystals hum with energy. They release a gentle, healing light and slow your descent."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu kadim kristaller enerjiyle uğulduyor. Yumuşak, iyileştirici bir ışık yayıp düşüşünü yavaşlatır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Blue Guardian Wings"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Mavi Muhafız Kanatları"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

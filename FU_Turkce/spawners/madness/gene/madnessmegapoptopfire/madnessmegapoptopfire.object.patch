@@ -1,0 +1,66 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ready to lay waste to worlds."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Dünyaları yakıp yıkmaya hazır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Magmatop Omega"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Omega Magmatop"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

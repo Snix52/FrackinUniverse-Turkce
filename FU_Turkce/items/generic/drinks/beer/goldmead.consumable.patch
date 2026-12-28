@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "It is said this ale brings amazing luck.\n^white;35% ^red;Slow ^gray;, ^red;Buzzed ^gray;(^white;30s^gray;)\n^orange;chance of gifts^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu biranın müthiş şans getirdiği söylenir.\n^white;%35 ^red;Yavaşlık^gray;, ^red;Çakırkeyif ^gray;(^white;30 sn^gray;)\n^orange;hediye şansı^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "It is said this ale brings amazing luck.\r\n^white;35% ^red;Slow ^gray;, ^red;Buzzed ^gray;(^white;30s^gray;)\r\n^orange;chance of gifts^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu biranın müthiş şans getirdiği söylenir.\n^white;%35 ^red;Yavaşlık^gray;, ^red;Çakırkeyif ^gray;(^white;30 sn^gray;)\n^orange;hediye şansı^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Taelon Mead"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Taelon Bal Şarabı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "Bu küçük kek, Floran'ın tanıdığı çoğu Floran'dan daha renkli..."
+      "value": "Şşşu küçük kek Floran’ın tanıdığı çoğu Floran’dan daha renkli..."
     }
   ],
   [
@@ -105,6 +105,46 @@
       "op": "replace",
       "path": "/novakidDescription",
       "value": "Bu küçük kekler neden özel?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

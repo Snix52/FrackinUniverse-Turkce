@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Bricks carved from some sort of golden material."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir tür altın malzemeden oyulmuş tuğlalar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Carved Bricks"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Oyma Tuğlalar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

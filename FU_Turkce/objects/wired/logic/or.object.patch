@@ -1,0 +1,90 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/floranDescription",
+      "value": "An /'OR'/ gate. Requiresss at leassst 1 input to be /'on'/ to work."
+    },
+    {
+      "op": "replace",
+      "path": "/floranDescription",
+      "value": "/'OR'/ kapısı. Çalışşşması için en az 1 giriş /'açık'/ olmalı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Observation. An /'OR'/ gate. Requires at least 1 input to be /'on'/ to work."
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "Gözlem. Bir /'OR'/ kapısı. Çalışması için en az 1 girişin /'açık'/ olması gerekiyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "OR Gate"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "VEYA Kapısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An /'OR'/ gate. Requires at least 1 input to be /'on'/ to work."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "OR kapısı en az 1 giriş açıkken sinyal verir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Copper Bar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bakır Külçesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Bakır Külçe"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bakır Külçesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ore for copper bars is found at shallow depths on most planets around all stars."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bakır Külçesi için gereken cevher her sistemdeki çoğu gezegenin yüzeyine yakın bulunur."
+    }
+  ]
+]

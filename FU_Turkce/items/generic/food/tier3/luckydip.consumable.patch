@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Bir kâsede ezilmiş muz ve havuç, Apexların gözde atıştırmalıklarından biridir. ^green;Tür: Meyveler^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Lucky Dip"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Şans Sosu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Şanslı Sos"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Şans Sosu"
+    }
   ]
 ]

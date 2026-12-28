@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Aether Stone"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Aether Taşı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A solid stone made of hardened aether.\n^green;Extractable^reset;, ^orange;Crushable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sertleştirilmiş Aether'den yapılmış sağlam bir taş.\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A solid stone made of hardened aether.\r\n^green;Extractable^reset;, ^orange;Crushable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sertleştirilmiş Aether'den yapılmış sağlam bir taş.\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

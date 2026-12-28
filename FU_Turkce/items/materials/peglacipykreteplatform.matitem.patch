@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A chilly - but sturdy - platform made of pykrete."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Soğuk ama sağlam, Pykrete'ten yapılmış bir platform."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Pykrete Platform"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Pykrete Platformu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

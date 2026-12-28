@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fine Sand"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İnce Kum"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A handful of fine sand. Good source of silicon.\n^green;Extractable^reset;, ^orange;Siftable^reset;, ^red;Smeltable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir avuç ince kum. İyi bir Silisyum kaynağı.\n^green;Çıkarılabilir^reset;, ^orange;Elenebilir^reset;, ^red;Eritilebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A handful of fine sand. Good source of silicon.\r\n^green;Extractable^reset;, ^orange;Siftable^reset;, ^red;Smeltable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir avuç ince kum. İyi bir Silisyum kaynağı.\n^green;Çıkarılabilir^reset;, ^orange;Elenebilir^reset;, ^red;Eritilebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

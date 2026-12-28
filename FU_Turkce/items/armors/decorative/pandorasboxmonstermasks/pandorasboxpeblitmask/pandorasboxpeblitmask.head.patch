@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "It makes you a little top heavy.. but hey, at least it looks nice right?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kafanı biraz ağırlaştırıyor ama en azından güzel görünüyor, değil mi?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Peblit Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Peblit Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

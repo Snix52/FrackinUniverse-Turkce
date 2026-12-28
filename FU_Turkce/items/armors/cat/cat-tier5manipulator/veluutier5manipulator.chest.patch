@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Imbued with extra attack power, this collar provides fine defensive ability."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ek saldırı gücüyle aşılanmış bu tasma iyi bir savunma sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cat's Power Collar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kedi Güç Tasması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

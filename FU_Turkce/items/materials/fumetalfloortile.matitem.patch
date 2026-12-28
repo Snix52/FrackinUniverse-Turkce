@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "High-quality super material for construction."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İnşaat için yüksek kaliteli süper malzeme."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Shaped Plasteel Floor"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Biçimlendirilmiş Plasteel Zemin"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

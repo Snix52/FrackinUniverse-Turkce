@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This coloured dye can be applied to a piece of armour or clothing with a right-click."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu boyayı bir zırh ya da giysi parçasına sağ tıklayarak uygulayabilirsin."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Silver Dye"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gümüş Boyası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Honey Platform"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bal Platformu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A golden, sticky platform."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Altın renkli, yapışkan bir platform."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

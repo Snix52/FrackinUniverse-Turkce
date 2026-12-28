@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/apexDescription",
-      "value": "Burada kablolama için kullanacağım ekipmanlar üretebilirim."
+      "value": "Kablolama için gereken ekipmanı burada üretebilirim."
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/avianDescription",
-      "value": "Kablolama ekipmanları üretmek için kullanılan bir çalışma tezgâhı."
+      "value": "Kablolama ekipmanı üretmek için bir tezgâh."
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "Floran burada kablolama ekipmanları yapabilirrr."
+      "value": "Floran kablo işşşleri için burada ekipman yapabilir."
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/glitchDescription",
-      "value": "Memnun. Kablolamayla ilgili ekipman üretmek için bir tezgâh. Çok kullanışlı."
+      "value": "Memnun. Kablolama ekipmanı üretmeye yarayan bir tezgâh. Çok kullanışlı."
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/humanDescription",
-      "value": "Bu tezgahta kablolama ekipmanları üretilebilir. Güzel!"
+      "value": "Bu tezgâhta kablolama ekipmanı üretebilirim. Güzel!"
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/hylotlDescription",
-      "value": "Kablolama araçları ve aksesuarları için başvurulacak tezgâh bu."
+      "value": "Kablolama araçları ve aksesuarları için en uygun tezgâh bu."
     }
   ],
   [
@@ -104,7 +104,7 @@
     {
       "op": "replace",
       "path": "/novakidDescription",
-      "value": "Kablolamayla ilgili ne varsa bu tezgahta."
+      "value": "Kablolamayla ilgili ne varsa bu tezgâhta."
     }
   ],
   [
@@ -129,6 +129,46 @@
       "op": "replace",
       "path": "/interactData/paneLayoutOverride/windowtitle/subtitle",
       "value": " Kablolamayla ilgili her şey için"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

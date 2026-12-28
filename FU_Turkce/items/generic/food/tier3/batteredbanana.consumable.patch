@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Zengin bir hamura bulanıp kızartılmış bildiğiniz muz. ^green;Tür: Meyve^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Battered Banana"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kaplamalı Muz Kızartması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kızarmış Muz"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kaplamalı Muz Kızartması"
+    }
   ]
 ]

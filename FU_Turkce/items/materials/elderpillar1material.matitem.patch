@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Elder Support"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Elder Desteği"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ancient, unknown glyphs cover this strange carved stone."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bilinmeyen kadim glifler bu tuhaf oyma taşı kaplıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

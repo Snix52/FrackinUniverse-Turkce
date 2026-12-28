@@ -10,5 +10,57 @@
       "path": "/description",
       "value": "Bu doyurucu ve hoş yemek içinizi ısıtır. ^orange;Tür: Tahıl + Yumurta^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Special Fried Rice"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Özel Kızarmış Pilav"
+    }
   ]
 ]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A ball, in ice form. Or is it ice in ball form?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Buz şeklinde bir top. Yoksa top şeklinde buz mu?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ice Ball"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Buz Topu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

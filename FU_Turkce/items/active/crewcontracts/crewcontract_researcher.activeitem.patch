@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a field researcher to take notes on the worlds you explore. ^cyan;+1 passive research^reset; - ^red;doesn't stack^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Keşfettiğin dünyalar hakkında not tutacak bir saha araştırmacısı tutar. ^cyan;+1 pasif Araştırma^reset; - ^red;birikmez^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Researcher Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Araştırmacı Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

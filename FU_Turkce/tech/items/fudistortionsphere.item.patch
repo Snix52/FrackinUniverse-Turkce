@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Transform into a ball! ^green;Press [F]^reset;\n^green;It's safe to sell this item, you won't lose the tech.^reset;\n^yellow;In multiplayer:^reset; giving this item to another player will teach them this tech."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Topa dönüş! ^green;[F] tuşuna bas^reset;\n^green;Bu eşyayı güvenle satabilirsin. Tech'i kaybetmezsin.^reset;\n^yellow;Çok oyunculuda:^reset; Bu eşyayı başka bir oyuncuya verirsen o da bu Tech'i öğrenir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Transform into a ball! ^green;Press [F]^reset;\r\n^green;It's safe to sell this item, you won't lose the tech.^reset;\r\n^yellow;In multiplayer:^reset; giving this item to another player will teach them this tech."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Topa dönüş! ^green;[F] tuşuna bas^reset;\n^green;Bu eşyayı güvenle satabilirsin. Tech'i kaybetmezsin.^reset;\n^yellow;Çok oyunculuda:^reset; Bu eşyayı başka bir oyuncuya verirsen o da bu Tech'i öğrenir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "^#77acc3;Distortion Sphere^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "^#77acc3;Çarpıtma Küresi^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

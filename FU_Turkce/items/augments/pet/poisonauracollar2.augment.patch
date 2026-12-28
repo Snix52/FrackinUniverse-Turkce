@@ -1,0 +1,69 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/collar/displayName",
+      "value": "Poison Aura II"
+    },
+    {
+      "op": "replace",
+      "path": "/collar/displayName",
+      "value": "Zehir Halesi II"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets a poison aura!\n^green;+40%^reset; Poison Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evcil hayvanın zehir halesi kazanır!\n^green;+%40^reset; Zehir Direnci"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets a poison aura!\r\n^green;+40%^reset; Poison Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evcil hayvanın zehir halesi kazanır!\n^green;+%40^reset; Zehir Direnci"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Poison Aura Collar II"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Zehir Halesi Tasması II"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

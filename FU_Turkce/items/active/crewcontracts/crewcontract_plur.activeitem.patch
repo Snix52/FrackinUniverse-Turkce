@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The danciest companion in the universe, with booze and 4% reduced fuel costs."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evrende dansı en çok seven yoldaş. İçki getirir ve yakıt tüketimini %4 azaltır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "PLUR Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "PLUR Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

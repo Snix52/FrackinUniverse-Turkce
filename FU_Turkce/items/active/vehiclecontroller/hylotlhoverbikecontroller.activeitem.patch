@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Stores an aquadynamic vehicle used by Hylotl envoys."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Hylotl elçilerinin kullandığı, suya uygun bir araç barındırır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hylotl Hoverbike"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hylotl Uçan Motosikleti"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

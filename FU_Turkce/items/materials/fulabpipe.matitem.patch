@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Lab Pipe"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Laboratuvar Borusu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Heavy duty pipes."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ağır hizmet boruları."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

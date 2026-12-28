@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A collar possessing protective powers. Made of somewhat sturdier materials."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Biraz daha sağlam malzemelerden yapılmış koruyucu tasma."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cat's Collar T2"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kedi Tasması K2"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

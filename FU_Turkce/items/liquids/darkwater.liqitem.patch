@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "D2OAs. Nearly identical in nature to heavy water, but with high concentrations of arsenic.\n^green;Extractable^reset;, ^yellow;Centrifugable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "D2OAs. Ağır suya çok benzer ama yüksek oranda arsenik içerir.\n^green;Çıkarılabilir^reset;, ^yellow;Santrifüjlenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "D2OAs. Nearly identical in nature to heavy water, but with high concentrations of arsenic.\r\n^green;Extractable^reset;, ^yellow;Centrifugable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "D2OAs. Ağır suya çok benzer ama yüksek oranda arsenik içerir.\n^green;Çıkarılabilir^reset;, ^yellow;Santrifüjlenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Dark Water"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kara Su"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

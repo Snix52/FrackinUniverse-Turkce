@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Crafted bricks made from compressed aether dust."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıkıştırılmış aether tozundan yapılmış işlenmiş tuğlalar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Aether Dust Bricks"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Aether Tozu Tuğlaları"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

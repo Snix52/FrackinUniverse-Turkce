@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Liquid Deuterium"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sıvı Döteryum"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A powerful cold-source and thus has many nuclear applications.\n^blue;+^white;5 ^blue;Fuel\n^yellow;Centrifugable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Güçlü bir soğutucu olduğundan nükleer alanda pek çok kullanım yeri vardır.\n^blue;+^white;5 ^blue;Yakıt\n^yellow;Santrifüjlenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A powerful cold-source and thus has many nuclear applications.\r\n^blue;+^white;5 ^blue;Fuel\r\n^yellow;Centrifugable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Güçlü bir soğutucu olduğundan nükleer alanda pek çok kullanım yeri vardır.\n^blue;+^white;5 ^blue;Yakıt\n^yellow;Santrifüjlenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

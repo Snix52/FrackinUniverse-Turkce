@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A techy block of tungsten.\n^green;Extractable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Teknolojik bir Tungsten bloğu.\n^green;Çıkarılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A techy block of tungsten.\r\n^green;Extractable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Teknolojik bir Tungsten bloğu.\n^green;Çıkarılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Tungsten Tech Block"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Tungsten Teknoloji Bloğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

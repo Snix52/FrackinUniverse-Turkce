@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A fossilised Stegovapti head."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Fosilleşmiş Stegovapti kafatası."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Stegovapti Skull"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Stegovapti Kafatası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

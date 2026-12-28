@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Open to gently float while falling."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Düşerken yavaşça süzülmek için aç."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "X'ian Floatbulb"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "X'ian Süzülme Soğanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

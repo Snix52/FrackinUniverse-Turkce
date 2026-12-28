@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/apexDescription",
-      "value": "Wartweed yetiştirmesi kolay, sürdürülebilir bir mahsul."
+      "value": "Siğil Otu yetiştirmesi kolay, sürdürülebilir bir mahsul."
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/avianDescription",
-      "value": "Wartweed'leri gagalamak zor."
+      "value": "Siğil Otlarını gagalamak zor."
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "Wartweed'ler Floran'ın yemesi ya da tekmelemesi için biçilmişşş kaftan."
+      "value": "Siğil Otları Floran'ın yemesi ya da tekmelemesi için biçilmişşş kaftan."
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/glitchDescription",
-      "value": "Gözlemci. Wartweed'in kabuğu neredeyse benimki kadar sert"
+      "value": "Gözlemci. Siğil Otunun kabuğu neredeyse benimki kadar sert"
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/humanDescription",
-      "value": "Wartweed'e bakmak beni biraz tuhaf hissettiriyor."
+      "value": "Siğil Otuna bakınca kendimi biraz tuhaf hissediyorum."
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/hylotlDescription",
-      "value": "Wartweed dayanıklı ama sıkıcı bir mahsul. Kötü koşullarda bile yetiştiği için tercih edilir."
+      "value": "Siğil Otu dayanıklı ama sıkıcı bir mahsul. Kötü koşullarda bile yetiştiği için tercih edilir."
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/novakidDescription",
-      "value": "Wartweed kadar sert bir mahsulün ne işe yarayacağını bilemiyorum."
+      "value": "Siğil Otu kadar sert bir mahsulün ne işe yarayacağını bilemiyorum."
     }
   ],
   [
@@ -104,7 +104,47 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "Wartweed Sepeti"
+      "value": "Siğil Otu Sepeti"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

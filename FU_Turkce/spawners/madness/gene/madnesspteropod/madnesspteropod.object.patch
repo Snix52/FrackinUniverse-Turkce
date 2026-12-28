@@ -1,0 +1,66 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A flying monstrosity to spit blood at foes. Sound useful?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Düşmanlara kan tüküren uçan bir ucube. İşine yarar mı?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Bloodbound Pteropod"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kana Bağlı Pteropod"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ]
+]

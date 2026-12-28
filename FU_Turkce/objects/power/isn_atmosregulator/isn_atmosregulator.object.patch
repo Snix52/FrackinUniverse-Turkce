@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Etki alanındaki tüm yaşam formlarını iyileştiren bir alan oluşturur. ^cyan;^orange;120W^cyan; güç gerekir^reset;."
+      "value": "İçindeki tüm canlıları iyileştiren bir alan oluşturur. ^cyan;^orange;120W^cyan; güç gerekir^reset;."
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/humanDescription",
-      "value": "Bunun yanındayken ölüm tehlikesini dert etmeyeceğim!"
+      "value": "Bu şeyin yanındayken ölür müyüm diye endişelenmeme gerek yok!"
     }
   ],
   [
@@ -92,7 +92,47 @@
     {
       "op": "replace",
       "path": "/hylotlDescription",
-      "value": "Bu, sürekli ve son derece etkili bir iyileştirme sağlar."
+      "value": "Sürekli ve son derece etkili bir tedavi sağlıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
     }
   ]
 ]

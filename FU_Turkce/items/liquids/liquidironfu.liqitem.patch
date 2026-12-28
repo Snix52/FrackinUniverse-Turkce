@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Iron ^gray;Fe^reset; has a melting point of 1811K (1537C). Let that be a word of caution.\n^green;Extractable^reset;, ^yellow;Centrifugable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Demirin ^gray;Fe^reset; erime noktası 1811K (1537C). Bunu bir uyarı say.\n^green;Çıkarılabilir^reset;, ^yellow;Santrifüjlenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Iron ^gray;Fe^reset; has a melting point of 1811K (1537C). Let that be a word of caution.\r\n^green;Extractable^reset;, ^yellow;Centrifugable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Demirin ^gray;Fe^reset; erime noktası 1811K (1537C). Bunu bir uyarı say.\n^green;Çıkarılabilir^reset;, ^yellow;Santrifüjlenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Liquid Iron"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sıvı Demir"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

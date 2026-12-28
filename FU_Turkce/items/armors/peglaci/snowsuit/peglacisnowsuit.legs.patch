@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Leggings favored by Peglaci hunters - waterproof and warm."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Peglaci avcılarının tercih ettiği su geçirmez, sıcak tutan tayt."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Arctic Leggings"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kutup Taytı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

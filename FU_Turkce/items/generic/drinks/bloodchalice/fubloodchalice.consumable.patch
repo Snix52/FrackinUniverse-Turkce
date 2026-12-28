@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A Chalice full of blood from a terrible ritual devised by ^orange;Synniebun^reset;, ^orange;Izuna^reset;, and ^orange;Koshi^reset;.\n^cyan;+^white;20% ^cyan;HP ^gray;(^white;90s^gray;), ^green;Heal ^white;60 ^gray;(^white;2s^gray;), ^green;Heal ^white;200.2% ^green;HP ^gray;(^white;3m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;Synniebun^reset;, ^orange;Izuna^reset; ve ^orange;Koshi^reset; tarafından tasarlanan korkunç bir ayinden kalma kan dolu kadeh.\n^cyan;+^white;%20 ^cyan;Can ^gray;(^white;90 sn^gray;), ^green;İyileştirme ^white;60 ^gray;(^white;2 sn^gray;), ^green;İyileştirme ^white;%200.2 ^green;Can ^gray;(^white;3 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A Chalice full of blood from a terrible ritual devised by ^orange;Synniebun^reset;, ^orange;Izuna^reset;, and ^orange;Koshi^reset;.\r\n^cyan;+^white;20% ^cyan;HP ^gray;(^white;90s^gray;), ^green;Heal ^white;60 ^gray;(^white;2s^gray;), ^green;Heal ^white;200.2% ^green;HP ^gray;(^white;3m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;Synniebun^reset;, ^orange;Izuna^reset; ve ^orange;Koshi^reset; tarafından tasarlanan korkunç bir ayinden kalma kan dolu kadeh.\n^cyan;+^white;%20 ^cyan;Can ^gray;(^white;90 sn^gray;), ^green;İyileştirme ^white;60 ^gray;(^white;2 sn^gray;), ^green;İyileştirme ^white;%200.2 ^green;Can ^gray;(^white;3 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Blood Chalice"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kan Kadehi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ]
+]

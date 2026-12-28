@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ew! Throw it at someone!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İğrenç! Birine fırlat!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Burrower"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kazıcı Solucan"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeParameters/shortdescription",
+      "value": "Giant Worm ^yellow;^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeParameters/shortdescription",
+      "value": "Dev Solucan ^yellow;^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Liquid crystal soda. For the discerning X'i.\n^cyan;+^white;2% ^cyan;Crit Chance^gray;, ^white;13m20s ^cyan;Breathing Time ^gray;(^white;40s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıvı kristal gazozu. Zevk sahibi X'i için.\n^cyan;+^white;%2 ^cyan;Kritik Şansı^gray;, ^white;13 dk 20 sn ^cyan;Nefes Süresi ^gray;(^white;40 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Liquid crystal soda. For the discerning X'i.\r\n^cyan;+^white;2% ^cyan;Crit Chance^gray;, ^white;13m20s ^cyan;Breathing Time ^gray;(^white;40s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıvı kristal gazozu. Zevk sahibi X'i için.\n^cyan;+^white;%2 ^cyan;Kritik Şansı^gray;, ^white;13 dk 20 sn ^cyan;Nefes Süresi ^gray;(^white;40 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Crystalline Cola"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kristal Kola"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

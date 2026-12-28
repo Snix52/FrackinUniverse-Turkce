@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An EPP module that grants +^green;60^reset; Energy"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "EPP modülü: +^green;60^reset; Enerji"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Energy III Augment"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Enerji Eklentisi III"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Enerji III Eklentisi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Enerji Eklentisi III"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

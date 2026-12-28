@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Medical Kit IV"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İlk Yardım Kiti IV"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;Heal ^white;200 ^gray;(^white;10s^gray;)\n^green;Cures ^pink;Burning^gray;, ^pink;Cold^gray;, ^pink;Electrified^gray;, ^pink;Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;Yenilenen Can ^white;200 ^gray;(^white;10 sn^gray;)\n^green;Giderdiği etkiler: ^pink;Yanma^gray;, ^pink;Soğuk^gray;, ^pink;Elektriklenme^gray;, ^pink;Zehirlenme^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;Heal ^white;200 ^gray;(^white;10s^gray;)\r\n^green;Cures ^pink;Burning^gray;, ^pink;Cold^gray;, ^pink;Electrified^gray;, ^pink;Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;Yenilenen Can ^white;200 ^gray;(^white;10 sn^gray;)\n^green;Giderdiği etkiler: ^pink;Yanma^gray;, ^pink;Soğuk^gray;, ^pink;Elektriklenme^gray;, ^pink;Zehirlenme^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

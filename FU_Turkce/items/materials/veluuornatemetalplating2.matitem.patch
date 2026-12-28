@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A golden pillar made using a crystal alloy."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kristal alaşımından yapılmış altın renkli bir sütun."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Vel'uuish Ornate Golden Pillar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Vel'uuish Süslü Altın Sütunu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

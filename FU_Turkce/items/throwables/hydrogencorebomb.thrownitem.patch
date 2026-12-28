@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Eradicates large swathes of terrain."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Geniş arazi parçalarını yok eder."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hydrogen Phase Bomb"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hidrojen Faz Bombası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

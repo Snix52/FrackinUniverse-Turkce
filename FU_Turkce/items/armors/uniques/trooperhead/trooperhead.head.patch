@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Built for frontline infantry."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Cephe piyadeleri için üretilmiş."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Tactical Combat Helm"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Taktik Savaş Miğferi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

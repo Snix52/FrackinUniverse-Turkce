@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires an Agaran sellsword to fight alongside you. Gives ^green;10% poison resistance^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yanında savaşacak bir Agaran paralı asker tutar. ^green;%10 Zehir Direnci^reset; sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Agaran Sellsword Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Agaran Paralı Asker Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

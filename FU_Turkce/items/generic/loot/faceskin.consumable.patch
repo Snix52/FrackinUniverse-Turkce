@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Just like mom used to make.\n^red;-^white;5% ^red;HP ^gray;(^white;10s^gray;)\n^blue;Madness Gain^reset; 2 \n^red;Type: Raw Meat^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tıpkı annemin yaptığı gibi.\n^red;-^white;%5 ^red;Can ^gray;(^white;10 sn^gray;)\n^blue;Delilik Kazanımı^reset; 2 \n^red;Tür: Çiğ Et^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Just like mom used to make.\r\n^red;-^white;5% ^red;HP ^gray;(^white;10s^gray;)\r\n^blue;Madness Gain^reset; 2 \r\n^red;Type: Raw Meat^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tıpkı annemin yaptığı gibi.\n^red;-^white;%5 ^red;Can ^gray;(^white;10 sn^gray;)\n^blue;Delilik Kazanımı^reset; 2 \n^red;Tür: Çiğ Et^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Face Skin"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yüz Derisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
+    }
+  ]
+]

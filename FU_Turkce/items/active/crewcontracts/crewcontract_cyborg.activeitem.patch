@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a deadly cyborg. Increases ship speed by 1.25 and grants ^pink;Aether Immunity^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ölümcül bir siborg tutar. Gemi hızını 1,25 artırır ve ^pink;Aether Bağışıklığı^reset; sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cyborg Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Siborg Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

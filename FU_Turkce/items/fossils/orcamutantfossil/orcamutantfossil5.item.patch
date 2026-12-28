@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A fossilised Icthydaemonae tail blade."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Fosilleşmiş Icthydaemonae kuyruk bıçağı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Icthydaemonae Blade"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Icthydaemonae Kuyruk Bıçağı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

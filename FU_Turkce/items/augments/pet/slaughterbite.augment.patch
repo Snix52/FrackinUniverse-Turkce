@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/collar/displayName",
+      "value": "Slaughterbite"
+    },
+    {
+      "op": "replace",
+      "path": "/collar/displayName",
+      "value": "Kıyım Isırığı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A collar that makes your pet do radius damage when harmed."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evcil hayvanın yaralandığında çevresine hasar vermesini sağlayan bir tasma."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Slaughterbite"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kıyım Isırığı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

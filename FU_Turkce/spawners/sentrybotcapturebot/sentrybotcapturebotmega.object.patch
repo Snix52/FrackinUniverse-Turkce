@@ -1,0 +1,66 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Captures creatures in Mega Pet Balls."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yaratıkları Mega Evcil Hayvan Toplarına hapseder."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mega Capture Bot"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Mega Yakalama Botu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Temel"
+    }
+  ]
+]

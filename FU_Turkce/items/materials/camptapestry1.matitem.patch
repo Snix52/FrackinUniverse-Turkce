@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A luxurious soft fabric for wall hangings or carpets."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Duvar örtüleri veya halılar için yumuşak, lüks kumaş."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Soft Tapestry"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yumuşak Duvar Halısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

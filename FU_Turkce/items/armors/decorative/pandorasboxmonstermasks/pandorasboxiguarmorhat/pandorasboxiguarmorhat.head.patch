@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Despite its protective appearance, this will not serve as a replacement for a proper helmet."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Koruyucu görünse de gerçek bir miğferin yerini tutmaz."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Iguarmor Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Iguarmor Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

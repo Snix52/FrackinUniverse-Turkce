@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Thick, layered cloth. +^green;10^reset;% Energy Regen."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kalın, kat kat kumaş. +%^green;10^reset; Enerji Yenilenmesi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Draped Skirt"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Dökümlü Etek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Volcanic Rock"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Volkanik Kaya"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Burning hot magma stone. Don't touch!\n^green;Extractable^reset;, ^orange;Crushable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yakıcı sıcaklıkta magma taşı. Dokunma!\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Burning hot magma stone. Don't touch!\r\n^green;Extractable^reset;, ^orange;Crushable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yakıcı sıcaklıkta magma taşı. Dokunma!\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,102 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/text/notOnOwnShip",
+      "value": "Only the ships owner can name it."
+    },
+    {
+      "op": "replace",
+      "path": "/text/notOnOwnShip",
+      "value": "Gemiye yalnızca sahibi ad verebilir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/text/shipNamed",
+      "value": "Reading the plaque, it says the ship name is: ^red;<shipName>^white;.\nConstructed On: ^green;<shipDate>\n^white;Its classification is ^cyan;<shipType>^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/text/shipNamed",
+      "value": "Geminin adı: ^red;<shipName>^white;.\nYapım tarihi: ^green;<shipDate>\n^white;Sınıfı: ^cyan;<shipType>^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/text/shipNamed",
+      "value": "Reading the plaque, it says the ship name is: ^red;<shipName>^white;.\r\nConstructed On: ^green;<shipDate>\r\n^white;Its classification is ^cyan;<shipType>^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/text/shipNamed",
+      "value": "Geminin adı: ^red;<shipName>^white;.\nYapım tarihi: ^green;<shipDate>\n^white;Sınıfı: ^cyan;<shipType>^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fancy Ship Plaque"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Süslü Gemi Plaketi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A fancy plaque made to commemorate a ship. Displays its name, type and construction date. Break to reset ship name."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Geminin adını, türünü ve yapım tarihini gösteren bir hatıra plaketi. Geminin adını sıfırlamak için plaketi kır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ]
+]

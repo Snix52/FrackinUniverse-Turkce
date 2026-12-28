@@ -1,0 +1,66 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A nightmarish visage dares you to look, and when you do...madness will follow."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kâbus gibi bir yüz seni bakmaya çağırıyor. Bakarsan... ardından delilik gelecek."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "The King In Yellow"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sarılar İçindeki Kral"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
+    }
+  ]
+]

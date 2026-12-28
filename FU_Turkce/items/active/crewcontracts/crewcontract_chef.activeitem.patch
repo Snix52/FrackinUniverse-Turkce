@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires an apprentice chef to keep you slightly fed and reduce fuel costs by 2%."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Açlığını biraz gideren ve yakıt tüketimini %2 azaltan bir aşçı çırağı tutar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Chef Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Aşçı Çırağı Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

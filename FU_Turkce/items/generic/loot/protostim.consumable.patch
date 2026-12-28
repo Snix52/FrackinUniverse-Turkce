@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A long-lasting energy enhancer.\n^cyan;+^white;25% ^cyan;EP ^gray;(^white;2m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Uzun etkili enerji takviyesi.\n^cyan;+^white;%25 ^cyan;Enerji ^gray;(^white;2 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A long-lasting energy enhancer.\r\n^cyan;+^white;25% ^cyan;EP ^gray;(^white;2m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Uzun etkili enerji takviyesi.\n^cyan;+^white;%25 ^cyan;Enerji ^gray;(^white;2 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Organic Energy Stim"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Organik Enerji Uyarıcısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

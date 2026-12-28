@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "^orange;620W^reset; değerine kadar rakipsiz temiz enerji üretir. Güç çıkışını yakıt türü belirler. ^orange;Isınır; sıcaklık arttıkça çıkış artar.^reset; ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
+      "value": "^orange;620W^reset; güce ulaşabilen, rakipsiz bir temiz enerji kaynağı. Ürettiği güç yakıt türüne bağlıdır. ^orange;Isındıkça daha fazla güç üretir.^reset; ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
     }
   ],
   [
@@ -21,6 +21,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^cyan;Kuantum Reaktörü^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
     }
   ]
 ]

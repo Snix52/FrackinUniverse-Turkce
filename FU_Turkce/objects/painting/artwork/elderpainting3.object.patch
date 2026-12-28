@@ -1,0 +1,66 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A bizarre landscape painting that defies convention or description. It calls to you with eerie calm."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tarife sığmayan, alışılmadık bir manzara resmi. Seni ürkütücü bir sakinlikle çağırıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Dreamscape of Kadath"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kadath'ın Düş Manzarası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
+    }
+  ]
+]

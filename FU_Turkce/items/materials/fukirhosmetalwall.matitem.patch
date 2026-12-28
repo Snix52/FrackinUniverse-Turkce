@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A metal wall material of excellent quality."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Üstün kaliteli metal duvar malzemesi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Alloy Metal Wall"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Alaşım Metal Duvar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

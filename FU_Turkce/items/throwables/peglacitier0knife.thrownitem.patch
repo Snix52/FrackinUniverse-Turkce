@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Cold and fragile, but very sharp!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Soğuk ve kırılgan ama çok keskin!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ice Knife"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Buz Bıçağı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

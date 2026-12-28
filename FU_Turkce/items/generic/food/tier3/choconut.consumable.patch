@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Donut biçiminde, hindistan cevizi ve çikolatanın nefis birleşimi. ^orange;Tür: Meyve + Süt Ürünü + Yumurta + Şeker^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Choconut"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çikolatalı Hindistan Cevizi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Çokokonat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çikolatalı Hindistan Cevizi"
+    }
   ]
 ]

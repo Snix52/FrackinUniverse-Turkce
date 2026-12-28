@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Sıradan bir rosto yemeği. Gösterişsiz ama yine de doyurucu. ^orange;Tür: Pişmiş Et + Sebze^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Roast Dinner"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Rosto"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kızartma Yemeği"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Rosto"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
   ]
 ]

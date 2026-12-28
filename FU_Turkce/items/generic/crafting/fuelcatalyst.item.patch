@@ -20,7 +20,26 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Mech yakıtını arıtmak için katalizör olarak kullanılan bir malzeme."
+      "value": "Mech yakıtının arıtılmasında katalizör görevi görür."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
     }
   ]
 ]

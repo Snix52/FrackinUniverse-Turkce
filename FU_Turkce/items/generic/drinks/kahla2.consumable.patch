@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "What looks to be a jar of liquified Oceanite. Contains healing properties.\n^green;Heal ^white;100% ^green;HP ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir kavanoz sıvılaştırılmış Oceanite gibi görünüyor. İyileştirici özellikleri var.\n^green;İyileştirme ^white;%100 ^green;Can ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "What looks to be a jar of liquified Oceanite. Contains healing properties.\r\n^green;Heal ^white;100% ^green;HP ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir kavanoz sıvılaştırılmış Oceanite gibi görünüyor. İyileştirici özellikleri var.\n^green;İyileştirme ^white;%100 ^green;Can ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Liquid Oceanite Jar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sıvı Oceanite Kavanozu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Liquid rock and...carbonation? Okay...\n^cyan;+^white;20% ^pink;Radiation ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıvı kaya ve... gaz mı? Peki...\n^cyan;+^white;%20 ^pink;Radyasyon ^cyan;Direnci ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Liquid rock and...carbonation? Okay...\r\n^cyan;+^white;20% ^pink;Radiation ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıvı kaya ve... gaz mı? Peki...\n^cyan;+^white;%20 ^pink;Radyasyon ^cyan;Direnci ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Slamrock Shake"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kaya Kokteyli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

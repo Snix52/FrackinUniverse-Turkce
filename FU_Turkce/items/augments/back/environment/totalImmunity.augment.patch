@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Immunity I"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Bağışıklık I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Protects against heat, cold, proto, and radiation of the common variety. ^cyan;Immune: Moderate Heat/Cold/Radiation, Gas, Proto.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yaygın sıcak, soğuk, proto ve radyasyon etkilerinden korur. ^cyan;Bağışıklık: Orta Dereceli Sıcak/Soğuk/Radyasyon, Gaz, Proto.^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Immunity I"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bağışıklık I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

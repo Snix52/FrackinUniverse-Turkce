@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fantastically durable staircase."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Son derece dayanıklı merdiven."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Compressed Steel Stairs"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sıkıştırılmış Çelik Merdiven"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A decorated pillar. Made from sand. Fairly self-explanatory, I'd say."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Süslü bir sütun. Kumdan yapılmış. Bence gayet açık."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Sand Decorated Pillar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Süslü Kum Sütunu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

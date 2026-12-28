@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A long-lasting vitality enhancer.\n^cyan;+^white;25% ^cyan;HP ^gray;(^white;2m^gray;) ^blue;Madness Gain^reset; 1"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Uzun etkili canlılık takviyesi.\n^cyan;+^white;%25 ^cyan;Can ^gray;(^white;2 dk^gray;) ^blue;Delilik Kazanımı^reset; 1"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A long-lasting vitality enhancer.\r\n^cyan;+^white;25% ^cyan;HP ^gray;(^white;2m^gray;) ^blue;Madness Gain^reset; 1"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Uzun etkili canlılık takviyesi.\n^cyan;+^white;%25 ^cyan;Can ^gray;(^white;2 dk^gray;) ^blue;Delilik Kazanımı^reset; 1"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Blood Serum Stim"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kan Serumu Uyarıcısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

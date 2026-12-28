@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This collar is meant to increase health and provide excellent defensive power."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu tasma canı artırmak ve üstün savunma sağlamak için tasarlanmış."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cat's Health Collar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kedi Can Tasması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Alkol üretmek için fermantasyon yapan bir cihaz!"
+      "value": "Mayalama yoluyla alkol üretmeni sağlar!"
     }
   ],
   [
@@ -21,6 +21,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^orange;Fermentör^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

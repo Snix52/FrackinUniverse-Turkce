@@ -1,0 +1,69 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/collar/displayName",
+      "value": "Ice Aura I"
+    },
+    {
+      "op": "replace",
+      "path": "/collar/displayName",
+      "value": "Buz Halesi I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets a ice aura!\n^green;+20%^reset; Ice Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evcil hayvanın buz halesi kazanır!\n^green;+%20^reset; Buz Direnci"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets a ice aura!\r\n^green;+20%^reset; Ice Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evcil hayvanın buz halesi kazanır!\n^green;+%20^reset; Buz Direnci"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ice Aura Collar I"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Buz Halesi Tasması I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

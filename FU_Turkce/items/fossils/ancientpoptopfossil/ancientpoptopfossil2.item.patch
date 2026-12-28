@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A fossilised Poptopalon jaw bone."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Fosilleşmiş Poptopalon çenesi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Poptopalon Jaw"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Poptopalon Çenesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

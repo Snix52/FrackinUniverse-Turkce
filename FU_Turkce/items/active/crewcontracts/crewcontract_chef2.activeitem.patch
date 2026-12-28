@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a Line Chef to keep you fed and reduce fuel costs by 4%."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Karnını doyuran ve yakıt tüketimini %4 azaltan bir kısım aşçısı tutar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Line Chef Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kısım Aşçısı Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

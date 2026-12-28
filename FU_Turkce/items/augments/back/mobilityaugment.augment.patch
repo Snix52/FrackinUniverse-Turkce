@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An EPP module that grants ^cyan;Run Boost^reset; and ^cyan;Jump Boost^reset; augment effects."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;Koşu Artışı^reset; ve ^cyan;Zıplama Artışı^reset; eklenti etkilerini sağlayan EPP modülü."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mobility Augment"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hareket Eklentisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hareketlilik Eklentisi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hareket Eklentisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

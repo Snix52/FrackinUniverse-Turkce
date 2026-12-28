@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a Sous Chef to keep you stuffed and reduce fuel costs by 6%."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Seni tıka basa doyuran ve yakıt tüketimini %6 azaltan bir aşçıbaşı yardımcısı tutar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Sous Chef Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Aşçıbaşı Yardımcısı Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Durasteel Bar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Durasteel Külçesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Çelik Külçesi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Durasteel Külçesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ore for durasteel bars is primarily found on planets orbiting radioactive stars."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Durasteel Külçesi için gereken cevher en çok radyoaktif yıldızların gezegenlerinde bulunur."
+    }
+  ]
+]

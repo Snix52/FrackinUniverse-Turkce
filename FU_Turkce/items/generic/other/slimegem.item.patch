@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Tempered slime, extremely hard."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sertleştirilmiş, son derece katı balçık."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Slime Gem"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Balçık Mücevheri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

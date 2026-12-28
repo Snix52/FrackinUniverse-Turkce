@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Immunity Field"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Bağışıklık Alanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Immune^reset;: Extreme Heat/Cold/Radiation, Liq. Nitrogen, Gas, (Proto) Poison"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;Bağışıklık^reset;: Aşırı Sıcak/Soğuk/Radyasyon, Sıvı Azot, Gaz, (Proto) Zehir"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Immunity Field"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bağışıklık Alanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

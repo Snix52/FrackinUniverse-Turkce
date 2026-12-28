@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A box from Khe containing 'the most perfect outfit ever'. Looks suspiciously empty."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Khe'den içinde 'gelmiş geçmiş en mükemmel kıyafet' olan bir kutu. Şüphe uyandıracak kadar boş görünüyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "'Perfect Outfit' Box"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "'Mükemmel Kıyafet' Kutusu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

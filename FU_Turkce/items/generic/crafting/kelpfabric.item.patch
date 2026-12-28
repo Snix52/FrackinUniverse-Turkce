@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "Yosun Kumaşı"
+      "value": "Deniz Yosunu Kumaşı"
     }
   ],
   [
@@ -20,7 +20,26 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Yosundan yapılmasına rağmen hem dayanıklı hem de esnektir."
+      "value": "Deniz Yosunundan yapılan bu kumaş hem dayanıklı hem esnektir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
     }
   ]
 ]

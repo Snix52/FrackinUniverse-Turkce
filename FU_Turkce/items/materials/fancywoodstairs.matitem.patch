@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fancy. Polished wood, gleaming iron."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gösterişli. Cilalı ahşap, ışıldayan demir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fancy Wood Platform"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gösterişli Ahşap Platform"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

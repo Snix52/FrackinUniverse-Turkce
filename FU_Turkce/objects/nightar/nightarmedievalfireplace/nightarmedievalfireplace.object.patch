@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/subtitle",
+      "value": "Medieval Fireplace"
+    },
+    {
+      "op": "replace",
+      "path": "/subtitle",
+      "value": "Orta Çağ Şöminesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Medieval Fireplace"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Orta Çağ Şöminesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A stone fireplace. A good way to warm a cold castle."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Taş şömine. Soğuk bir kaleyi ısıtmanın iyi bir yolu."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

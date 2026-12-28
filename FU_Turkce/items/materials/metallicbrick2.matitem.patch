@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Etched metal to look like small bricks."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Küçük Tuğla Görünümlü İşlemeli Metal"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Metallic Small Brick"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Küçük Metal Tuğla"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

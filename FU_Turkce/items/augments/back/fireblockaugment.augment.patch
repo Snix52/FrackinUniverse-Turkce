@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An EPP module that grants +^green;25^reset; Fire Resistance and Burn Immunity"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+^green;25^reset; Ateş Direnci ve Yanma Bağışıklığı sağlayan EPP modülü."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fire Resist Augment"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ateş Direnci Eklentisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ateş Direnç Eklentisi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ateş Direnci Eklentisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
+    }
+  ]
+]

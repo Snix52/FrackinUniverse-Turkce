@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A mug of irradium beer. ^red;Unsafe for most species\n^red;Drunk ^gray;(^white;25s^gray;)\n^green;Heal ^white;125 ^gray;(^white;10s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir kupa Irradium birası. ^red;Çoğu tür için tehlikeli\n^red;Sarhoş ^gray;(^white;25 sn^gray;)\n^green;İyileştirme ^white;125 ^gray;(^white;10 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A mug of irradium beer. ^red;Unsafe for most species\r\n^red;Drunk ^gray;(^white;25s^gray;)\r\n^green;Heal ^white;125 ^gray;(^white;10s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir kupa Irradium birası. ^red;Çoğu tür için tehlikeli\n^red;Sarhoş ^gray;(^white;25 sn^gray;)\n^green;İyileştirme ^white;125 ^gray;(^white;10 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "X'ian Ale"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "X'ian Birası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

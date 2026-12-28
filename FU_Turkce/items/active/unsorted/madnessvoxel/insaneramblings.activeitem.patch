@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/category",
+      "value": "Work of a Genius"
+    },
+    {
+      "op": "replace",
+      "path": "/category",
+      "value": "Bir Dâhinin Eseri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your lab notes. Thoroughly nutters."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Laboratuvar notların. Baştan aşağı delilik."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Insane Notes"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çılgın Notlar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

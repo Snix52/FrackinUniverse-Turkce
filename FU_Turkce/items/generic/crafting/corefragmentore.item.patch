@@ -14,6 +14,30 @@
   [
     {
       "op": "test",
+      "path": "/description",
+      "value": "Bu doğal kristaller enerji üretebilir."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Doğal olarak oluşan bu kristaller enerji üretir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Bu doğal olarak oluşan kristaller enerji üretir."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Doğal olarak oluşan bu kristaller enerji üretir."
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/shortdescription",
       "value": "Core Fragment"
     },
@@ -21,6 +45,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Çekirdek Parçası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

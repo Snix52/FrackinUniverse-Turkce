@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Yer altında atıştırmalık olarak yenmesi için tasarlanmış geleneksel bir Dünya böreği. ^orange;Tür: Pişmiş Et + Sebze^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Pasty"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Dolgulu Börek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mantı"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Dolgulu Börek"
+    }
   ]
 ]

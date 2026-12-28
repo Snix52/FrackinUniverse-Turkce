@@ -10,5 +10,69 @@
       "path": "/slimepersonDescription",
       "value": "Aslında yemek yiyebilmek için onu pişirmem gerekmiyor ama bu, sindirim için gereken enerjiyi azaltıyor. Üstelik bir şekilde daha... doğru hissettiriyor."
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "^orange;Campfire^white;"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "^orange;Kamp Ateşi^white;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Embers dance away from the campfire, warming the air. The heat can be used for cooking."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Közler havayı ısıtıyor. Ateşte yemek pişirebilirsin."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
   ]
 ]

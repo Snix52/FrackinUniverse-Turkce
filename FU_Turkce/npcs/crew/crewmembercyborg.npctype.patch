@@ -140,7 +140,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/combatBenefit/floran/default/0",
-      "value": "Floran Aether'de sana yardım edecek şeylere ssahip! Yıkım işlerinde de ustayım!"
+      "value": "Floran'ın Aether'de işine yarayacak şeyleri var! Yıkım işlerinde de usstayım!"
     }
   ],
   [
@@ -476,7 +476,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/glitch/default/1",
-      "value": "Hararetli. Bir Apex böbreküstü bezinin takılmasının beni delirteceğini söylediler. Yine de bir tane edindim. Beni işe al."
+      "value": "Hararetli. Bana bir Apex’in böbreküstü bezini takarlarsa aklımı kaçırırmışım. Yine de bir tane edindim. Beni işe al."
     }
   ],
   [
@@ -488,7 +488,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/glitch/default/2",
-      "value": "Organik beyin parçalarım beni düşmanı yok etmeye itiyor. Beni işe al!"
+      "value": "Beynimin organik kısımları beni düşmanı yok etmeye zorluyor. Beni işe al!"
     }
   ],
   [
@@ -837,6 +837,30 @@
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/penguin/default/3",
       "value": "Burada bekleyip yüzgeçlerimi dinlendireceğim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Obliteration"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "İmha"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Cyborg"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Siborg"
     }
   ]
 ]

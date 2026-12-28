@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Place a self-propelled platform that follows rails and can't be fallen through."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Raylarda kendi kendine ilerleyen ve içinden düşemeyeceğin bir platform yerleştir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Solid Rail Platform"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Katı Ray Platformu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

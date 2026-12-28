@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/category",
+      "value": "shoategg"
+    },
+    {
+      "op": "replace",
+      "path": "/category",
+      "value": "Shoat Yumurtası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Unwrap it to start hatching your own Shoat!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kendi Shoat yavrunu çıkarmaya başlamak için paketi aç!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Nicely packed Shoat egg"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Özenle Paketlenmiş Shoat Yumurtası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

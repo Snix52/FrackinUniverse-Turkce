@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/humanDescription",
-      "value": "Tahta bir tablanın üstünde, içlerinde bitkiler olan birkaç kavanoz."
+      "value": "Ahşap bir tablanın üstünde birkaç kavanoz var. İçlerinde de bitkiler."
     }
   ],
   [
@@ -110,13 +110,41 @@
   [
     {
       "op": "test",
-      "path": "/category",
-      "value": "^orange;Extraction Device^reset;"
+      "path": "/rarity",
+      "value": "Essential"
     },
     {
-      "op": "replace",
-      "path": "/category",
-      "value": "^orange;Çıkarma Cihazı^reset;"
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Essential"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Temel"
     }
   ]
 ]

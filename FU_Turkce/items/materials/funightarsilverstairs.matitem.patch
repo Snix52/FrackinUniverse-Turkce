@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Shining, high-quality silver stairs."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Parlak, yüksek kaliteli gümüş merdiven."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Silver Stair"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gümüş Merdiven"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An EPP module that grants +^green;1.11^reset;% HP/s Regen"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "EPP modülü: +%^green;1.11^reset; Can/sn Yenilenmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Healing III Augment"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İyileşme Eklentisi III"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "İyileşme III Eklentisi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İyileşme Eklentisi III"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

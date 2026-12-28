@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Balık benzeri meyvelerle fırınlanmış balık. Balık gibi bir yemek! ^orange;Tür: Pişmiş Deniz Ürünü + Meyve^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Seafood Gratin"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Deniz Mahsullü Graten"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Deniz Graten"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Deniz Mahsullü Graten"
+    }
   ]
 ]

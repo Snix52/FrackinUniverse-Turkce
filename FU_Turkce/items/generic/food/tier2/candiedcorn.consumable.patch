@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Eski ürkütücü bayram ikramlığına benziyor ama her lokmanın ortasında gerçek mısır var. ^green;Tür: Sebze Tatlısı^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Candied Corn"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Şekerlemeli Mısır"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Şekerli Mısır"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Şekerlemeli Mısır"
+    }
   ]
 ]

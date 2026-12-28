@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The sturdiest material there is. Too stiff and expensive to be used for armor though."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bilinen en sağlam malzeme. Zırh yapımı için fazla sert ve pahalı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Impervium Compound"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Impervium Bileşiği"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

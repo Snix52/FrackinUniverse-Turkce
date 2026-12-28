@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Avian Metal Ceiling"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Avian metal tavanı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Metal ceiling paneling made using Avian technology."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Avian teknolojisiyle yapılmış metal tavan kaplaması."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

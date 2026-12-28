@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Warp Detector"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Işınlanma Algılayıcısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Işınlanma Algılayıcısı"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Uçuş Algılayıcı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Outputs from ^red;node 1^reset; when not in flight, and ^red;node 2^reset; when the ship is moving."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Uçuş dışında ^red;1. düğüm^reset; üzerinden, hareket hâlindeyken ^red;2. düğüm^reset; üzerinden sinyal verir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

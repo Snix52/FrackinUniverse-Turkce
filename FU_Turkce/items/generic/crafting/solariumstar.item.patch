@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Solarium Star"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Solarium Yıldızı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Solaryum Yıldızı"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Solarium Yıldızı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ore to make solarium stars is primarily found on planets orbiting fiery stars."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Solarium Yıldızı için gereken cevher en çok ateşli yıldızların gezegenlerinde bulunur."
+    }
+  ]
+]

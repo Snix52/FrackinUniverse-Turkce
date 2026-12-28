@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Buharda pişirilmiş, az baharatlı sade balık mantısı. ^orange;Tür: Pişmiş Deniz Ürünü + Sebze^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fish Dumplings"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Balıklı Mantı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Balık Köfte"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Balıklı Mantı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
   ]
 ]

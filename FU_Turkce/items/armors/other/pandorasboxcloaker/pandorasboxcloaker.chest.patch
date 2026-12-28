@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A chestpiece that hides chestwear."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Göğse giyilen eşyaları gizleyen göğüslük."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Chestpiece Cloaker"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Göğüslük Gizleyici"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

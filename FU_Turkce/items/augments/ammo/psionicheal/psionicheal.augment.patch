@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "You can mend your flesh and bones with your mind."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Etini ve kemiklerini zihninle onarabilirsin."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Healing Ammo"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İyileştirme Mühimmatı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

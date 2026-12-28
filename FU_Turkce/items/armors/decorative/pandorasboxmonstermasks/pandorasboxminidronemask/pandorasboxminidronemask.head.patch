@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Another example of potentially highly complex technology converted into headwear!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Karmaşık olabilecek bir teknolojinin başlığa dönüştürülmesine bir örnek daha!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Minidrone Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Mini Dron Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

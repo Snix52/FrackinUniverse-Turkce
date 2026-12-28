@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Cosmic Barrier"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Kozmik Bariyeri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An EPP module that resists the Cosmic element, ^green;+30% Cosmic Resist^reset; and ^cyan; Aether Immunity^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kozmik etkilere karşı EPP modülü. ^green;+%30 Kozmik Direnç^reset; ve ^cyan; Aether Bağışıklığı^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cosmic Barrier"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kozmik Bariyeri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

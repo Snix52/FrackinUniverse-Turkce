@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A basic cape. One solid colour is all you need! +^green;15^reset;% Poison Resist."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Basit bir pelerin. Tek renk yeter! +%^green;15^reset; Zehir Direnci."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Simple Cape"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sade Pelerin"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Basit Pelerin"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sade Pelerin"
+    }
+  ]
+]

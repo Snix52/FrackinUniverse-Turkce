@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^red;-^white;25% ^red;HP ^gray;& ^red;EP^gray;,\n^cyan;+^white;20% ^pink;All ^cyan;Res ^gray;& ^cyan;Damage^gray;,\n^cyan;+^white;55% ^cyan;Run ^gray;(^white;2m^gray;)\n^blue;Madness Gain^reset; 3"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^red;-^white;%25 ^red;Can ^gray;& ^red;Enerji^gray;,\n^cyan;+^white;%20 ^pink;Tüm ^cyan;Dirençler ^gray;& ^cyan;Hasar^gray;,\n^cyan;+^white;%55 ^cyan;Koşu ^gray;(^white;2 dk^gray;)\n^blue;Delilik Kazanımı^reset; 3"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^red;-^white;25% ^red;HP ^gray;& ^red;EP^gray;,\r\n^cyan;+^white;20% ^pink;All ^cyan;Res ^gray;& ^cyan;Damage^gray;,\r\n^cyan;+^white;55% ^cyan;Run ^gray;(^white;2m^gray;)\r\n^blue;Madness Gain^reset; 3"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^red;-^white;%25 ^red;Can ^gray;& ^red;Enerji^gray;,\n^cyan;+^white;%20 ^pink;Tüm ^cyan;Dirençler ^gray;& ^cyan;Hasar^gray;,\n^cyan;+^white;%55 ^cyan;Koşu ^gray;(^white;2 dk^gray;)\n^blue;Delilik Kazanımı^reset; 3"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "The Devil's Bargain"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Şeytanın Pazarlığı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

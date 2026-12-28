@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires an Oceanographer to help you swim much faster, and provides ^cyan;Lava^reset; and ^cyan;Liquid Nitrogen^reset; immunity."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Çok daha hızlı yüzmeni sağlayan bir okyanus bilimci tutar. ^cyan;Lav^reset; ve ^cyan;Sıvı Azot^reset; bağışıklığı sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Oceanographer Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Okyanus Bilimci Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/contentPages/3",
-      "value": "Squiggles bizimle gemiye geldi. HER ŞEYİ YİYOR. Maple hâlâ bu şeye bayılıyor ama bu tuhaf kedi yüzünden gemide yüzlerce pixel'lik hasar oluşmasına da insan sinir oluyor!"
+      "value": "Squiggles bizimle gemiye geldi. HER ŞEYİ YİYOR. Maple bu tuhaf kediye hâlâ bayılıyor ama insanın da siniri bozuluyor. Gemiyi kemire kemire yüzlerce piksellik hasara yol açtı!"
     }
   ],
   [
@@ -105,6 +105,46 @@
       "op": "replace",
       "path": "/title",
       "value": "Tuhaf Bir Evlat Edinme"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

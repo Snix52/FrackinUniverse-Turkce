@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This weapon spews out a cheery neurotoxin."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu silah neşeli bir nörotoksin püskürtür."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Bella Morte Bomb"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bella Morte Bombası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

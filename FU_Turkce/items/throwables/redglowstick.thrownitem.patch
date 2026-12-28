@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An effective and waterproof way to light up a dark cave before you dive into it."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Karanlık bir mağaraya dalmadan önce içini aydınlatmanın etkili ve su geçirmez bir yolu."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Red Glowstick"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kırmızı Işık Çubuğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

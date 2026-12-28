@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Panels made of durable impervium."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Dayanıklı Imperviumdan yapılmış paneller."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Impervium Wall Panels"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Impervium Duvar Panelleri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

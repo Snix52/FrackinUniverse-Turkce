@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "Met today for first time, puke-person. Yes, reading that right. Slimey, blobby puke that has talking parts and is thinking. Sense? None. But still happens. Kirhos not told us there was talking vomit. First time us is meeting new races that not wonder about flavor. No one eat vomit. Is not food."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "Bugün ilk kez kusmuk insan gördük. Evet, doğru okudun. Cıvık, topak topak kusmuk. Konuşma parçaları var. Düşünüyor. Mantık? Yok. Ama var işte. Kirhos konuşan kusmuk var demedi. İlk kez yeni ırk görüp tadı nasıl merak etmedik. Kimse kusmuk yemez. Yemek yok onda."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fenerox views on Slimes"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Fenerox gözüyle Balçıklar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "Puke people?"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Kusmuk insanlar?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Nadir"
+    }
+  ]
+]

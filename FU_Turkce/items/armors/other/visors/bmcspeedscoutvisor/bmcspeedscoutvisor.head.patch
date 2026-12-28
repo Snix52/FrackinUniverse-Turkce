@@ -22,5 +22,24 @@
       "path": "/description",
       "value": "Bu modifiye karaborsa keşif başlığının tümleşik özelliği, ^green;daha hızlı koşmanı^reset; sağlar."
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
   ]
 ]

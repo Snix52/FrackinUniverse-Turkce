@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Devasa miktarda enerji depolamak için ideal, büyük ve güçlü bir pil.^truncate; ^red;Bilgi için tara^reset;\nDepolama Kapasitesi: ^green;18000^reset;J"
+      "value": "Çok yüksek miktarda enerji depolayabilen dev bir pil.^truncate; ^red;Bilgi için tara^reset;\nDepolama Kapasitesi: ^green;18000^reset;J"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Devasa miktarda enerji depolamak için ideal, büyük ve güçlü bir pil.^truncate; ^red;Bilgi için tara^reset;\nDepolama Kapasitesi: ^green;18000^reset;J"
+      "value": "Çok yüksek miktarda enerji depolayabilen dev bir pil.^truncate; ^red;Bilgi için tara^reset;\nDepolama Kapasitesi: ^green;18000^reset;J"
     }
   ],
   [
@@ -33,6 +33,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^#a94db3;Ultra^reset; Pil"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
     }
   ]
 ]

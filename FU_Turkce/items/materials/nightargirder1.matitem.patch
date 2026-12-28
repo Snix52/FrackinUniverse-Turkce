@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Finely polished silver modular tile."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İnce işlenmiş, parlak gümüş modüler karo."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Nightarian Silver Plating"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Nightar Gümüş Kaplama"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

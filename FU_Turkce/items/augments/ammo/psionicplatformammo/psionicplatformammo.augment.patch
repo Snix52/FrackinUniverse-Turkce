@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "You can shape the air into useable platforms."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Havayı biçimlendirip üzerinde durabileceğin platformlar oluşturabilirsin."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kinetic Ammo"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kinetik Mühimmat"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -1,0 +1,66 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A frozen meat and Boneboo sandwich, cooked to perfection - then served cold. ^green;Heal ^white;20 ^gray;(^white;2s^gray;)^reset; ^orange;Type: Cooked Meat + Vegetables^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Donmuş et ve Kemikboo sandviçi. Kusursuz pişirilip soğuk servis edilmiş. ^green;İyileştirme ^white;20 ^gray;(^white;2 sn^gray;)^reset; ^orange;Tür: Pişmiş Et + Sebze^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Coldmarrow Panini"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Soğuk İlikli Panini"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

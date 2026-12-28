@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "And it didn't even cost you seven gemstones to obtain!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Üstelik almak için yedi değerli taş harcamadın bile!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Super Sonic Hedg. Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Süper Sonic Hedg. Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

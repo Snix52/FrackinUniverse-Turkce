@@ -152,7 +152,31 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/glitch/default/0",
-      "value": "Meraklı. Bir dahaki sefere uzaylı bir dünyayı keşfederken beni de götürürsün, değil mi?"
+      "value": "Meraklı. Bir dahaki sefere yabancı bir gezegeni keşfe çıkarken beni de götürürsün, değil mi?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Researcher"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Araştırmacı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Researcher"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Araştırmacı"
     }
   ]
 ]

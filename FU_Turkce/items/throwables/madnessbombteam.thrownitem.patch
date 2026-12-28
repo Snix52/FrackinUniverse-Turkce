@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Scramble the brains of nearby sapient beings, making them kill each other!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yakındaki bilinçli varlıkların aklını karıştırıp birbirlerini öldürmelerini sağla!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Madness Bomb"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Delilik Bombası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

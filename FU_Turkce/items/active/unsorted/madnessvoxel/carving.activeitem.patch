@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This symbol tingles your memories, but you can't quite place where you've seen it."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu simge sana bir şeyler hatırlatıyor ama nerede gördüğünü çıkaramıyorsun."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Strange Carving"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Tuhaf Oyma"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

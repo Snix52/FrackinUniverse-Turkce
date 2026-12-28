@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/collar/displayName",
+      "value": "Weee!"
+    },
+    {
+      "op": "replace",
+      "path": "/collar/displayName",
+      "value": "Viyyy!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "35% Jump increase. +80% Run Speed."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "%35 Zıplama artışı. +%80 Koşu Hızı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Weeeeeeeee!"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Viyyyyyyyyy!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

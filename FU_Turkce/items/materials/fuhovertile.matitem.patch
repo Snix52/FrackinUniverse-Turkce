@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hover Tile"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Havada Asılı Karo"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Equipped with basic anti-grav tech."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Basit bir karşı yerçekimi teknolojisiyle donatılmış."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

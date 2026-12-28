@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/category",
+      "value": "You're a creep."
+    },
+    {
+      "op": "replace",
+      "path": "/category",
+      "value": "Ne ürkütücü birisin."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A book that pairs a sapient being with a random mythological creature."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Akıl sahibi bir varlıkla rastgele bir mitolojik yaratığı eşleştiren bir kitap."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Bizarre Erotica"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Tuhaf Erotik Edebiyat"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

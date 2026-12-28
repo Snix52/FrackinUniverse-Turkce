@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/apexDescription",
-      "value": "Beakseed alışılmadık derecede kıtır ve pek de hoş değil."
+      "value": "Gaga Çekirdeği alışılmadık derecede kıtır ve pek de hoş değil."
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/avianDescription",
-      "value": "Avianların bir ziyafette Beakseed yediği eski bir halk masalı var... Onu severim."
+      "value": "Avianların bir ziyafette Gaga Çekirdeği yediği eski bir halk masalı var... Onu severim."
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Kıtır Beakseed. En iyi kısmı burun deliği."
+      "value": "Kıtır Gaga Çekirdeği. En iyi kısmı burun deliği."
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/glitchDescription",
-      "value": "Felsefi. Beakseed mi gagaya benziyor, yoksa gagalar mı Beakseed'e?"
+      "value": "Felsefi. Gaga Çekirdeği mi gagaya benziyor, yoksa gaga mı Gaga Çekirdeğine?"
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/hylotlDescription",
-      "value": "Beakseed şaşırtıcı derecede lezzetli. Gerçek gagaların o kadar lezzetli olmadığı düşünülebilir."
+      "value": "Gaga Çekirdeği şaşırtıcı derecede lezzetli. Gerçek gagaların o kadar lezzetli olmadığı düşünülebilir."
     }
   ],
   [
@@ -104,7 +104,47 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "Beakseed Sepeti"
+      "value": "Gaga Çekirdeği Sepeti"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Listening to this shell reveals abhorrent secrets in vile whispers."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu kabuğa kulak verince iğrenç fısıltılar korkunç sırlar ifşa ediyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Vile Conch"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İğrenç Deniz Kabuğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

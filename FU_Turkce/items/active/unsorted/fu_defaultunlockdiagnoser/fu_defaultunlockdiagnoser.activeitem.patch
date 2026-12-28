@@ -1,0 +1,81 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "^cyan;Default Unlock Checker^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "^cyan;Şema Denetleyicisi^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Use to check if you have any missing default unlocks. Prints items that could be causing the issue to the log."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Eksik başlangıç şemalarını bulur. Şüpheli eşyaları oyun günlüğüne yazar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/strings/numMissingUnlocks",
+      "value": "There are <numMissing> default unlocks missing."
+    },
+    {
+      "op": "replace",
+      "path": "/strings/numMissingUnlocks",
+      "value": "Eksik başlangıç şeması sayısı: <numMissing>"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/strings/missingUnlocksPresent",
+      "value": "Check your log for a list of default unlocks that are likely causing the issue."
+    },
+    {
+      "op": "replace",
+      "path": "/strings/missingUnlocksPresent",
+      "value": "Soruna yol açabilecek başlangıç şemalarını oyun günlüğünde görebilirsin."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/strings/logString",
+      "value": "Default unlocks that are likely causing issues: "
+    },
+    {
+      "op": "replace",
+      "path": "/strings/logString",
+      "value": "Soruna yol açabilecek varsayılan şemalar: "
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Essential"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel"
+      }
+    }
+  ]
+]

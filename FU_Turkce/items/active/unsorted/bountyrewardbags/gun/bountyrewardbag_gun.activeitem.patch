@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A box of guns confiscated from a gun-running sting operation. It's not like they need them anymore."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Silah kaçakçılarına kurulan tuzakta ele geçirilen bir kutu silah. Artık onlara lazım olacak değil ya."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Box of Confiscated Weapons"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "El Konmuş Silah Sandığı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

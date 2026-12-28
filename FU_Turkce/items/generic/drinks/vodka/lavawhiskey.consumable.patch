@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Is this wise to ingest? It appears to be ^red;extremely^reset; hot.\n^red;Burning ^gray;(^white;20s^gray;)\n^red;Melting ^gray;(^white;3s^gray;)\n^red;Drunk^gray;, ^cyan;+^white;30% ^pink;Physical ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bunu içmek akıllıca mı? ^red;Aşırı^reset; sıcak görünüyor.\n^red;Yanma ^gray;(^white;20 sn^gray;)\n^red;Erime ^gray;(^white;3 sn^gray;)\n^red;Sarhoş^gray;, ^cyan;+^white;%30 ^pink;Fiziksel ^cyan;Direnci ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Is this wise to ingest? It appears to be ^red;extremely^reset; hot.\r\n^red;Burning ^gray;(^white;20s^gray;)\r\n^red;Melting ^gray;(^white;3s^gray;)\r\n^red;Drunk^gray;, ^cyan;+^white;30% ^pink;Physical ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bunu içmek akıllıca mı? ^red;Aşırı^reset; sıcak görünüyor.\n^red;Yanma ^gray;(^white;20 sn^gray;)\n^red;Erime ^gray;(^white;3 sn^gray;)\n^red;Sarhoş^gray;, ^cyan;+^white;%30 ^pink;Fiziksel ^cyan;Direnci ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Magma Whiskey"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Magma Viskisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

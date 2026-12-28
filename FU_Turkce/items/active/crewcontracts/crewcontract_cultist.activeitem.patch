@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a flesh-hungry cultist. Increases max ship fuel by 150 and provides ^pink;Insanity Immunity^reset; and ^green;Moderate Poison Protection.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ete aç bir tarikatçı tutar. Geminin yakıt kapasitesini 150 artırır. ^pink;Deliliğe Bağışıklık^reset; ve ^green;orta düzeyde zehir koruması sağlar.^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cultist Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Tarikatçı Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

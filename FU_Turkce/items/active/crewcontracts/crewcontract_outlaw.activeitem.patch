@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a ruthless outlaw companion."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Acımasız bir kanun kaçağını yoldaş olarak tutar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Outlaw Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kanun Kaçağı Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

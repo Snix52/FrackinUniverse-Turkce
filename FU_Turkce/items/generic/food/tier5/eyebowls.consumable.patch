@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Yarım bir eggshoot'un içine doldurulmuş oculemon. ^green;Tür: Etli Bitki + Sebze^reset;"
+      "value": "Yarım bir Yumurta Fidanının içine doldurulmuş Osa Limonu. ^green;Tür: Etli Bitki + Sebze^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Eyebowls"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Göz Kâsesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Göz Kasesi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Göz Kâsesi"
     }
   ]
 ]

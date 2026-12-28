@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Flowered Iron Bars"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çiçekli Demir Parmaklıklar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Iron bars grown-over with plants."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Üzerini bitkiler sarmış demir parmaklıklar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

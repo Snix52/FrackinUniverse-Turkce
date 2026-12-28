@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Plasteel reinforced glass."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Plasteel ile güçlendirilmiş cam."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Reinforced Glass Block"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Güçlendirilmiş Cam Bloğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

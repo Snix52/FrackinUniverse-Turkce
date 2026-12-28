@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Concentrated coffee. Dense and very strong, as dark as tar but much more palatable.\n^cyan;+^white;25% ^cyan;Run ^gray;(^white;1m^gray;)\n^cyan;Extremely Caffeinated ^gray;(^white;2m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yoğunlaştırılmış kahve. Kıvamlı, çok sert, katran kadar koyu ama çok daha içilesi.\n^cyan;+^white;%25 ^cyan;Koşu ^gray;(^white;1 dk^gray;)\n^cyan;Aşırı Kafeinli ^gray;(^white;2 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Concentrated coffee. Dense and very strong, as dark as tar but much more palatable.\r\n^cyan;+^white;25% ^cyan;Run ^gray;(^white;1m^gray;)\r\n^cyan;Extremely Caffeinated ^gray;(^white;2m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yoğunlaştırılmış kahve. Kıvamlı, çok sert, katran kadar koyu ama çok daha içilesi.\n^cyan;+^white;%25 ^cyan;Koşu ^gray;(^white;1 dk^gray;)\n^cyan;Aşırı Kafeinli ^gray;(^white;2 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Dark Roast Coffee"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Koyu Kavrulmuş Kahve"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ]
+]

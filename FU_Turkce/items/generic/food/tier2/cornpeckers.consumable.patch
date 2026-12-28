@@ -8,7 +8,59 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Beakseed ve kurutulmuş mısır. Avianların sık yaptığı yol karışımı ya da kahvaltılık gevrek. ^green;Tür: Sebze^reset;"
+      "value": "Gaga Çekirdeği ve kurutulmuş mısır. Avianların sık yaptığı yol karışımı ya da kahvaltılık gevrek. ^green;Tür: Sebze^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Corn Peckers"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Mısırkakan"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

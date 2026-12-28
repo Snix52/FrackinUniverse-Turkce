@@ -320,7 +320,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/1",
-      "value": "Komutaya layık görünüyorsun; benim de sorumsuzca bir dürüstlükle sakatlayacağım düşmanlara acilen ihtiyacım var. Beni işe al."
+      "value": "Sende komutan kumaşı var. Bana da şöyle gönlümce kolunu bacağını kırabileceğim düşmanlar lazım, hem de acilen. Beni işe al."
     }
   ],
   [
@@ -344,7 +344,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/3",
-      "value": "Birlikte takılsak ya. Bir şeyler öldürürüz. Bilirsin, sıradan şeyler."
+      "value": "Birlikte takılsak ya. Bir şeyler öldürürüz. Bildiğin günlük işler işte."
     }
   ],
   [
@@ -884,7 +884,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/glitch/default/3",
-      "value": "Meraklı. Efendim, bunun akıllıca olduğuna emin misiniz? Buradan bir şeyleri öldüremem."
+      "value": "Meraklı. Efendim, bunun akıllıca olduğuna emin misiniz? Buradan kimseyi öldüremem."
     }
   ],
   [
@@ -909,6 +909,30 @@
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/glitch/default/5",
       "value": "Bildirim. Burada kalacağım."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Destroying things"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Bir Şeyleri Yıkma"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Warmonger"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Savaş Kışkırtıcısı"
     }
   ]
 ]

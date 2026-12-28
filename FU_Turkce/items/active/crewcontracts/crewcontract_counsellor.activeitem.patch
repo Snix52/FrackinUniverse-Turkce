@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Counsellor are quite useful - they can keep madness at bay! They also provide 2% reduced fuel cost."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Danışmanlar çok işe yarar. Deliliği dizginler ve yakıt tüketimini %2 azaltırlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Counsellor Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Danışman Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

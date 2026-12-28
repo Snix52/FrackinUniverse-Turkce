@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Giddy. Beep-Beep!"
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "Başı dönmüş. Bip bip!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Human Jeep"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İnsan Jeep'i"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Beep-Beep!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bip-Bip!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

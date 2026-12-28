@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Sıradan kurabiyeler gibi, yalnızca daha dikenliler. ^orange;Tür: Sebze + Süt Ürünü + Yumurta + Şeker^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Spiky Cookies"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Dikenli Kurabiye"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Dikenli Kurabiyeler"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Dikenli Kurabiye"
+    }
   ]
 ]

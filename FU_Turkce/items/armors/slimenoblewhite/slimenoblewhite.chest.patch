@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A loose blouse made from sheer fabric. It fits slimes rather well."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İnce, şeffaf kumaştan bol bir bluz. Balçıklara çok yakışıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "White Sheer Blouse"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Beyaz Şeffaf Bluz"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

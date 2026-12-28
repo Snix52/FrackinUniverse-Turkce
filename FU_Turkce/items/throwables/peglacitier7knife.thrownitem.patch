@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Freezes the air around the throwing point and then sticks and erupts into ice balls."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Atıldığı noktanın çevresindeki havayı dondurur, sonra yapışıp buz topları saçar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Typhoon Harpoon"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Tayfun Zıpkını"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

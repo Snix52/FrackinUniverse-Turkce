@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The explosive version of this has long since been recalled! (At least.. I think we recalled them.)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bunun patlayıcı sürümünü çoktan geri çağırdık! (En azından... öyle sanıyorum.)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Paratail Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Paratail Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -14,6 +14,30 @@
   [
     {
       "op": "test",
+      "path": "/description",
+      "value": "Solunabilir hava üretir. Solunabilir havanın ^red;olmadığı ortamlardaki^reset; aktiviteler için faydalıdır."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Solunabilir hava üretir. ^red;Solunabilir atmosferin olmadığı^reset; yerlerde kullanışlıdır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Bu geliştirme, EPP'in yapabilecekleri arasına solunabilen hava üretimi eklemektedir. ^red;Uygun atmosfere sahip olmayan^reset; gezegenlerde gezebilmeni sağlar."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Solunabilir hava üretir. ^red;Solunabilir atmosferin olmadığı^reset; yerlerde kullanışlıdır."
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/shortdescription",
       "value": "Breathing EPP"
     },
@@ -21,6 +45,70 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Solunum EPP'si"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "EPP Soluma Modülü"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Solunum EPP'si"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Oksijen ÇKP"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Solunum EPP'si"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
     }
   ]
 ]

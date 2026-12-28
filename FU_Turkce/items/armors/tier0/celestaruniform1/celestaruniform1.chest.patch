@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Dignity and honor all rolled into one lovely package."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Asalet ve onur tek bir şık pakette."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Admiral Top"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Amiral Üstü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

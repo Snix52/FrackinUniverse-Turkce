@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Use this to light up your path."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yolunu aydınlatmak için kullan."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Oonforta Globule"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Oonforta Küreciği"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

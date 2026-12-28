@@ -1,0 +1,358 @@
+require "/scripts/vec2.lua"
+
+-- Localize only the sensor readout. Unknown colony tags pass through unchanged.
+local tagLabels = {
+  ["Rounded"] = "Yuvarlak",
+  ["aether"] = "Aether",
+  ["agaran"] = "Agaran",
+  ["akkimari"] = "Akkimari",
+  ["alien"] = "Uzaylı",
+  ["alpine"] = "Dağ",
+  ["ancient"] = "Antik",
+  ["apex"] = "Apex",
+  ["apexcamp"] = "Apex Kampı",
+  ["apexmansion"] = "Apex Malikânesi",
+  ["apexresearchlab"] = "Apex Araştırma Laboratuvarı",
+  ["apexvillage"] = "Apex Köyü",
+  ["arboreal"] = "Orman",
+  ["art"] = "Sanat",
+  ["astro"] = "Uzay",
+  ["atropus"] = "Atropus",
+  ["avali"] = "Avali",
+  ["avalicamp"] = "Avali Kampı",
+  ["avian"] = "Avian",
+  ["avianairship"] = "Avian Hava Gemisi",
+  ["avianbasket"] = "Avian Sepeti",
+  ["aviantemple"] = "Avian Tapınağı",
+  ["aviantomb"] = "Avian Mezarı",
+  ["avianvillage"] = "Avian Köyü",
+  ["avikan"] = "Avikan",
+  ["bar"] = "Bar",
+  ["barracks"] = "Kışla",
+  ["bed"] = "Yatak",
+  ["bees"] = "Arılar",
+  ["bone"] = "Kemik",
+  ["bookcase"] = "Kitaplık",
+  ["booze"] = "İçki",
+  ["boreal"] = "Kuzey",
+  ["box"] = "Kutu",
+  ["broken"] = "Kırık",
+  ["bunny"] = "Tavşan",
+  ["byos"] = "BYOS",
+  ["cabinet"] = "Dolap",
+  ["cafe"] = "Kafe",
+  ["carbon"] = "Karbon",
+  ["cat"] = "Kedi",
+  ["catacombs"] = "Yeraltı Mezarları",
+  ["centens"] = "Centensian",
+  ["chair"] = "Sandalye",
+  ["chairs"] = "Sandalyeler",
+  ["christmas"] = "Noel",
+  ["cloud"] = "Bulut",
+  ["coffee"] = "Kahve",
+  ["colorful"] = "Renkli",
+  ["colourful"] = "Renkli",
+  ["combat"] = "Savaş",
+  ["commerce"] = "Ticaret",
+  ["common"] = "Yaygın",
+  ["computer"] = "Bilgisayar",
+  ["container"] = "Depo",
+  ["cooking"] = "Yemek Pişirme",
+  ["corsair"] = "Korsan",
+  ["crafting"] = "Üretim",
+  ["creative"] = "Yaratıcı",
+  ["creepy"] = "Ürkütücü",
+  ["crystal"] = "Kristal",
+  ["cultist"] = "Tarikat Üyesi",
+  ["cute"] = "Sevimli",
+  ["dark"] = "Karanlık",
+  ["death"] = "Ölüm",
+  ["decor"] = "Dekor",
+  ["decoration"] = "Dekorasyon",
+  ["decorative"] = "Dekoratif",
+  ["densealloy"] = "Yoğun Alaşım",
+  ["densinium"] = "Densinium",
+  ["dev"] = "Geliştirici",
+  ["diner"] = "Lokanta",
+  ["dinosaur"] = "Dinozor",
+  ["donkey"] = "Eşek",
+  ["doom"] = "Kıyamet",
+  ["door"] = "Kapı",
+  ["drunkard"] = "Ayyaş",
+  ["effigium"] = "Effigium",
+  ["elder"] = "Kadim",
+  ["elduukhar"] = "Elduukhar",
+  ["electronic"] = "Elektronik",
+  ["energywood"] = "Enerji Ağacı",
+  ["evil"] = "Kötülük",
+  ["ewfuckthat"] = "İğrenç",
+  ["exonite"] = "Exonite",
+  ["explorer"] = "Kâşif",
+  ["eyepatch"] = "Göz Bölgesi",
+  ["farm"] = "Çiftlik",
+  ["farming"] = "Çiftçilik",
+  ["fastfood"] = "Hazır Yemek",
+  ["fenerox"] = "Fenerox",
+  ["flesh"] = "Et",
+  ["floran"] = "Floran",
+  ["floranhuntinggrounds"] = "Floran Av Sahası",
+  ["floranprison"] = "Floran Hapishanesi",
+  ["floranvillage"] = "Floran Köyü",
+  ["food"] = "Yiyecek",
+  ["fossil"] = "Fosil",
+  ["foundry"] = "Dökümhane",
+  ["fu"] = "FU",
+  ["fukirhos"] = "Kirhos (FU)",
+  ["fun"] = "Eğlence",
+  ["fupeglaci"] = "Peglaci (FU)",
+  ["furniture"] = "Mobilya",
+  ["generic"] = "Genel",
+  ["genetics"] = "Genetik",
+  ["geode"] = "Jeot",
+  ["geometric"] = "Geometrik",
+  ["giantflower"] = "Dev Çiçek",
+  ["glitch"] = "Glitch",
+  ["glitchcastle"] = "Glitch Kalesi",
+  ["glitchsewer"] = "Glitch Kanalizasyonu",
+  ["glitchvillage"] = "Glitch Köyü",
+  ["gnome"] = "Gnom",
+  ["gothic"] = "Gotik",
+  ["happy"] = "Mutlu",
+  ["heck"] = "Heck",
+  ["hellfire"] = "Cehennem Ateşi",
+  ["hideous"] = "Korkunç",
+  ["hitech"] = "İleri Teknoloji",
+  ["hive"] = "Kovan",
+  ["hoard"] = "Hazine",
+  ["hospital"] = "Hastane",
+  ["human"] = "İnsan",
+  ["humanbunker"] = "İnsan Sığınağı",
+  ["humanprison"] = "İnsan Hapishanesi",
+  ["humanvillage"] = "İnsan Köyü",
+  ["hydrangea"] = "Ortanca",
+  ["hylotl"] = "Hylotl",
+  ["hylotlbasket"] = "Hylotl Sepeti",
+  ["hylotloceancity"] = "Hylotl Okyanus Şehri",
+  ["hylotlvillage"] = "Hylotl Köyü",
+  ["ice"] = "Buz",
+  ["imperial"] = "İmparatorluk",
+  ["imperialvillage"] = "İmparatorluk Köyü",
+  ["industrial"] = "Endüstriyel",
+  ["industrialkitchen"] = "Sanayi Mutfağı",
+  ["insanity"] = "Delilik",
+  ["insects"] = "Böcekler",
+  ["irradium"] = "Irradium",
+  ["island"] = "Ada",
+  ["isogen"] = "Isogen",
+  ["jelly"] = "Jöle",
+  ["joja"] = "Joja",
+  ["jungle"] = "Tropik Orman",
+  ["juux"] = "Juux",
+  ["kirhos"] = "Kirhos",
+  ["kirhosvillage"] = "Kirhos Köyü",
+  ["kitchen"] = "Mutfak",
+  ["knowledge"] = "Bilgi",
+  ["lab"] = "Laboratuvar",
+  ["laser"] = "Lazer",
+  ["light"] = "Işık",
+  ["lowtech"] = "Basit Teknoloji",
+  ["lunarbase"] = "Ay Üssü",
+  ["lunari"] = "Lunari",
+  ["macabre"] = "Dehşet",
+  ["machines"] = "Makineler",
+  ["madness"] = "Delilik",
+  ["magma"] = "Magma",
+  ["mantizi"] = "Mantizi",
+  ["mantizivilla"] = "Mantizi Villası",
+  ["mantizivillage"] = "Mantizi Köyü",
+  ["market"] = "Pazar",
+  ["mech"] = "Mech",
+  ["mechanical"] = "Mekanik",
+  ["medbay"] = "Revir",
+  ["medical"] = "Tıbbi",
+  ["metallic"] = "Metalik",
+  ["mining"] = "Madencilik",
+  ["misc"] = "Çeşitli",
+  ["modernalpine"] = "Modern Dağ",
+  ["moderncheckered"] = "Modern Damalı",
+  ["monstrous"] = "Canavarımsı",
+  ["mushroompatch"] = "Mantar Bölgesi",
+  ["musical"] = "Müzik",
+  ["natural"] = "Doğal",
+  ["nature"] = "Doğa",
+  ["neon"] = "Neon",
+  ["nightar"] = "Nightar",
+  ["nightarblacksmith"] = "Nightar Demirci",
+  ["nightarcastle"] = "Nightar Kalesi",
+  ["nightarvillage"] = "Nightar Köyü",
+  ["nocxium"] = "Nocxium",
+  ["novakid"] = "Novakid",
+  ["novakidbasket"] = "Novakid Sepeti",
+  ["novakidvillage"] = "Novakid Köyü",
+  ["oasis"] = "Vaha",
+  ["object"] = "Nesne",
+  ["ocean"] = "Okyanus",
+  ["odd"] = "Tuhaf",
+  ["outdoor"] = "Açık Hava",
+  ["outpost"] = "Karakol",
+  ["painting"] = "Tablo",
+  ["parlor"] = "Salon",
+  ["peacekeeper"] = "Barış Muhafızı",
+  ["peglaci"] = "Peglaci",
+  ["peglacivillage"] = "Peglaci Köyü",
+  ["penumbrite"] = "Penumbrite",
+  ["phox"] = "Phox",
+  ["plants"] = "Bitkiler",
+  ["power"] = "Güç",
+  ["precursor"] = "Precursor",
+  ["pretty"] = "Güzel",
+  ["primal"] = "İlkel",
+  ["prism"] = "Prizma",
+  ["prison"] = "Hapishane",
+  ["pristine"] = "Kusursuz",
+  ["protectorate"] = "Protectorate",
+  ["psionics"] = "Psiyonik",
+  ["pyreite"] = "Pyreite",
+  ["radiation"] = "Radyasyon",
+  ["radien"] = "Radien",
+  ["radioactive"] = "Radyoaktif",
+  ["rails"] = "Raylar",
+  ["research"] = "Araştırma",
+  ["rich"] = "Zengin",
+  ["rococo"] = "Rokoko",
+  ["roman"] = "Roma",
+  ["rounded"] = "Yuvarlak",
+  ["rust"] = "Pas",
+  ["rusted"] = "Paslı",
+  ["saloon"] = "Meyhane",
+  ["sandstone"] = "Kumtaşı",
+  ["science"] = "Bilim",
+  ["scienceoutpost"] = "Bilim Karakolu",
+  ["scorched"] = "Kavrulmuş",
+  ["sea"] = "Deniz",
+  ["serene"] = "Sakin",
+  ["shadow"] = "Gölge",
+  ["ship"] = "Gemi",
+  ["sign"] = "Tabela",
+  ["skath"] = "Skath",
+  ["skathoceancity"] = "Skath Okyanus Şehri",
+  ["skellie"] = "İskelet",
+  ["slime"] = "Balçık",
+  ["slimenpc"] = "Balçık NPC",
+  ["slimenpchuman"] = "İnsansı Balçık NPC",
+  ["slimeperson"] = "Balçık İnsanı",
+  ["slimevillage"] = "Balçık Köyü",
+  ["sloppy"] = "Özensiz",
+  ["smart"] = "Akıllı",
+  ["space"] = "Uzay",
+  ["spooky"] = "Tekinsiz",
+  ["spring"] = "Bahar",
+  ["station"] = "İstasyon",
+  ["statue"] = "Heykel",
+  ["steampunk"] = "Steampunk",
+  ["steamspring"] = "Steamspring",
+  ["storage"] = "Depolama",
+  ["survival"] = "Hayatta Kalma",
+  ["sushibar"] = "Suşi Barı",
+  ["swamp"] = "Bataklık",
+  ["sweets"] = "Tatlılar",
+  ["table"] = "Masa",
+  ["tables"] = "Masalar",
+  ["tar"] = "Katran",
+  ["tech"] = "Tech",
+  ["technology"] = "Teknoloji",
+  ["telebrium"] = "Telebrium",
+  ["tenebrhae"] = "Tenebrhae",
+  ["tent"] = "Çadır",
+  ["thelusian"] = "Thelusian",
+  ["thelusiandesk"] = "Thelusian Masası",
+  ["thickjungle"] = "Sık Tropik Orman",
+  ["tier2"] = "Kademe 2",
+  ["tier3"] = "Kademe 3",
+  ["tool"] = "Alet",
+  ["toxic"] = "Zehirli",
+  ["trap"] = "Tuzak",
+  ["traveller"] = "Gezgin",
+  ["trianglium"] = "Trianglium",
+  ["twilek"] = "Twi'lek",
+  ["valuable"] = "Değerli",
+  ["vehicle"] = "Araç",
+  ["veluu"] = "Veluu",
+  ["volcanic"] = "Volkanik",
+  ["wasteland"] = "Çorak Dünya",
+  ["weathered"] = "Yıpranmış",
+  ["weird"] = "Garip",
+  ["wired"] = "Kablolu",
+  ["wizard"] = "Büyücü",
+  ["wood"] = "Ahşap",
+  ["wreck"] = "Enkaz",
+  ["wtf"] = "Bu da Ne?",
+  ["xi"] = "X'ian",
+  ["xithricite"] = "Xithricite",
+  ["zerchesium"] = "Zerchesium",
+}
+
+function init ()
+	self = config.getParameter("scanSettings",{maxRange=15,cooldownTime=1.0})
+	self.cooldownTimer = self.cooldownTime
+	activeItem.setScriptedAnimationParameter("pingDetectConfig", config.getParameter("pingDetectConfig"))
+end
+
+function updateAim()
+	local aim=activeItem.ownerAimPosition()
+	self.aimAngle, self.aimDirection = activeItem.aimAngleAndDirection(0, aim)
+	activeItem.setFacingDirection(self.aimDirection)
+	return aim
+end
+
+function update(dt, fireMode, shiftHeld)
+	self.cooldownTimer = math.max(self.cooldownTimer - dt, 0.0)
+
+	local position = updateAim()
+	local target = world.objectAt(position)
+
+	local rangecheck = world.magnitude(mcontroller.position(), position) <= self.maxRange and not world.lineTileCollision(vec2.add(mcontroller.position(), activeItem.handPosition(self.baseOffset)), position)
+	local firing=fireMode=="primary"-- or fireMode=="alt"--it's onehanded.
+
+	if rangecheck then
+		if target then
+			activeItem.setCursor("/cursors/chargeready.cursor")
+		else
+			activeItem.setCursor("/cursors/chargeidle.cursor")
+		end
+	else
+		activeItem.setCursor("/cursors/reticle0.cursor")
+	end
+
+	if self.cooldownTimer == 0 then
+		if rangecheck and target then
+			if firing then
+				playSound("fire")
+				self.cooldownTimer = self.cooldownTime
+				tags=world.getObjectParameter(target,"colonyTags")
+				local message="^cyan;Etiketler^reset;:\r\n"
+				if not tags or #tags==0 then
+					message="^red;Etiket yok^reset;."
+				else
+					for _,tag in pairs(tags) do
+						message=message..(tagLabels[tag] or tag).."^reset;\r\n"
+					end
+				end
+
+				world.spawnStagehand(position, "fugenericentitysaystagehand", {messageData={targetId=target,message=message}})
+			end
+		else
+			if firing then
+				self.cooldownTimer = self.cooldownTime
+				playSound("error")
+			end
+		end
+	end
+end
+
+
+function playSound(soundKey)
+	if animator.hasSound(soundKey) then
+		animator.playSound(soundKey)
+	end
+end

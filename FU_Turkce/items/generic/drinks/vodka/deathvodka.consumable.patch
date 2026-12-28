@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A booze that increases shadow resistance.\n^red;Drunk^gray;, ^cyan;+^white;30% ^pink;Shadow ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gölge direncini artıran bir içki.\n^red;Sarhoş^gray;, ^cyan;+^white;%30 ^pink;Gölge ^cyan;Direnci ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A booze that increases shadow resistance.\r\n^red;Drunk^gray;, ^cyan;+^white;30% ^pink;Shadow ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gölge direncini artıran bir içki.\n^red;Sarhoş^gray;, ^cyan;+^white;%30 ^pink;Gölge ^cyan;Direnci ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Doom Vodka"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kıyamet Votkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/category",
+      "value": "Dr.Beeman's Bees"
+    },
+    {
+      "op": "replace",
+      "path": "/category",
+      "value": "Dr. Beeman'ın Arıları"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This is the Bee Movie script. Over and over again."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu, Arı Filmi'nin senaryosu. Tekrar tekrar yazılmış."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "All About Bees"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Arılar Hakkında Her Şey"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

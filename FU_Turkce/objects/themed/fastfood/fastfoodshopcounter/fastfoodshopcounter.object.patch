@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "Floran yemeğinin yanında Trictus oyuncağı da istiyooor!"
+      "value": "Floran yemeğinin yanında Trictus oyuncağı da issstiyor!"
     }
   ],
   [
@@ -105,6 +105,46 @@
       "op": "replace",
       "path": "/novakidDescription",
       "value": "Şu zavallı kasiyerlere rol yapmak zorunda olmadıklarını söylemek isterim ama başlarını belaya sokmaktan korkarım."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

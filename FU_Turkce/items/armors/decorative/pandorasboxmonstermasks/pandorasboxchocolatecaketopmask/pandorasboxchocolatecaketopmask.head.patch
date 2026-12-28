@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Before you ask, no, it isn't edible."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sormadan söyleyeyim, yenmiyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Chocolate Caketop Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çikolatalı Caketop Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

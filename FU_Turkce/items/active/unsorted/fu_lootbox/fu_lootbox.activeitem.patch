@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/category",
+      "value": "^green;Now just $19.95!^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/category",
+      "value": "^green;Şimdi yalnızca $19.95!^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Click a gift box to select reward category."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ödül kategorisini seçmek için bir hediye kutusuna tıkla."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Loot Box"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ganimet Kutusu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Tohumlardan genleri verimli biçimde çıkarmak için kullanılan, kuantum teknolojili bir Gelişmiş Xeno Laboratuvarı."
+      "value": "Kuantum teknolojisiyle tohumlardan verimli bir şekilde gen çıkaran Gelişmiş Xeno Laboratuvarı."
     }
   ],
   [
@@ -26,13 +26,78 @@
   [
     {
       "op": "test",
-      "path": "/category",
-      "value": "^orange;Extraction Device^reset;"
+      "path": "/rarity",
+      "value": "Legendary"
     },
     {
-      "op": "replace",
-      "path": "/category",
-      "value": "^orange;Çıkarma Cihazı^reset;"
+      "op": "test",
+      "path": "/slotCount",
+      "value": 12
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "slotCountLabel": "12 yuva"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/slotCount",
+      "value": 12
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/slotCount",
+      "value": 12
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/slotCountLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/slotCountLabel",
+      "value": "12 yuva"
     }
   ]
 ]

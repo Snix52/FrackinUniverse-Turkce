@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Stalker's Hood"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İz Sürücü Kapüşonu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Deadly hood. Armor that really demands attenSHUN!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ölümcül kapüşon. Bu zırhı görünce... HAZIR OL!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

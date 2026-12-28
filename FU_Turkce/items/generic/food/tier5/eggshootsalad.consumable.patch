@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Eggshoot ve feathercrown'dan yapılmış sade ama doyurucu bir salata. ^green;Tür: Sebze^reset;"
+      "value": "Yumurta Fidanı ve Taçtüyünden yapılmış sade ama doyurucu bir salata. ^green;Tür: Sebze^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Eggshoot Salad"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yumurta Fidanı Salatası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Yumurta Fidan Salatası"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yumurta Fidanı Salatası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

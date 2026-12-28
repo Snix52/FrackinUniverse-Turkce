@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Generates an infinite amount of beer."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sonsuz miktarda bira üretir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Precursor Beer Generator"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Precursor Bira Üreteci"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

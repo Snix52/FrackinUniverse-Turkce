@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A mass of cloth draped over the shoulder and around the hips. +^green;10^reset;% Energy Regen."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Omuzdan dökülüp kalçayı saran bol kumaş. +%^green;10^reset; Enerji Yenilenmesi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Draped Top"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Dökümlü Üst"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

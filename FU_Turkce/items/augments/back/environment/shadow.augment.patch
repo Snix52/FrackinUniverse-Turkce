@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Shadow Resist I"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Gölge Direnci I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Provides +10% Shadow Resist"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%10 Gölge Direnci sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Shadow Resist I"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gölge Direnci I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

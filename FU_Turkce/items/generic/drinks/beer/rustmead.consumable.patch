@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Rust Mead"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Paslı Bal Şarabı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A Glitch favorite.\n^cyan;+^white;4 ^cyan;Defense ^gray;(^white;1m^gray;)\n^white;35% ^red;Slow ^gray;, ^red;Drunk ^gray;(^white;30s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Glitchlerin gözdesi.\n^cyan;+^white;4 ^cyan;Savunma ^gray;(^white;1 dk^gray;)\n^white;%35 ^red;Yavaşlık^gray;, ^red;Sarhoş ^gray;(^white;30 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A Glitch favorite.\r\n^cyan;+^white;4 ^cyan;Defense ^gray;(^white;1m^gray;)\r\n^white;35% ^red;Slow ^gray;, ^red;Drunk ^gray;(^white;30s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Glitchlerin gözdesi.\n^cyan;+^white;4 ^cyan;Savunma ^gray;(^white;1 dk^gray;)\n^white;%35 ^red;Yavaşlık^gray;, ^red;Sarhoş ^gray;(^white;30 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A magic girl with a staff. Provides ^pink;Shadow Taint and Caliginous Gas Immunity^reset;, and 5% reduced fuel costs."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Asalı bir büyücü kız. ^pink;Gölge Lekesi ve Caliginous Gazına karşı bağışıklık^reset; sağlar ve yakıt tüketimini %5 azaltır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Magical Girl Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Büyücü Kız Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

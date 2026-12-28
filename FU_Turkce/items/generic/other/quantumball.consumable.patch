@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Precursor device that warps the flow of time."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Zamanın akışını değiştiren Precursor aygıtı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Precursor Quantum Node"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Precursor Kuantum Düğümü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

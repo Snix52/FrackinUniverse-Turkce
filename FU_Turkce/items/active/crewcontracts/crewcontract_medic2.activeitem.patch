@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a trained medic to help keep you alive and kicking."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Hayatta kalmana yardım edecek eğitimli bir sıhhiyeci tutar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Medic Contract II"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sıhhiyeci Sözleşmesi II"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

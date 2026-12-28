@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires an engineer to increase ship speed by 3.75 and reduce fuel costs by 10%. Also provides special coffee."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gemi hızını 3,75 artıran ve yakıt tüketimini %10 azaltan bir mühendis tutar. Özel kahve de verir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Engineer Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Mühendis Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Odun, kömür veya Energiwood yakan bir güç kaynağı. ^orange;4W^reset; değerine kadar güç üretir; tüketim hızı yakıt türüne bağlıdır. ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
+      "value": "Odun, kömür veya Energiwood yakarak en fazla ^orange;4W^reset; güç üretir. Tüketim hızı yakıt türüne bağlıdır. ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
     }
   ],
   [
@@ -21,6 +21,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^cyan;Alternatör^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

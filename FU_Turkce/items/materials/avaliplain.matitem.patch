@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Plain paneling, because sometimes less is more."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bazen azı çoğudur: sade panel kaplama."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Plain Panels"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Düz Paneller"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

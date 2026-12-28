@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A bioluminescent light that matches a slime's body color. ^#5500ff;Defaults to bluish purple on non-slimes.^reset; Air supply."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Balçığın vücut rengine uyan biyolojik ışık. ^#5500ff;Diğer ırklarda mavimsi mor yanar.^reset; Hava sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Slime Glow Growth"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Balçık Işık Uzantısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

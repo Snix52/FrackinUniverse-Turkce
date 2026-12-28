@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Mercury is the only metal that is liquid at standard temperatures and pressures. Caution: Toxic\n^green;Extractable^reset;, ^yellow;Centrifugable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Cıva standart sıcaklık ve basınçta sıvı olan tek metaldir. Dikkat: Zehirli\n^green;Çıkarılabilir^reset;, ^yellow;Santrifüjlenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Mercury is the only metal that is liquid at standard temperatures and pressures. Caution: Toxic\r\n^green;Extractable^reset;, ^yellow;Centrifugable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Cıva standart sıcaklık ve basınçta sıvı olan tek metaldir. Dikkat: Zehirli\n^green;Çıkarılabilir^reset;, ^yellow;Santrifüjlenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mercury"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Cıva"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

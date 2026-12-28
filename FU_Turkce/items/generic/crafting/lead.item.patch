@@ -22,5 +22,36 @@
       "path": "/description",
       "value": "Kurşun ^gray;Pb^reset;, yaygın metallerden daha yoğun olmasıyla öne çıkar; radyasyondan korunmak için idealdir ama zehirlidir."
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Bir blok kurşun."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kurşun ^gray;Pb^reset;, yaygın metallerden daha yoğun olmasıyla öne çıkar; radyasyondan korunmak için idealdir ama zehirlidir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
   ]
 ]

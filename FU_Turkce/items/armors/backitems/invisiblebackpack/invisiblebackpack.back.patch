@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hide those ugly EPPs with this handy item!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu kullanışlı eşyayla çirkin EPP'leri gizle!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Invisible Backpack"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Görünmez Sırt Çantası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -1,0 +1,81 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/floranDescription",
+      "value": "Ready to sssnap."
+    },
+    {
+      "op": "replace",
+      "path": "/floranDescription",
+      "value": "Çıt desssen kırılacak."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Statement. Compressed junk metal."
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "Tespit. Sıkıştırılmış hurda metal."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Brittle Junk"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kırılgan Hurda"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A block of rusted junk.\n^green;Extractable^reset;, ^orange;Crushable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Paslı hurda bloğu.\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A block of rusted junk.\r\n^green;Extractable^reset;, ^orange;Crushable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Paslı hurda bloğu.\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

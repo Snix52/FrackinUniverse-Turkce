@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "2000 pixels compressed into a voxel. Now with easy decompress."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tek voksele sıkıştırılmış 2000 Pixel. Artık kolayca açılabilir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "2k Voxel (EZ)"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "2k Voksel (Kolay)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

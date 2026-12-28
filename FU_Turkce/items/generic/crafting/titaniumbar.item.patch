@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Titanium Bar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Titanyum Külçesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Titanyum Külçe"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Titanyum Külçesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ore for titanium bars is primarily found on planets orbiting temperate stars."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Titanyum Külçesi için gereken cevher en çok ılıman yıldızların gezegenlerinde bulunur."
+    }
+  ]
+]

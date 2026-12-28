@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A key part of most reactors, keeping energy contained and stored."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Çoğu reaktörün temel parçasıdır. Enerjiyi hapsedip depolar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Reactormagnet"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Reaktör Mıknatısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

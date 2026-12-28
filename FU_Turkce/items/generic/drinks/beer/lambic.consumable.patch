@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A bottle of grape-infused lambic!\n^cyan;+^white;3 ^cyan;Defense ^gray;(^white;45s^gray;)\n^white;35% ^red;Slow ^gray;(^white;10s^gray;)\n^red;Drunk ^gray;(^white;25s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir şişe üzümle demlenmiş lambik bira!\n^cyan;+^white;3 ^cyan;Savunma ^gray;(^white;45 sn^gray;)\n^white;%35 ^red;Yavaşlık ^gray;(^white;10 sn^gray;)\n^red;Sarhoş ^gray;(^white;25 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A bottle of grape-infused lambic!\r\n^cyan;+^white;3 ^cyan;Defense ^gray;(^white;45s^gray;)\r\n^white;35% ^red;Slow ^gray;(^white;10s^gray;)\r\n^red;Drunk ^gray;(^white;25s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir şişe üzümle demlenmiş lambik bira!\n^cyan;+^white;3 ^cyan;Savunma ^gray;(^white;45 sn^gray;)\n^white;%35 ^red;Yavaşlık ^gray;(^white;10 sn^gray;)\n^red;Sarhoş ^gray;(^white;25 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Grape Lambic"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Üzümlü Lambik"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

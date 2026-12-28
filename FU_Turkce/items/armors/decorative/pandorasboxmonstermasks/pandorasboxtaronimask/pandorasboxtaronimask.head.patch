@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Early versions of its materials utilized real tar, but it proved to be unpopular."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İlk sürümlerinde gerçek katran kullandık ama pek tutulmadı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Taroni Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Taroni Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

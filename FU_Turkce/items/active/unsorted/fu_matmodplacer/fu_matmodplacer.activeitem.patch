@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Primary^reset;: Place Foreground\n^yellow;Secondary^reset;: Place Background\n^cyan;Shift + Primary^reset;: Select Mod\n^yellow;Shift + Secondary^reset;: Change Mode"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;Sol tık^reset;: Ön plana yerleştir\n^yellow;Sağ tık^reset;: Arka plana yerleştir\n^cyan;Shift + Sol tık^reset;: Kaplama seç\n^yellow;Shift + Sağ tık^reset;: Mod değiştir"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Primary^reset;: Place Foreground\r\n^yellow;Secondary^reset;: Place Background\r\n^cyan;Shift + Primary^reset;: Select Mod\r\n^yellow;Shift + Secondary^reset;: Change Mode"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;Sol tık^reset;: Ön plana yerleştir\n^yellow;Sağ tık^reset;: Arka plana yerleştir\n^cyan;Shift + Sol tık^reset;: Kaplama seç\n^yellow;Shift + Sağ tık^reset;: Mod değiştir"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Material Mod Placer"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Malzeme Kaplama Aleti"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

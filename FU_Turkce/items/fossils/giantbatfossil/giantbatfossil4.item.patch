@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A fossilised Vampiradon lower body."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Fosilleşmiş Vampiradon bacakları."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Vampiradon legs"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Vampiradon Bacakları"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

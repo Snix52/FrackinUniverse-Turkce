@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Ahşap Santrifüjün elektrikle çalışan yükseltilmiş sürümüdür; sıvı içeren maddeleri daha verimli işler. ^cyan;^orange;4W ^cyan;güç gerektirir.^reset;"
+      "value": "Ahşap Santrifüjün elektrikli modeli. Sıvılardan daha verimli madde ayırır. ^cyan;^orange;4W ^cyan;güç gerekir.^reset;"
     }
   ],
   [
@@ -38,13 +38,41 @@
   [
     {
       "op": "test",
-      "path": "/category",
-      "value": "^orange;Centrifuge^reset;"
+      "path": "/rarity",
+      "value": "common"
     },
     {
-      "op": "replace",
-      "path": "/category",
-      "value": "^orange;Santrifüj^reset;"
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

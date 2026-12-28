@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Metal parçalarına dikkat ederseniz şaşırtıcı derecede lezzetli bir yahni. ^yellow;Tür: Robot Yemeği^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Automato Stew"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Otomates Yahnisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Domatesli Güveç"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Otomates Yahnisi"
+    }
   ]
 ]

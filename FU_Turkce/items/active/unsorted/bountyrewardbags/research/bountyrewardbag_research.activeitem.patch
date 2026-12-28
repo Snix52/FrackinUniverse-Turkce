@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A data disk containing research seized from an illegal Miniknog blacksite. You can put it to better use. Maybe."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Miniknog'un yasadışı gizli tesisinden ele geçirilen araştırmaları içeren veri diski. Sen daha iyi değerlendirirsin. Belki."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Illicit Research Disk"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kaçak Araştırma Diski"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

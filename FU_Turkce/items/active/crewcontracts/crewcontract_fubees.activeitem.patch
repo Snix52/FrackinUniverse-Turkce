@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "BZZ BZZZ! BEE ENGINES PROVIDE 2 SHIP SPEED! ^yellow;BEES DON'T STING^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "VIZZ VIZZZ! ARI MOTORLARI GEMİ HIZINI 2 ARTIRIR! ^yellow;ARILAR SOKMAZ^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Beeguy Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Arıcı Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

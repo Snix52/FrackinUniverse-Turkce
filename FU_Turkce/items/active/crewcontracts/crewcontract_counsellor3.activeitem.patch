@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Master brain-healer-guy. Reduces madness effects up to 65%. Reduces fuel costs by 2%."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Beyinleri iyileştiren usta bir tip. Deliliğin etkilerini %65’e kadar, yakıt tüketimini %2 azaltır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ship Psychiatrist Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gemi Psikiyatristi Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

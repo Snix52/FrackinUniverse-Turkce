@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Allows a X'i to walk on top of liquids.  ^green;+2 Gene production^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "X'i ırkının sıvıların üstünde yürümesini sağlar.  ^green;+2 Gen üretimi^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "X'ian Water Repulsor"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "X'ian Su İtici"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

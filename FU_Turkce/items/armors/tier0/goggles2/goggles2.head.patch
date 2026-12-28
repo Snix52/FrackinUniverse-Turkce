@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Raised goggles look friendlier. +^green;5^reset;% Knockback Resist."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Alna kaldırılmış gözlük daha dostça görünür. +%^green;5^reset; Geri Tepme Direnci."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Dr.Horrible Goggles"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Dr. Horrible Gözlüğü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

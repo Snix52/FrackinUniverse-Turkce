@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Suitable for a rebel without a cause."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sebepsiz bir asiye yakışır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Elite Shorts"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Seçkin Şort"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

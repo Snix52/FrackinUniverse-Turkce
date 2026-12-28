@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Oculemon ve irin eriğinden yapılmış baharatlı sıcak bir içecek. Nefis! ^green;Tür: Meyveler^reset;"
+      "value": "Osa Limonu ve İrin Eriğinden yapılmış baharatlı sıcak bir içecek. Nefis! ^green;Tür: Meyveler^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cyanider"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Siyanürlü Şıra"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Siyanür"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Siyanürlü Şıra"
     }
   ]
 ]

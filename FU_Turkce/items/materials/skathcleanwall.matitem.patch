@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Clean, smooth tethyde walls."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Pürüzsüz, temiz Tethyde duvarlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Smooth Tethyde Wall"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Pürüzsüz Tethyde Duvarı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

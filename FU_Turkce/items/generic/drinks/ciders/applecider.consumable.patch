@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hard Apple Cider"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Elma Şarabı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A bottle of apple cider!\n^cyan;+^white;3 ^cyan;Defense ^gray;(^white;45s^gray;)\n^white;35% ^red;Slow ^gray;, ^red;Drunk ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir şişe elma şarabı!\n^cyan;+^white;3 ^cyan;Savunma ^gray;(^white;45 sn^gray;)\n^white;%35 ^red;Yavaşlık^gray;, ^red;Sarhoş ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A bottle of apple cider!\r\n^cyan;+^white;3 ^cyan;Defense ^gray;(^white;45s^gray;)\r\n^white;35% ^red;Slow ^gray;, ^red;Drunk ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir şişe elma şarabı!\n^cyan;+^white;3 ^cyan;Savunma ^gray;(^white;45 sn^gray;)\n^white;%35 ^red;Yavaşlık^gray;, ^red;Sarhoş ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

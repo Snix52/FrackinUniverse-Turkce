@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Bu tatsız donutun çekici görünüşüne aldanan çok kişi oldu. ^orange;Tür: Sebze + Süt Ürünü + Yumurta + Şeker^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Wartweed Jam Donut"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Siğil Otu Reçelli Donut"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Siğil Reçelli Çörek"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Siğil Otu Reçelli Donut"
+    }
   ]
 ]

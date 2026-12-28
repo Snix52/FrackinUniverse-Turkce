@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A commoner's skirt and sandals. Gives +^green;0.3^reset; Health Regen."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıradan halkın eteği ve sandaletleri. +^green;0,3^reset; Can Yenilenmesi sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Plebeian Skirt"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Halk Eteği"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

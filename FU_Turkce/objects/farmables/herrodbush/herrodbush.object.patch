@@ -2,18 +2,6 @@
   [
     {
       "op": "test",
-      "path": "/category",
-      "value": "seed"
-    },
-    {
-      "op": "replace",
-      "path": "/category",
-      "value": "Tohum"
-    }
-  ],
-  [
-    {
-      "op": "test",
       "path": "/description",
       "value": "Provides immunity against Shadow."
     },
@@ -33,6 +21,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Herrod Çalısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
     }
   ]
 ]

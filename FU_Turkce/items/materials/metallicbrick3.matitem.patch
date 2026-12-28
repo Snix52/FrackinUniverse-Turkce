@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Metal trim for a ship. Includes painted gems."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gemi İçin Metal Kenar Süsü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Metallic Trim"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Metal kenar süsü."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

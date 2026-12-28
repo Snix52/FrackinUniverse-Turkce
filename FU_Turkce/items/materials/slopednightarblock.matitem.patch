@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fortified Nightarian construction."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Güçlendirilmiş Nightar yapısı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Sloped Nightar Ship Block"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Eğimli Nightar Gemi Bloğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

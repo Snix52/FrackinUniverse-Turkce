@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A skirt belonging to X'i war rebels. ^reset;+5%^reset; to Mental Protection."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "X'i savaşında isyancılara ait bir etek. ^reset;+%5^reset; Zihinsel Koruma."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "X'i Tailored Skirt"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "X'i Özel Dikim Eteği"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

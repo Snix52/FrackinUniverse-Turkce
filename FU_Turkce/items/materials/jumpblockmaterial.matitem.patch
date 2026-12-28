@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Jump Block"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Zıplama Bloğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A block that enhances the jumping power of the person standing on top of it."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Üzerinde duran kişinin zıplama gücünü artıran bir blok."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

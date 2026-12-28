@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Stores a sleek transport vehicle designed by Apex scientists."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Apex bilim insanlarının tasarladığı şık bir ulaşım aracı barındırır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Apex Hoverbike"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Apex Uçan Motosikleti"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

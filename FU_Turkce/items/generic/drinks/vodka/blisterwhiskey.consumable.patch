@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Blister Whiskey"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Blister Viskisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Lumpy, slimey, and glowy.\n^#800080;Glow ^gray;(^white;200s^gray;)\n^red;Drunk ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Topak topak, yapış yapış ve ışıl ışıl.\n^#800080;Parıltı ^gray;(^white;200 sn^gray;)\n^red;Sarhoş ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Lumpy, slimey, and glowy.\r\n^#800080;Glow ^gray;(^white;200s^gray;)\r\n^red;Drunk ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Topak topak, yapış yapış ve ışıl ışıl.\n^#800080;Parıltı ^gray;(^white;200 sn^gray;)\n^red;Sarhoş ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

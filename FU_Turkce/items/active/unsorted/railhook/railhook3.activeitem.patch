@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A tool of the ancients, blisteringly fast.\n\nSlow down with ^orange;Shift+Click^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kadimlerden kalma, inanılmaz hızlı bir alet.\n\n^orange;Shift+Tık^reset; ile yavaşla."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A tool of the ancients, blisteringly fast.\r\n\r\nSlow down with ^orange;Shift+Click^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kadimlerden kalma, inanılmaz hızlı bir alet.\n\n^orange;Shift+Tık^reset; ile yavaşla."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Precursor Rail Hook"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Precursor Ray Kancası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

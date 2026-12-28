@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This mask may help keep your head clean! (Spoilers: It doesn't.)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu maske kafanı temiz tutmana yardım edebilir! (Sonunu söyleyelim, etmiyor.)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cleanerbot Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Cleanerbot Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

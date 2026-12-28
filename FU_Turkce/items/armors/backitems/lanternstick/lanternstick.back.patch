@@ -14,6 +14,18 @@
   [
     {
       "op": "test",
+      "path": "/description",
+      "value": "Kullanışlı bi ışığa ne dersin. Maceracılar için olmazsa olmaz!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ellerini serbest bırakırken ışık sağlar. Maceraya çıkarken vazgeçilmez bir aksesuar!"
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/shortdescription",
       "value": "Lantern Stick"
     },
@@ -21,6 +33,37 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Fener Çubuğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fener Sopası"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Fener Çubuğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
     }
   ]
 ]

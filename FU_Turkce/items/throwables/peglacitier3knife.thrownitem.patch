@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The gyroscopically stable blade can be banked off walls."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Jiroskopla dengelenen bıçak duvarlardan sektirilebilir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ricoshave"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sekentıraş"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

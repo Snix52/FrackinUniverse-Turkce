@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Tuzlu et yemeklerinin tadını tamamlayan keskin bir sos. ^green;Tür: Sebze^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Relish"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Reliş Sosu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Reliş Sos"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Reliş Sosu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
   ]
 ]

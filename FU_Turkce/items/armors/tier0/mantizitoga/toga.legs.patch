@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A mid-length, fine fabric covering for one's legs."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bacakları örten orta uzunlukta ince kumaş."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Toga Bottom"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Toga Altı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

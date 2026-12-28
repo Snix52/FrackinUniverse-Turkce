@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Delicious spirits infused with raw chaos. And you're going to drink it.\n^pink;Shadow Taint ^cyan;Immunity^gray;, ^red;Drunk ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Saf kaosla aşılanmış leziz bir içki. Sen de bunu içeceksin.\n^pink;Gölge Lekesi ^cyan;Bağışıklığı^gray;, ^red;Sarhoş ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Delicious spirits infused with raw chaos. And you're going to drink it.\r\n^pink;Shadow Taint ^cyan;Immunity^gray;, ^red;Drunk ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Saf kaosla aşılanmış leziz bir içki. Sen de bunu içeceksin.\n^pink;Gölge Lekesi ^cyan;Bağışıklığı^gray;, ^red;Sarhoş ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Shadow Spirits"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gölge İçkisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

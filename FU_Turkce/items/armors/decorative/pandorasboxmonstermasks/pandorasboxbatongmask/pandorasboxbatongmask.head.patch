@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The mask's tongue is textured just like the real thing!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Maskenin dilinin dokusu gerçeğiyle aynı!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Batong Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Batong Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

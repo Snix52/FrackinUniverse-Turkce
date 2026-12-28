@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Amazing energy production! Also lowers your rate of descent during falls."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İnanılmaz enerji üretimi! Düşüşünü de yavaşlatır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Wizard's Cap"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Büyücü Külahı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Dude. 4% reduced fuel costs. Rock on."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Dostum. Yakıt tüketimi %4 azalır. Rock'a devam!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "80s Metalhead Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "80’lerin Metalcisi Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

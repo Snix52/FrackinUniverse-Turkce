@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Just as light as the real thing (We are not responsible if this product blows off your face in the wind.)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gerçeği kadar hafif. (Ürün rüzgârda yüzünüzden uçarsa sorumluluk kabul etmiyoruz.)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Skimbus Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Skimbus Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

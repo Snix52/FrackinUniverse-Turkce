@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Weaponized orange grav-liquid container."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Silaha dönüştürülmüş turuncu kütleçekim sıvısı kabı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Anti-Gravity Bomb"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Karşı Yerçekimi Bombası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

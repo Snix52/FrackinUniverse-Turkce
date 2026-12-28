@@ -1,0 +1,90 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "NXOR Gate (3 inputs)"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "NXOR Kapısı (3 Girişli)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/floranDescription",
+      "value": "A /'NXOR'/ gate. Remainsss on unlesss an odd number of inputsss are on, and the ressst off."
+    },
+    {
+      "op": "replace",
+      "path": "/floranDescription",
+      "value": "/'NXOR'/ kapısı. Sssadece tek sayıda giriş açık, diğerleri kapalıysa kapanır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Observation. A /'NXOR'/ gate. Remains on unless an odd number of inputs are on, and the rest off."
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "Gözlem. Bir /'NXOR'/ kapısı. Tek sayıda girişin açık ve kalanların kapalı olduğu durumlar dışında açık kalıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A /'NXOR'/ gate. Remains on unless an odd number of inputs are on, and the rest off."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "NXOR kapısı, açık giriş sayısı çiftse (sıfır dâhil) sinyal verir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

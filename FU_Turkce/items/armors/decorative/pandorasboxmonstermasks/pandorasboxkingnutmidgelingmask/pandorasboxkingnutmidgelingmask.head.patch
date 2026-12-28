@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The mask's tuft is more durable than the real thing."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Maskenin püskülü gerçeğinden daha sağlam."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "King Nutmidgeling Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kral Nutmidgeling Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

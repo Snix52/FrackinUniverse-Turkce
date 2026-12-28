@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Looks pretty cute and comfortable to wear."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Epey sevimli ve rahat görünüyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Maid Headband"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hizmetçi Saç Bandı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

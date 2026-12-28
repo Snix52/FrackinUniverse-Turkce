@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Because we all know what cats like to do to ornaments..."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kedilerin süslerle ne yapmayı sevdiğini hepimiz biliyoruz..."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Glass Ball"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Cam Top"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

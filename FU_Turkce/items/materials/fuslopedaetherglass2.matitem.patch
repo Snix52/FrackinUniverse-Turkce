@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "I can see my reflection... it's hideous!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yansımamı görebiliyorum... korkunç görünüyorum!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Sloped Aether Glass"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Eğimli Aether Camı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

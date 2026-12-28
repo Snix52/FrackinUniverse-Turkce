@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mild Ale"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hafif Bira"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A bottle of mild ale. The alcohol content is around 5%.\n^cyan;+^white;3 ^cyan;Defense ^gray;(^white;45s^gray;)\n^white;35% ^red;Slow ^gray;(^white;10s^gray;)\n^red;Buzzed ^gray;(^white;15s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir şişe hafif bira. Alkol oranı yaklaşık %5.\n^cyan;+^white;3 ^cyan;Savunma ^gray;(^white;45 sn^gray;)\n^white;%35 ^red;Yavaşlık ^gray;(^white;10 sn^gray;)\n^red;Çakırkeyif ^gray;(^white;15 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A bottle of mild ale. The alcohol content is around 5%.\r\n^cyan;+^white;3 ^cyan;Defense ^gray;(^white;45s^gray;)\r\n^white;35% ^red;Slow ^gray;(^white;10s^gray;)\r\n^red;Buzzed ^gray;(^white;15s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir şişe hafif bira. Alkol oranı yaklaşık %5.\n^cyan;+^white;3 ^cyan;Savunma ^gray;(^white;45 sn^gray;)\n^white;%35 ^red;Yavaşlık ^gray;(^white;10 sn^gray;)\n^red;Çakırkeyif ^gray;(^white;15 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

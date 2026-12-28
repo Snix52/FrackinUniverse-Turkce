@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Focus power, Daniel-san!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gücünü odakla, Daniel-san!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Headband of Warriors"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Savaşçıların Alın Bandı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

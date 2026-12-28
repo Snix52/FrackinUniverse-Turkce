@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Arctic Snowpants"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kutup Kar Pantolonu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Repels even the most extreme cold temperatures."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "En aşırı soğukları bile savuşturur."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

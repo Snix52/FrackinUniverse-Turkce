@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A loose-fitting warm coat that allows for easy movement."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Rahat harekete izin veren bol, sıcak bir palto."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Arctic Coat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kutup Paltosu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

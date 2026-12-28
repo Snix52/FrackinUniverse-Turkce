@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Thick gloves and little else. Gives +^green;5^reset;% Damage."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kalın eldivenler, bir de ufak tefek şeyler. +%^green;5^reset; Hasar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ruffian Gloves"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kabadayı Eldivenleri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

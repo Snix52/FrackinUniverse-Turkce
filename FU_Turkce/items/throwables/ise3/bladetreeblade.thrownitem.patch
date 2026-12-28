@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Sharp and super-duper fun! Extract it into titanium."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Keskin ve çok ama çok eğlenceli! Çıkarma işlemiyle Titanyum elde et."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Blade Tree Dart"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bıçak Ağacı Dartı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

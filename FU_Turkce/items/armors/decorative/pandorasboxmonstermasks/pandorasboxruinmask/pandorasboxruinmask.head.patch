@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "It may destroy worlds, but at least it makes for cool headwear right?..."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Dünyaları yok ediyor olabilir ama en azından havalı bir başlık oluyor, değil mi?..."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ruin Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ruin Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

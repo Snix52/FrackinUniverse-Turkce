@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A maid dress. Can even be worn over armour, just in case."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir hizmetçi elbisesi. Ne olur ne olmaz, zırhın üstüne bile giyilebilir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Maid Dress"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hizmetçi Elbisesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

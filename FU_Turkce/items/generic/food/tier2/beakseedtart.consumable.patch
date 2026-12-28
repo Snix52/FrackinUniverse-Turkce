@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Beakseed mevsiminde reçelleri değerlendirmek için ortaya çıkmış. ^green;Tür: Sebze Tatlısı^reset;"
+      "value": "Gaga Çekirdeği mevsiminde reçelleri değerlendirmek için ortaya çıkmış. ^green;Tür: Sebze Tatlısı^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Beakseed Tart"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gaga Çekirdeği Tartı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Gagatohumu Turtası"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gaga Çekirdeği Tartı"
     }
   ]
 ]

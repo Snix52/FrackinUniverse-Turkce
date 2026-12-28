@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Finely polished stone modular tile."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İnce işlenmiş taş modüler karo."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Nightarian Stone Plating"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Nightar Taş Kaplama"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

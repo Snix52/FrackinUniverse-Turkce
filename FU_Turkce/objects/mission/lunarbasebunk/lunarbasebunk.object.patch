@@ -10,5 +10,69 @@
       "path": "/slimepersonDescription",
       "value": "Böyle yataklar yerden tasarruf sağlar."
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Lunar Base Bunk"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ay Üssü Ranzası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "These cosy beds can stack on top of each other."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu rahat yataklar birbirinin üzerine yerleştirilebilir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
   ]
 ]

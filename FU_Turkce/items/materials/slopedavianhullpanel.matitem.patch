@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hull panels worthy of Avian praise. Very strong."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Avianların övgüsünü hak eden, çok sağlam gövde panelleri."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Avian Hull Panel"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Avian Gemi Kaplaması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

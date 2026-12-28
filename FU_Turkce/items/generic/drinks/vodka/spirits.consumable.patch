@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Bir şişe meyve aromalı damıtılmış içki!\n^white;35% ^red;Yavaşlık ^gray;, ^red;Sarhoş ^gray;(^white;10s^gray;)^reset;"
+      "value": "Bir şişe meyve aromalı damıtılmış içki!\n^white;%35 ^red;Yavaşlık^gray;, ^red;Sarhoş ^gray;(^white;10s^gray;)^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Bir şişe meyve aromalı damıtılmış içki!\n^white;35% ^red;Yavaşlık ^gray;, ^red;Sarhoş ^gray;(^white;10s^gray;)^reset;"
+      "value": "Bir şişe meyve aromalı damıtılmış içki!\n^white;%35 ^red;Yavaşlık^gray;, ^red;Sarhoş ^gray;(^white;10s^gray;)^reset;"
     }
   ],
   [
@@ -33,6 +33,25 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Damıtılmış İçki"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
     }
   ]
 ]

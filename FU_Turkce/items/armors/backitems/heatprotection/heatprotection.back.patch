@@ -14,6 +14,18 @@
   [
     {
       "op": "test",
+      "path": "/shortdescription",
+      "value": "Soğutma ÇKP Yükseltmesi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Soğutma EPP'si"
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/description",
       "value": "+20% Fire Resist. Helpful on ^cyan;mildly hot^reset; planets."
     },
@@ -21,6 +33,37 @@
       "op": "replace",
       "path": "/description",
       "value": "+20% Ateş Direnci. ^cyan;Hafif sıcak^reset; gezegenlerde faydalıdır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Bu yükseltme, ÇKP'nizin yeteneklerine soğuk hava üretimi ekler. ^red;Sıcak gezegenlerdeki^reset; faaliyetlere katkıda bulunur."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+20% Ateş Direnci. ^cyan;Hafif sıcak^reset; gezegenlerde faydalıdır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
     }
   ]
 ]

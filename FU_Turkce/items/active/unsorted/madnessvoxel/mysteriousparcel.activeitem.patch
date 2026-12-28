@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Post-marked directly to you at your current location. No return-to-sender. ^red;Origin unknown^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Üzerinde adın ve şu an bulunduğun yerin adresi var. İade adresi yok. ^red;Nereden geldiği bilinmiyor^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mysterious Parcel"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gizemli Paket"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

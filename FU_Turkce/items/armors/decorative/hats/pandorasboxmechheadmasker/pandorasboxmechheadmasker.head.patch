@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "You shouldn't have this. It is just to hide hair rather than force the player to wear a helmet."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu sende olmamalı. Oyuncuyu miğfer takmaya zorlamadan saçını gizlemeye yarar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mech Helmet Hider"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Mech Miğferi Gizleyici"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

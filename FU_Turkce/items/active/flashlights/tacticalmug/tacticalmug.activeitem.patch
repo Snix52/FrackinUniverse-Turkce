@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Infinite Beer + Flashlight. What could be better?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sonsuz bira + el feneri. Daha ne olsun?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Tacti-Cool Mug"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Taktik Havalı Kupa"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

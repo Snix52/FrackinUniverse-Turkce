@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Tight, cozy trousers favored by Peglaci laborers."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Peglaci işçilerinin sevdiği dar, rahat pantolon."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Tundra Pants"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Tundra Pantolonu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

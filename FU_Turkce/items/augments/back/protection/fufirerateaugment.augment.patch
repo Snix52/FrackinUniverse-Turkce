@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Fire Rate I"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Atış Hızı I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Decreases weapon reload time by -0.1s"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Silah doldurma süresi -0.1 sn"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fire Rate I"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Atış Hızı I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

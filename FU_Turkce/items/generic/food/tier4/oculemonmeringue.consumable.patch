@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "İçi ekşi oculemonla doldurulmuş, üzeri tatlı beze kaplı bir turta. ^orange;Tür: Etli Bitki, Süt Ürünü, Tatlı^reset;"
+      "value": "İçi ekşi Osa Limonuyla doldurulmuş, üzeri tatlı beze kaplı bir turta. ^orange;Tür: Etli Bitki, Süt Ürünü, Tatlı^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Oculemon Meringue"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Osa Limonlu Beze"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Osa Limon Bezesi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Osa Limonlu Beze"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

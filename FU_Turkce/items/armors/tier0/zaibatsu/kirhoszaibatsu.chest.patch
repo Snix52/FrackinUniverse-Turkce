@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Formal wear suitable for corporate affairs."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Şirket işleri için uygun resmî giysi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Zaibatsu Top"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Zaibatsu Üstü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

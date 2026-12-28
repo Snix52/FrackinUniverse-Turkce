@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "With its beady eyes, it could give you the upper hand in a staring contest!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Boncuk gözleriyle bakışma yarışında sana üstünlük sağlayabilir!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Petricub Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Petricub Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

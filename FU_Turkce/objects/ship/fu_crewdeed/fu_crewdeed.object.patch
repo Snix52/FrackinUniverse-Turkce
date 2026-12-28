@@ -20,7 +20,107 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "En az bir kapı, ışık kaynağı ve biraz mobilya bulunan kapalı bir odaya yerleştirerek ^yellow;Mürettebat +1^reset; kazan! ^red;Yalnızca BYOS^reset;"
+      "value": "Kapı, ışık kaynağı ve yatak bulunan kapalı bir odaya yerleştir. ^yellow;Mürettebat +1^reset; ^red;Yalnızca BYOS^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/deed/grumbleText/enclosedArea",
+      "value": "Area not enclosed"
+    },
+    {
+      "op": "replace",
+      "path": "/deed/grumbleText/enclosedArea",
+      "value": "Oda tamamen kapalı değil."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/deed/grumbleText/otherDeed",
+      "value": "Another deed in room"
+    },
+    {
+      "op": "replace",
+      "path": "/deed/grumbleText/otherDeed",
+      "value": "Odada başka bir tapu var."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/deed/grumbleText/tagCriteria",
+      "value": "Requires <tagAmount> more tiles of <tagName> objects"
+    },
+    {
+      "op": "replace",
+      "path": "/deed/grumbleText/tagCriteria",
+      "value": "Eksik: <tagAmount> blok (<tagName>)."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/deed/grumbleText/notShip",
+      "value": "Must be placed on your ship"
+    },
+    {
+      "op": "replace",
+      "path": "/deed/grumbleText/notShip",
+      "value": "Bunu gemine yerleştirmelisin."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/deed/grumbleText/notByos",
+      "value": "BYOS only"
+    },
+    {
+      "op": "replace",
+      "path": "/deed/grumbleText/notByos",
+      "value": "Yalnızca BYOS gemilerinde kullanılabilir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

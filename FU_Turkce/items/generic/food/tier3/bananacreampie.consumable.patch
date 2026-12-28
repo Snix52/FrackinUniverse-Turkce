@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Yemek için mi daha iyi, insanların yüzüne fırlatmak için mi? ^orange;Tür: Meyve, Süt Ürünü, Tatlı^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Banana Cream Pie"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Muz Kremalı Turta"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Muz Kremalı Pasta"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Muz Kremalı Turta"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
   ]
 ]

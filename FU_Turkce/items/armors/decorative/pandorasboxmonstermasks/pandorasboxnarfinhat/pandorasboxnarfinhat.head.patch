@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Careful not to poke someone's eye out!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Birinin gözünü çıkarmamaya dikkat et!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Narfin Helmet"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Narfin Miğferi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

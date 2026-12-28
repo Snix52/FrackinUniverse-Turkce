@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Lab-created and highly malleable metal that can serve many uses."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Laboratuvarda üretilen, kolayca şekil alan çok amaçlı bir metal."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Morphite Bar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Morphite Külçesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

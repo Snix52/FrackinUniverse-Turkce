@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Throws a swift dart that chills foes."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Düşmanları üşüten hızlı bir dart fırlatır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fanblade"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Pervane Bıçağı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

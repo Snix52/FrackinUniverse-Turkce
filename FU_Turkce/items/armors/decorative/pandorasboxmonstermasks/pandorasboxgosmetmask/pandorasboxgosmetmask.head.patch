@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A somewhat popular item among our Hylotl customers.. I wonder why?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Hylotl müşterilerimiz arasında epey gözde... Acaba neden?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Gosmet Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gosmet Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

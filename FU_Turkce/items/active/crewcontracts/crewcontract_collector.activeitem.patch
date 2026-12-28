@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Loves to hurl his balls at things until they crawl inside. Also provides a 2% fuel cost reduction and a useful ^green;Thorns effect.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yaratıklar içine girene dek onlara top atmaya bayılır. Yakıt tüketimini %2 azaltır ve yararlı bir ^green;Diken etkisi sağlar.^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Collector Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Koleksiyoncu Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

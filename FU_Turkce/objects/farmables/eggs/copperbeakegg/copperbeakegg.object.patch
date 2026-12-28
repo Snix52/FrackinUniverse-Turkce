@@ -2,18 +2,6 @@
   [
     {
       "op": "test",
-      "path": "/category",
-      "value": "farmBeastEgg"
-    },
-    {
-      "op": "replace",
-      "path": "/category",
-      "value": "Çiftlik Hayvanı Yumurtası"
-    }
-  ],
-  [
-    {
-      "op": "test",
       "path": "/description",
       "value": "Hatches into a tiny chick and matures into a Copperbeak. The adult Copperbeak produces copper."
     },
@@ -33,6 +21,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Bakırgaga Yumurtası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

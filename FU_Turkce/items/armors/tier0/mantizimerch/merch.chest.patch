@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Simple, multi-layered top made of delicate fabrics."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Narin kumaşlardan sade, çok katlı bir üst."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hawker's Top"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Seyyar Satıcı Üstü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

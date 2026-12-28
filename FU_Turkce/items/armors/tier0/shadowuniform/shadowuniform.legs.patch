@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Lead the fleet in style. Gives +^green;5^reset;% Shadow Resist."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Filoya şıklığınla önderlik et. +%^green;5^reset; Gölge Direnci."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Shadekin Bottoms"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Shadekin Pantolonu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A VERY high dosage of performance enhancers.\n^cyan;+^white;350% ^cyan;Run^gray;, ^cyan;+^white;150% ^cyan;Jump^gray;, ^cyan;Feather Fall ^gray;(^white;24s^gray;) ^blue;Madness Gain^reset; 3"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ÇOK yüksek dozda performans artırıcı.\n^cyan;+^white;%350 ^cyan;Koşu^gray;, ^cyan;+^white;%150 ^cyan;Zıplama^gray;, ^cyan;Tüy Düşüşü ^gray;(^white;24 sn^gray;) ^blue;Delilik Kazanımı^reset; 3"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A VERY high dosage of performance enhancers.\r\n^cyan;+^white;350% ^cyan;Run^gray;, ^cyan;+^white;150% ^cyan;Jump^gray;, ^cyan;Feather Fall ^gray;(^white;24s^gray;) ^blue;Madness Gain^reset; 3"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "ÇOK yüksek dozda performans artırıcı.\n^cyan;+^white;%350 ^cyan;Koşu^gray;, ^cyan;+^white;%150 ^cyan;Zıplama^gray;, ^cyan;Tüy Düşüşü ^gray;(^white;24 sn^gray;) ^blue;Delilik Kazanımı^reset; 3"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Uber-Stim"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Süper Uyarıcı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

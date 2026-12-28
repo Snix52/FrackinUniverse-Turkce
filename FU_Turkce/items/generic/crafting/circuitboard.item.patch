@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "It's a typical circuit board, used in many electronics."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Pek çok elektronik cihazda kullanılan sıradan bir devre kartı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Circuit Board"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Devre Kartı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

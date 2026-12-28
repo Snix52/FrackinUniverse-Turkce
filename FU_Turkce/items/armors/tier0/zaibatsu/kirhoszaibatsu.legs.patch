@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A formal skirt suitable for corporate affairs."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Şirket işleri için uygun resmî bir etek."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Zaibatsu Skirt"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Zaibatsu Eteği"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

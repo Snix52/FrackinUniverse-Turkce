@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "When the Mother whispers, a Fragment must obey. Consuming allows the Fragment to survive. Mother births the Fragment. Obey."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "Anne fısıldadığında Parça itaat etmeli. Tüketmek Parça'yı hayatta tutar. Anne Parça'yı doğurur. İtaat et."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A fragment reads"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir parçada şöyle yazıyor"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "Mother Whispers"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Anne Fısıldıyor"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

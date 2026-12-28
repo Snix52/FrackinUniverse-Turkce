@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The Pharitu hold their Centurions in high regard."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Pharitular Yüzbaşılarına büyük saygı duyar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Centurion Helmet"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yüzbaşı Miğferi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

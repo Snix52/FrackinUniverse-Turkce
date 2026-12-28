@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Suyu kaynatarak devasa bir pistonu çalıştırır. Lav veya Çekirdek Parçaları gibi termal yakıtlarla ^orange;21W^reset; değerine kadar güç üretir. Her yuva bağımsız çıkış verir. ^Red;Su soğutucusu gerekir.^reset; ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
+      "value": "Suyu kaynatıp dev bir pistonu çalıştırır. Lav veya Çekirdek Parçaları gibi ısı kaynaklarıyla en fazla ^orange;21W^reset; güç üretir. Her yakıt yuvası ayrı ayrı güç sağlar. ^Red;Soğutma için su gerekir.^reset; ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
     }
   ],
   [
@@ -21,6 +21,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^cyan;Hidrolik Dinamo^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

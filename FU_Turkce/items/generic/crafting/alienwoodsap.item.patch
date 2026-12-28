@@ -14,6 +14,18 @@
   [
     {
       "op": "test",
+      "path": "/shortdescription",
+      "value": "Uzaylı Ağaç Özü"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ksenofajik Madde"
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/description",
       "value": "This strange substance is stench-ridden and crawling with unknown microbes."
     },
@@ -21,6 +33,37 @@
       "op": "replace",
       "path": "/description",
       "value": "Bu tuhaf madde kötü kokuyor ve bilinmeyen mikroplarla kaynıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Uzaylı ağaç özü, tehlikeli görünüyor."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu tuhaf madde kötü kokuyor ve bilinmeyen mikroplarla kaynıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
     }
   ]
 ]

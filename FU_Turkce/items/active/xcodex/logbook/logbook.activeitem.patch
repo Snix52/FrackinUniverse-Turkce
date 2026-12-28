@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Codex Logbook"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Codex Günlüğü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Use this to open your logbook."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Günlüğünü açmak için kullan."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel"
+      }
+    }
+  ]
+]

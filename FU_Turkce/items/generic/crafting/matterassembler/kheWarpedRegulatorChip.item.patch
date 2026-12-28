@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^red;DEPRECATED ITEM: EXTRACT TO RECLAIM RESOURCES^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^red;Kullanımdan kalktı. Malzemeleri geri almak için Çıkarma Laboratuvarında işle.^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "^#88e25b;Warped A.I. Chip^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "^#88e25b;Çarpık Yapay Zekâ Çipi^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

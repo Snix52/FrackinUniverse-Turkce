@@ -14,6 +14,18 @@
   [
     {
       "op": "test",
+      "path": "/shortdescription",
+      "value": "^orange;Çıkrık^white;"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "^orange;Çıkrık^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/upgradeStages/0/itemSpawnParameters/shortdescription",
       "value": "^orange;Spinning Wheel^white;"
     },
@@ -26,8 +38,32 @@
   [
     {
       "op": "test",
+      "path": "/upgradeStages/0/itemSpawnParameters/shortdescription",
+      "value": "^orange;Çıkrık^white;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/0/itemSpawnParameters/shortdescription",
+      "value": "^orange;Çıkrık^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/upgradeStages/1/itemSpawnParameters/shortdescription",
       "value": "^orange;Sewing Machine^white;"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/1/itemSpawnParameters/shortdescription",
+      "value": "^orange;Dikiş Makinesi^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/1/itemSpawnParameters/shortdescription",
+      "value": "^orange;Dikiş Makinesi^white;"
     },
     {
       "op": "replace",
@@ -92,7 +128,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/2/itemSpawnParameters/floranDescription",
-      "value": "Makine Floran için diker, ipliği işlerrr."
+      "value": "Makine Floran için dikişşş diker, ipliği işler."
     }
   ],
   [
@@ -165,6 +201,382 @@
       "op": "replace",
       "path": "/upgradeStages/2/interactData/paneLayoutOverride/lblSubTitle/value",
       "value": " ^#dddddd;Gelişmiş tekstiller ve daha fazlası."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The spinning wheel is used to produce clothing, fabrics and other crafting ingredients."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Çıkrıkta giysi, kumaş ve diğer üretim malzemelerini yapabilirsin."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Essential"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Essential"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Temel"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/apexDescription",
+      "value": "A spinning wheel. A tool for tailors."
+    },
+    {
+      "op": "replace",
+      "path": "/apexDescription",
+      "value": "Bir çıkrık. Terzilerin kullandığı bir alet."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/avianDescription",
+      "value": "A tool for working threads."
+    },
+    {
+      "op": "replace",
+      "path": "/avianDescription",
+      "value": "İplik işlemek için bir alet."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/floranDescription",
+      "value": "Floran ssspin wheel, work thread."
+    },
+    {
+      "op": "replace",
+      "path": "/floranDescription",
+      "value": "Floran çarkı çevirir, ipliği sssarar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Observant. A tailoring tool."
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "Gözlemci. Bir terzi aleti."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/humanDescription",
+      "value": "A wooden spinning wheel. So old-fashioned it's almost quaint."
+    },
+    {
+      "op": "replace",
+      "path": "/humanDescription",
+      "value": "Ahşap bir çıkrık. O kadar eski usul ki neredeyse sevimli."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/hylotlDescription",
+      "value": "The Hylotl consider spinning yarn an art-form."
+    },
+    {
+      "op": "replace",
+      "path": "/hylotlDescription",
+      "value": "Biz Hylotl'lar iplik eğirmeyi sanat sayarız."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/novakidDescription",
+      "value": "Maybe I can make myself a new shirt on this."
+    },
+    {
+      "op": "replace",
+      "path": "/novakidDescription",
+      "value": "Belki bununla kendime yeni bir gömlek yapabilirim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/0/itemSpawnParameters/description",
+      "value": "The spinning wheel is used to produce clothing, fabrics and other crafting ingredients."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/0/itemSpawnParameters/description",
+      "value": "Çıkrıkta giysi, kumaş ve diğer üretim malzemelerini yapabilirsin."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/0/itemSpawnParameters/apexDescription",
+      "value": "A spinning wheel. A tool for tailors."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/0/itemSpawnParameters/apexDescription",
+      "value": "Bir çıkrık. Terzilerin kullandığı bir alet."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/0/itemSpawnParameters/avianDescription",
+      "value": "A tool for working threads."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/0/itemSpawnParameters/avianDescription",
+      "value": "İplik işlemek için bir alet."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/0/itemSpawnParameters/floranDescription",
+      "value": "Floran ssspin wheel, work thread."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/0/itemSpawnParameters/floranDescription",
+      "value": "Floran çarkı çevirir, ipliği sssarar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/0/itemSpawnParameters/glitchDescription",
+      "value": "Observant. A tailoring tool."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/0/itemSpawnParameters/glitchDescription",
+      "value": "Gözlemci. Bir terzi aleti."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/0/itemSpawnParameters/humanDescription",
+      "value": "A wooden spinning wheel. So old-fashioned it's almost quaint."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/0/itemSpawnParameters/humanDescription",
+      "value": "Ahşap bir çıkrık. O kadar eski usul ki neredeyse sevimli."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/0/itemSpawnParameters/hylotlDescription",
+      "value": "The Hylotl consider spinning yarn an art-form."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/0/itemSpawnParameters/hylotlDescription",
+      "value": "Biz Hylotl'lar iplik eğirmeyi sanat sayarız."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/0/itemSpawnParameters/novakidDescription",
+      "value": "Maybe I can make myself a new shirt on this."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/0/itemSpawnParameters/novakidDescription",
+      "value": "Belki bununla kendime yeni bir gömlek yapabilirim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/1/itemSpawnParameters/description",
+      "value": "The sewing machine is used to produce clothing, fabrics and other crafting ingredients."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/1/itemSpawnParameters/description",
+      "value": "Dikiş Makinesinde giysi, kumaş ve diğer üretim malzemelerini yapabilirsin."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/1/itemSpawnParameters/apexDescription",
+      "value": "A sewing machine. A tool for tailors."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/1/itemSpawnParameters/apexDescription",
+      "value": "Bir dikiş makinesi. Terzilerin kullandığı bir alet."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/1/itemSpawnParameters/avianDescription",
+      "value": "A tool for working threads."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/1/itemSpawnParameters/avianDescription",
+      "value": "İplik işlemek için bir alet."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/1/itemSpawnParameters/floranDescription",
+      "value": "Floran sssew with machine, work thread."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/1/itemSpawnParameters/floranDescription",
+      "value": "Floran makineyle dikişşş diker, ipliği işler."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/1/itemSpawnParameters/glitchDescription",
+      "value": "Observant. An advanced tailoring tool."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/1/itemSpawnParameters/glitchDescription",
+      "value": "Gözlemci. Gelişmiş bir terzi aleti."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/1/itemSpawnParameters/humanDescription",
+      "value": "A sewing machine. Pretty standard fare."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/1/itemSpawnParameters/humanDescription",
+      "value": "Bir dikiş makinesi. Gayet sıradan."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/1/itemSpawnParameters/hylotlDescription",
+      "value": "It may not be as traditional, but a sewing machine is certainly a lot more efficient."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/1/itemSpawnParameters/hylotlDescription",
+      "value": "Geleneksel yöntemlere pek uymasa da dikiş makinesi çok daha verimli."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/1/itemSpawnParameters/novakidDescription",
+      "value": "Maybe I can make myself a new shirt on this."
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/1/itemSpawnParameters/novakidDescription",
+      "value": "Belki bununla kendime yeni bir gömlek yapabilirim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/0/interactData/paneLayoutOverride/windowtitle/title",
+      "value": " Spinning Wheel"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/0/interactData/paneLayoutOverride/windowtitle/title",
+      "value": " Çıkrık"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/0/interactData/paneLayoutOverride/windowtitle/subtitle",
+      "value": " ^#b9b5b2;Textiles and dyes"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/0/interactData/paneLayoutOverride/windowtitle/subtitle",
+      "value": " ^#b9b5b2;Kumaşlar ve boyalar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/1/interactData/paneLayoutOverride/windowtitle/title",
+      "value": " Sewing Machine"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/1/interactData/paneLayoutOverride/windowtitle/title",
+      "value": " Dikiş Makinesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/upgradeStages/1/interactData/paneLayoutOverride/windowtitle/subtitle",
+      "value": " ^#b9b5b2;Textiles and dyes"
+    },
+    {
+      "op": "replace",
+      "path": "/upgradeStages/1/interactData/paneLayoutOverride/windowtitle/subtitle",
+      "value": " ^#b9b5b2;Kumaşlar ve boyalar"
     }
   ]
 ]

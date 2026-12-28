@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Isn't hazardous to your health! (We promise.)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sağlığına zararlı değildir! (Söz veriyoruz.)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Quagmutt Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Quagmutt Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

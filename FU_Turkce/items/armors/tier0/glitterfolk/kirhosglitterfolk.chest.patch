@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Look stylish at dinner parties. -^green;10^reset;% Energy Block time."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Akşam davetlerinde şık görün. -%^green;10^reset; Enerji Yenilenme Gecikmesi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Elite Top"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Seçkin Üst"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

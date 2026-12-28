@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "These stretch to fit anyone, of any weight!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Her kilodan insana uyacak kadar esner!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Skathian Stretchy Pants"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Skath Esnek Pantolonu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Metallic Slab"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Metal döşeme."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Etched metal to look like a slab of stone."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Taş levhaya benzeyecek şekilde işlenmiş metal."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

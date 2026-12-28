@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Watch your eyes out there!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gözlerine dikkat et!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Peglaci Eyepatch"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Peglaci Göz Bandı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

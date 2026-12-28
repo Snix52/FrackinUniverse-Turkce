@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "There are rumors that Atropus worlds are not individual entities, but rather, parts of a singular one scattered throughout the cosmos. If this were true, how unimaginably vast would such a being be? What would its purpose be?"
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "Söylentiye göre Atropus dünyalarının hepsi tek bir varlığın evrene saçılmış parçaları. Doğruysa böyle bir varlığın büyüklüğünü akıl alır mı? Amacı ne olabilir?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Datacube"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Veri Küpü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "Rumors"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Söylentiler"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

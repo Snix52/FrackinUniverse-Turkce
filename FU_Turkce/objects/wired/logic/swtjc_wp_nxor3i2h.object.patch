@@ -1,0 +1,90 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "NXOR Gate (3 Inputs, 2-Hot)"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "NXOR Kapısı (3 Giriş, 2 Etkin)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/floranDescription",
+      "value": "An /'XOR'/ gate. Remainsss on unlesss exxactly 2 inputsss are on, and the ressst off."
+    },
+    {
+      "op": "replace",
+      "path": "/floranDescription",
+      "value": "/'NXOR'/ kapısı. Sssadece tam 2 giriş açıkken ve diğerleri kapalıyken kapanır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Observation. An /'XOR'/ gate. Remains on unless exactly 2 inputs are on, and the rest off."
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "Gözlem. Bir /'NXOR'/ kapısı. Yalnızca tam 2 giriş açık, diğerleri kapalı olduğunda kapanır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A /'NXOR'/ gate. Remains on unless exactly 2 inputs are on, and the rest off."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "NXOR kapısı tam 2 giriş açıkken kapanır, diğer durumlarda açık kalır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

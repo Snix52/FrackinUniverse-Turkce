@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Powerful multi-element attack."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Birden çok element kullanan güçlü bir saldırı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Overload Ammo"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Aşırı Yük Mühimmatı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

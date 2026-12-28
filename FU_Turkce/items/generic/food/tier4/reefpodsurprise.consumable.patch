@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Beklediğinizden çok daha ekşi. Sürpriz! ^orange;Tür: Etli Bitki + Meyve^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Reefpod Surprise"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Resif Kapsülü Sürprizi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Sürpriz Resif Kapsülleri"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Resif Kapsülü Sürprizi"
+    }
   ]
 ]

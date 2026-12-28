@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Elder Tile"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Elder Karosu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Unknown stone that joins perfectly."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kusursuzca birleşen bilinmeyen bir taş."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

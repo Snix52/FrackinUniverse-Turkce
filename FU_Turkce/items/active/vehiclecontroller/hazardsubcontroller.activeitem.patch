@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Create a super-tough submarine from stored nanites."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Depolanan nanitlerden çok sağlam bir denizaltı oluştur."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Poseidon Sub Controller"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Poseidon Denizaltı Kumandası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

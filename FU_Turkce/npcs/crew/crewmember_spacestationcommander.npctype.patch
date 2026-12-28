@@ -884,7 +884,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/glitch/default/3",
-      "value": "Meraklı. Efendim, bunun akıllıca olduğuna emin misiniz? Buradan bir şeyleri öldüremem."
+      "value": "Meraklı. Efendim, bunun akıllıca olduğuna emin misiniz? Buradan kimseyi öldüremem."
     }
   ],
   [
@@ -909,6 +909,30 @@
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/glitch/default/5",
       "value": "Bildirim. Burada kalacağım."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Tactical"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Taktik"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Nailgunner"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Çivi Nişancısı"
     }
   ]
 ]

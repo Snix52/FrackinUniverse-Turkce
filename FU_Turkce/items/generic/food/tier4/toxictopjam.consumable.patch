@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Toxictop meyvesinden yapılmış reçel. Peki bunu yemek gerçekten zehirli mi? Öğrenmenin tek yolu var! ^green;Tür: Meyve Tatlısı^reset;"
+      "value": "Zehirbaşı meyvesinden yapılmış reçel. Peki bunu yemek gerçekten zehirli mi? Öğrenmenin tek yolu var! ^green;Tür: Meyve Tatlısı^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Toxictop Jam"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Zehirbaşı Reçeli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Zehirli Meyve Reçeli"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Zehirbaşı Reçeli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

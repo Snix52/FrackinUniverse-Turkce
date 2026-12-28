@@ -1,0 +1,69 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "^green;The Eye of Yokar^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "^green;Yokar'ın Gözü^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;20^reset;% Shadow & Cosmic Resist\n+^green;30^reset;% Mental Resistance\nHealth x^green;1.32^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%^green;20^reset; Gölge ve Kozmik Direnç\n+%^green;30^reset; Zihinsel Direnç\nCan x^green;1.32^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;20^reset;% Shadow & Cosmic Resist\r\n+^green;30^reset;% Mental Resistance\r\nHealth x^green;1.32^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%^green;20^reset; Gölge ve Kozmik Direnç\n+%^green;30^reset; Zihinsel Direnç\nCan x^green;1.32^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "^green;The Eye of Yokar^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "^green;Yokar'ın Gözü^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "Very little is known of the social structure of the Thelusians, as they permit no living being not of their own Hive Brood into the hive. Quite literally anything else entering will be immediately killed and devoured without any attempt at diplomacy. This strong protection instinct has kept their kind alive for billions of years, and contributed heavily to their reputation."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "Thelusianların toplumsal yapısı hakkında pek az şey biliniyor. Kendi kovan soylarından olmayan hiçbir canlıyı içeri almıyorlar. Başka ne girerse girsin en ufak diplomasi girişimi olmadan derhâl öldürülüp yeniyor. Bu güçlü koruma içgüdüsü hem türlerini milyarlarca yıldır hayatta tuttu hem de ünlerinde büyük pay sahibi oldu."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Thelusian Life Vol 1"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Thelusian Yaşamı, Cilt 1"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "The Sentient Hive"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Bilinçli Kovan"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

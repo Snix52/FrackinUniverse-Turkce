@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Kulağa berbat, tadıysa fena olmayan bir yemek: dirturchin içi coralcreep'e doldurulmuş. ^green;Tür: Sebze^reset;"
+      "value": "Çamurlu Deniz Kestanesi dolgulu Mercanyatağı. Kulağa berbat geliyor ama tadı fena değil. ^green;Tür: Sebze^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Soggy Sack"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Islak Bohça"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Çamur Kestanesi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Islak Bohça"
     }
   ]
 ]

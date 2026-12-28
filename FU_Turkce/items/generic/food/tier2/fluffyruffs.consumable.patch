@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Hem kabarık hem pofuduk! ^orange;Tür: Tahıl + Yumurta^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fluffy Ruffs"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Pofuduk Fırfırlar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kabarık Fırfırlar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Pofuduk Fırfırlar"
+    }
   ]
 ]

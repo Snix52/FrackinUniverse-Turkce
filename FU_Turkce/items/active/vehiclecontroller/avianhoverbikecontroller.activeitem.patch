@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Stores a sacred vehicle of Avian design"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Avian tasarımı kutsal bir araç barındırır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Avian Hoverbike"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Avian Uçan Motosikleti"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

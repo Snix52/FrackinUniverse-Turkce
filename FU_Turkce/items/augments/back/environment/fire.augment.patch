@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Fire Resist I"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Ateş Direnci I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Provides +10% Fire Resist"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%10 Ateş Direnci sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fire Resist I"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ateş Direnci I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A sharp, stylish platform made from telebrium."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Telebrium'dan yapılmış, keskin hatlı ve şık bir platform."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Telebrium Platform"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Telebrium Platformu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

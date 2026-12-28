@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Sulphuric Acid"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sülfürik Asit"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Sulphuric Acid ^gray;H2SO4^reset; is one of the strongest naturally occurring acids.\n^yellow;Centrifugable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sülfürik Asit ^gray;H2SO4^reset;, doğada bulunan en güçlü asitlerden biridir.\n^yellow;Santrifüjlenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Sulphuric Acid ^gray;H2SO4^reset; is one of the strongest naturally occurring acids.\r\n^yellow;Centrifugable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sülfürik Asit ^gray;H2SO4^reset;, doğada bulunan en güçlü asitlerden biridir.\n^yellow;Santrifüjlenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

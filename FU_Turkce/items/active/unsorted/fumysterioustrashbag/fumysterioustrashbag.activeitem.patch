@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/category",
+      "value": "Disturbing Object"
+    },
+    {
+      "op": "replace",
+      "path": "/category",
+      "value": "Tedirgin Edici Nesne"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This feels both firm and squishy to the touch. What could it be?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Dokununca hem sert hem de yumuşak geliyor. Ne olabilir ki?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mysterious Trash Bag"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gizemli Çöp Torbası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

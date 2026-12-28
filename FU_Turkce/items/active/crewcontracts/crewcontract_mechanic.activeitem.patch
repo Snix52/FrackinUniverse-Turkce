@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a mechanic to ^cyan;reduce fuel costs by 10%^reset;. Also provides special coffee."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;Yakıt tüketimini %10 azaltan^reset; bir tamirci tutar. Özel kahve de verir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mechanic Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Tamirci Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

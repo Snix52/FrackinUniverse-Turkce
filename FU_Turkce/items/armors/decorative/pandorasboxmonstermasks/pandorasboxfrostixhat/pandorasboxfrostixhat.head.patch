@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A nice hat to wear on a hot day!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıcak bir günde takmalık hoş bir şapka!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Frostix Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Frostix Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

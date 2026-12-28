@@ -14,6 +14,18 @@
   [
     {
       "op": "test",
+      "path": "/description",
+      "value": "Bu beyin deney yapmaya uygun görünüyor."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu beyin deneyler için kusursuz görünüyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/shortdescription",
       "value": "Superior Brain"
     },
@@ -21,6 +33,25 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Üstün Beyin"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
     }
   ]
 ]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An expensive Kirhosi keycard, providing VIP access to space station teleporters."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Uzay istasyonu ışınlayıcılarına VIP erişim sağlayan pahalı bir Kirhos kartı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kirhosi Station Keycard"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kirhos İstasyon Kartı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Essential"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel"
+      }
+    }
+  ]
+]

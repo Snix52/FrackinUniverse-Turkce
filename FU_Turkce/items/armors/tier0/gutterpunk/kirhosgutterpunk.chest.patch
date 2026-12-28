@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Perfect wear for some moonlight ramblin'."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ay ışığında gezintiye çıkmak için ideal."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Elite Jacket"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Seçkin Ceket"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

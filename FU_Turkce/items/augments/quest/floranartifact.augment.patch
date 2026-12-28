@@ -1,0 +1,69 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "The Bone Trophy"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Kemik Ganimeti"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;10^reset;% Spear/Bow Mastery\nHealth x^green;1.12^reset;\n^cyan;Immune: Electrified^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%^green;10^reset; Mızrak/Yay Ustalığı\nCan x^green;1.12^reset;\n^cyan;Bağışıklık: Elektriklenme^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;10^reset;% Spear/Bow Mastery\r\nHealth x^green;1.12^reset;\r\n^cyan;Immune: Electrified^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%^green;10^reset; Mızrak/Yay Ustalığı\nCan x^green;1.12^reset;\n^cyan;Bağışıklık: Elektriklenme^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "The Bone Trophy"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kemik Ganimeti"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

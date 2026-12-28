@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Provides an ^orange;air supply^reset;, ^cyan;Ghost Immunity^reset; and a ^#b72ebc;purple glow^reset;. ^red;Reduces defense by 10^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^orange;Hava kaynağı^reset;, ^cyan;Hayalet Bağışıklığı^reset; ve ^#b72ebc;mor bir parıltı^reset; sağlar. ^red;Savunmayı 10 azaltır^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Erchius Buddy"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Erchius Dostu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

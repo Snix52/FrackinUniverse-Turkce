@@ -20,7 +20,26 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "Karanlık Işık Çiçeği"
+      "value": "Karanlık Işık Tomurcuğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
     }
   ]
 ]

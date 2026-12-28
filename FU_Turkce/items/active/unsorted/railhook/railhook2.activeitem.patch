@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ride the rails, gravity can't stop you now!\n\nSlow down with ^orange;Shift+Click^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Raylarda süzül, yerçekimi bile seni durduramaz!\n\n^orange;Shift+Tık^reset; ile yavaşla."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ride the rails, gravity can't stop you now!\r\n\r\nSlow down with ^orange;Shift+Click^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Raylarda süzül, yerçekimi bile seni durduramaz!\n\n^orange;Shift+Tık^reset; ile yavaşla."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Powered Rail Hook"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Motorlu Ray Kancası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

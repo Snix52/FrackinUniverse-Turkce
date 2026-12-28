@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A lure with internal mechanisms for greater control."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İç mekanizmasıyla daha fazla kontrol sağlayan bir olta yemi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mechanical Lure"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Mekanik Yem"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

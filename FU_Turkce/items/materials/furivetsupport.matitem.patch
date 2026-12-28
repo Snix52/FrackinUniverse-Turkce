@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Solid, with rivets for added rivety-ness."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sağlam ve daha da perçinli olsun diye perçinlenmiş."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Rivetted Support"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Perçinli Destek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

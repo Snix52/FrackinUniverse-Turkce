@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/slimepersonDescription",
+      "value": "Not particularly useful, unless one happens to have an abundance of tar and nothing else to do with it."
+    },
+    {
+      "op": "replace",
+      "path": "/slimepersonDescription",
+      "value": "Elinde bolca katran olup da onu kullanacak başka yer bulamadıysan işine yarar. Onun dışında pek kullanışlı sayılmaz."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Tar Door"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Katran Kapısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A tar door."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Katrandan yapılmış bir kapı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

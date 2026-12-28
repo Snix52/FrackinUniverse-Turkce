@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Flying in the face of reason, this book of your theories is utterly insane."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kuramlarını içeren bu kitap mantığa meydan okuyor. Tam bir delilik."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Impossible Theories"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İmkânsız Kuramlar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your hard-earned work, ready for use in experiments and blueprints"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Emeklerinin karşılığı. Deneylerde ve planlarda kullanıma hazır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Encoded Research"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kodlanmış Araştırma"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel"
+      }
+    }
+  ]
+]

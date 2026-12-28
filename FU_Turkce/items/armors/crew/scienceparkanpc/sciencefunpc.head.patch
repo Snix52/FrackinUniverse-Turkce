@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Arctic Hood"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kutup Kapüşonu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fully featured gas filtration mask with built-in re-breather unit."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Dahili solunum üniteli, tam donanımlı gaz filtreleme maskesi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

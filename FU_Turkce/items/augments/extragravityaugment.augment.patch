@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Slipstream"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Akıntı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An EPP module that negates the effects of liquids."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıvıların etkilerini ortadan kaldıran EPP modülü."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Slipstream Augment"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Akıntı Eklentisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

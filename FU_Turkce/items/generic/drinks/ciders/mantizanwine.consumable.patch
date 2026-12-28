@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The rarest and most highly-esteemed wine in the known universe\n^cyan;+^white;8 ^cyan;Defense^gray;, ^cyan;+^white;15% ^pink;All ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bilinen evrenin en nadir ve en değerli şarabı.\n^cyan;+^white;8 ^cyan;Savunma^gray;, ^cyan;+^white;%15 ^pink;Tüm ^cyan;Dirençler ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The rarest and most highly-esteemed wine in the known universe\r\n^cyan;+^white;8 ^cyan;Defense^gray;, ^cyan;+^white;15% ^pink;All ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bilinen evrenin en nadir ve en değerli şarabı.\n^cyan;+^white;8 ^cyan;Savunma^gray;, ^cyan;+^white;%15 ^pink;Tüm ^cyan;Dirençler ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mantizan Wine"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Mantizi Şarabı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

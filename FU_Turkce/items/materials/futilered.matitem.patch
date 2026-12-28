@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A popular quality-focused flooring."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kalitesiyle sevilen bir döşeme."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Quality Plasteel (Red)"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kaliteli Plasteel (Kırmızı)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

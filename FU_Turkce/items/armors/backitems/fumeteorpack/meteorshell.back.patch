@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Provides a Fall Damage Multiplier based on fall speed, scaling to ^green;0.0^reset;x at 200 Units per second."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Düşme hasarı çarpanını düşüş hızına göre ayarlar. Saniyede 200 birimde çarpan ^green;0,0^reset;x olur."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Meteor Shell"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Meteor Kabuğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

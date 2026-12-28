@@ -1,0 +1,66 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A vaguely man-shaped aberration that has a terrifyingly powerful presence. It feels as if touching the painting...would touch him as well."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Hayal meyal insana benzeyen bir ucube. Varlığı bile insanı dehşete düşürüyor. Sanki tabloya dokunsam... ona da dokunacağım."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Lord Nyarlathotep"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Efendi Nyarlathotep"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
+    }
+  ]
+]

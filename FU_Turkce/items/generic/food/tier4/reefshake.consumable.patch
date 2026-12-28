@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Reefpod milkshake'i! Çocuklar bayılır. ^orange;Tür: Meyve + Süt Ürünü^reset;"
+      "value": "Resif Kapsülü milkshake'i! Çocuklar bayılır. ^orange;Tür: Meyve + Süt Ürünü^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Reefshake"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Resif Kokteyli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "ResifShake"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Resif Kokteyli"
     }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Çeşitli yakıtları yakabilen çok yönlü bir jeneratör. ^orange;12W^reset; değerine kadar güç üretir; tüketim hızı yakıt türüne bağlıdır. ^orange;Isınır; sıcaklık güç çıkışını belirler.^reset; ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
+      "value": "Çeşitli yakıtlarla çalışan bu jeneratör en fazla ^orange;12W^reset; güç üretir. Tüketim hızı yakıtın türüne bağlıdır. ^orange;Jeneratör ısındıkça ürettiği güç değişir.^reset; ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "Floran sıcak, gürültülü makineyi sevmez. Sürekli gürültü yaparrr."
+      "value": "Floran sssıcak, gürültülü makineyi sevmez. Durmadan gürültü yapar."
     }
   ],
   [
@@ -105,6 +105,46 @@
       "op": "replace",
       "path": "/feneroxDescription",
       "value": "Gürültülü makine korku. Sevmem. Neden tak tuk ve BRRRR? Sadece güç yap, ses yok!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

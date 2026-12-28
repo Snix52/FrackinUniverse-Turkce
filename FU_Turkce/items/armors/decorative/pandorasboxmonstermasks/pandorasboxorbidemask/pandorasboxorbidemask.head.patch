@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "How are you even supposed to see out of this thing?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu şeyin içinden nasıl göreceksin ki?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Orbide Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Orbide Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

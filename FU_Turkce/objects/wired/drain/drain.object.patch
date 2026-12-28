@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/slimepersonDescription",
+      "value": "It's a drain. Too small for me to get washed down, luckily."
+    },
+    {
+      "op": "replace",
+      "path": "/slimepersonDescription",
+      "value": "Bir gider. Neyse ki içinden akıp gidemeyeceğim kadar dar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Drain"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Tahliye"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Gurgle gurgle!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Çıt, çıt!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

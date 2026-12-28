@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Stone made out of magmastone and hellfire."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Magmataşı ve cehennem ateşinden yapılmış taş."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hellfire Stone"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Cehennem Ateşi Taşı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

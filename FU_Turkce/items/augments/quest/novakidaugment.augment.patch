@@ -1,0 +1,69 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "The Dawn Sigil"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Şafak Mührü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;10^reset;% Pistol Mastery\n+^green;10^reset;% Sniper Mastery  \nEnergy x^green;1.15^reset;\n^orange;Glow in the Dark^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%^green;10^reset; Tabanca Ustalığı\n+%^green;10^reset; Keskin Nişancı Ustalığı  \nEnerji x^green;1.15^reset;\n^orange;Karanlıkta Parlama^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;10^reset;% Pistol Mastery\r\n+^green;10^reset;% Sniper Mastery  \r\nEnergy x^green;1.15^reset;\r\n^orange;Glow in the Dark^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%^green;10^reset; Tabanca Ustalığı\n+%^green;10^reset; Keskin Nişancı Ustalığı  \nEnerji x^green;1.15^reset;\n^orange;Karanlıkta Parlama^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "The Dawn Sigil"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Şafak Mührü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

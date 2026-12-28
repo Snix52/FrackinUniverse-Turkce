@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Hmm. Wartweed'den yapılmış alkol. Kulağa... lezzetli mi geliyor?\n^green;İyileştir ^white;10 ^gray;(^white;2s^gray;)^reset;, 35% ^red;Yavaşlık^reset;, ^red;Sarhoş^gray; (^white;30s^gray;)^reset;"
+      "value": "Hmm. Siğil Otundan yapılmış alkol. Kulağa... lezzetli mi geliyor?\n^green;İyileştir ^white;10 ^gray;(^white;2s^gray;)^reset;, 35% ^red;Yavaşlık^reset;, ^red;Sarhoş^gray; (^white;30s^gray;)^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Hmm. Wartweed'den yapılmış alkol. Kulağa... lezzetli mi geliyor?\n^green;İyileştir ^white;10 ^gray;(^white;2s^gray;)^reset;, 35% ^red;Yavaşlık^reset;, ^red;Sarhoş^gray; (^white;30s^gray;)^reset;"
+      "value": "Hmm. Siğil Otundan yapılmış alkol. Kulağa... lezzetli mi geliyor?\n^green;İyileştir ^white;10 ^gray;(^white;2s^gray;)^reset;, 35% ^red;Yavaşlık^reset;, ^red;Sarhoş^gray; (^white;30s^gray;)^reset;"
     }
   ],
   [
@@ -32,7 +32,26 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "Wartweed Şarabı"
+      "value": "Siğil Otu Şarabı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
     }
   ]
 ]

@@ -14,8 +14,32 @@
   [
     {
       "op": "test",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/default/default/0",
+      "value": "Ben <selfname>... Kapıcıyım."
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/default/default/0",
+      "value": "Ben <selfname>... Temizlikçiyim."
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/default/default/1",
       "value": "The name's <selfname>... The janitor."
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/default/default/1",
+      "value": "Adım <selfname>... Temizlikçiyim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/default/default/1",
+      "value": "Adım <selfname>... Kapıcıyım."
     },
     {
       "op": "replace",
@@ -38,8 +62,32 @@
   [
     {
       "op": "test",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/floran/default/0",
+      "value": "Floran <selfname>... Floranın işi süpürmek."
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/floran/default/0",
+      "value": "Floran'ın adı <selfname>... Floran'ın işi sssüpürmek. Hem de çok."
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/floran/default/1",
       "value": "Floran's name is <selfname>. <selfname> the Janitor."
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/floran/default/1",
+      "value": "Floran'ın adı <selfname>. Temizlikçi <selfname>."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/floran/default/1",
+      "value": "Floranın adı <selfname>. Kapıcı <selfname>."
     },
     {
       "op": "replace",
@@ -62,8 +110,32 @@
   [
     {
       "op": "test",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/glitch/default/0",
+      "value": "Sıkılmış. Ben <selfname>... Kapıcıyım."
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/glitch/default/0",
+      "value": "Sıkılmış. Ben <selfname>... Temizlikçiyim."
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/glitch/default/1",
       "value": "Underwhelmed. A job is a job, but still..."
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/glitch/default/1",
+      "value": "Hayal kırıklığına uğramış. İş iştir, yine de..."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/glitch/default/1",
+      "value": "Bunalmış. İş iştir, ama yine de..."
     },
     {
       "op": "replace",
@@ -86,6 +158,18 @@
   [
     {
       "op": "test",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/novakid/default/0",
+      "value": "Zemin tamamen toz olduğunda, birinin süpürmesi gerekir."
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/novakid/default/0",
+      "value": "Yerler tozlanınca birinin süpürmesi gerekir. Düzen böyle."
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/novakid/default/1",
       "value": "The name's <selfname>, the Janitor. I take whatever work I can get round here."
     },
@@ -93,6 +177,66 @@
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/novakid/default/1",
       "value": "Adım <selfname>, temizlikçiyim. Buralarda bulabildiğim her işi yaparım."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/novakid/default/1",
+      "value": "Adım <selfname>, Kapıcıyım. Burada olabilecek her işi yaparım."
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/dialog/crewmember/roleDescription/novakid/default/1",
+      "value": "Adım <selfname>, temizlikçiyim. Buralarda bulabildiğim her işi yaparım."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Cleanliness"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Temizlik"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Kapıcı"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Temizlik"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Janitor"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Temizlikçi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Kapıcı"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Temizlikçi"
     }
   ]
 ]

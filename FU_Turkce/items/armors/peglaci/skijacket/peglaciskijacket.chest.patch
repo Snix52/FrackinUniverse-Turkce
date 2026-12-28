@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Warm leather jacket preferred by Peglaci everywhere."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Her yerde Peglacilerin tercih ettiği sıcak tutan deri ceket."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Tundra Jacket"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Tundra Ceketi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

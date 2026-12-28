@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a Biohazard specialist. Provides ^yellow;30% Radiation resistance^reset;, and increase your ship's fuel capacity by 340."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir biyolojik tehlike uzmanı tutar. ^yellow;%30 Radyasyon Direnci^reset; sağlar ve geminin yakıt kapasitesini 340 artırır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Biohazard Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Biyolojik Tehlike Uzmanı Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

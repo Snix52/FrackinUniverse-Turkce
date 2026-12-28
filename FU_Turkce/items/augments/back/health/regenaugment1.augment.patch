@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Regeneration I"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Yenilenme I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An EPP module that slowly regenerates living cells, providing ^green;0.55^reset;% HP/s."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Canlı hücreleri yavaşça yenileyen EPP modülü. Saniyede %^green;0.55^reset; Can sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Regeneration I"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yenilenme I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

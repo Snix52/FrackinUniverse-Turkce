@@ -14,6 +14,30 @@
   [
     {
       "op": "test",
+      "path": "/description",
+      "value": "Gümüş cevheri, çoğu gezegenin yeraltı merkezinde bulunur."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gümüş külçesi cevheri, çoğu gezegende orta derinliklerde bulunur."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Gümüş külçesindeki cevherler çoğu gezegenin ortalama derinliklerinde bulunabilir."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gümüş külçesi cevheri, çoğu gezegende orta derinliklerde bulunur."
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/shortdescription",
       "value": "Silver Bar"
     },
@@ -21,6 +45,58 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Gümüş Külçesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Gümüş Külçe"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gümüş Külçesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

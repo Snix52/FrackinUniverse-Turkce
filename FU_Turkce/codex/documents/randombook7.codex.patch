@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "Precursor dediğimiz ırk hakkında bildiklerimizin tamamı dağınık bilgilerden oluşuyor. Büyük ölçüde, kendilerine ne dediklerini bilmememizden kaynaklanıyor bu. Hiçbir metinde türlerinin adı geçmiyor. Ana dünyalarından, yıldızlarından, sistemlerinden... hiçbir şeyden söz edilmiyor. Yabancı türlerden nefret ediyorlarsa son derece korumacı ve kuşkucu oldukları kesin."
+      "value": "Precursor adını verdiğimiz ırk hakkında elimizde yalnızca dağınık bilgi kırıntıları var. Bunun başlıca nedeni, kendilerine ne ad verdiklerini öğrenmenin hiçbir yolu olmaması. Hiçbir metinde türlerinin adı geçmiyor. Ne anayurtlarından söz ediliyor ne yıldızlarından ne de sistemlerinden... Yabancı türlere düşmanlık besliyorlarsa sırlarını korumak konusunda olağanüstü titiz, hatta paranoyak oldukları kesin."
     }
   ],
   [
@@ -45,6 +45,46 @@
       "op": "replace",
       "path": "/title",
       "value": "Gizli Sırlar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

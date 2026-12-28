@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Speed Block"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hız Bloğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A block that enhances the speed of the person moving over it."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Üzerinde hareket eden kişinin hızını artıran blok."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

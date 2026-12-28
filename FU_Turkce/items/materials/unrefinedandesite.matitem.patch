@@ -1,0 +1,81 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/floranDescription",
+      "value": "Sssstonne."
+    },
+    {
+      "op": "replace",
+      "path": "/floranDescription",
+      "value": "Taşşş."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Statement. Andesite."
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "Belirti. Andezit."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Rough, unrefined andesite.\n^green;Extractable^reset;, ^orange;Crushable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Pürüzlü, işlenmemiş andezit.\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Rough, unrefined andesite.\r\n^green;Extractable^reset;, ^orange;Crushable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Pürüzlü, işlenmemiş andezit.\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Unrefined Andesite"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İşlenmemiş Andezit"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

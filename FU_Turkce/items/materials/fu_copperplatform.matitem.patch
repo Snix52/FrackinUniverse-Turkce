@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A platform made from copper with metal brick sides."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bakırdan, kenarları metal tuğlalı bir platform."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Metallic Copper Platform"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Metalik Bakır Platform"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

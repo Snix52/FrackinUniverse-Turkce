@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The knowledge to create malign, shadowy armour."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Uğursuz, gölgeli bir zırh yapmanın sırrı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/failMessage",
+      "value": "These secrets are already known to you."
+    },
+    {
+      "op": "replace",
+      "path": "/failMessage",
+      "value": "Bu sırları zaten biliyorsun."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Necrontir Schematics"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Necrontir Şemaları"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

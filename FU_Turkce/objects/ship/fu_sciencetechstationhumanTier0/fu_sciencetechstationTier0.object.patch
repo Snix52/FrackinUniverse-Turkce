@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/dialog/wakeUp/1/0",
-      "value": "Ben S.A.I.L., gemi tabanlı bir yapay zekâ ağıyım. Geminin bakımını yönetiyorum."
+      "value": "Ben S.A.I.L., geminin yapay zekâ ağıyım. Geminin bakımını ben yönetiyorum."
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/dialog/wakeUp/2/0",
-      "value": "Ayrıca sana bilgi ve tavsiye vermek üzere programlandım."
+      "value": "Ayrıca sana bilgi vermek ve önerilerde bulunmak üzere programlandım."
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/dialog/wakeUp/3/0",
-      "value": "Dünya'ya bilinmeyen bir güç saldırdı ve ardından gezegen tamamen yok edildi."
+      "value": "Bilinmeyen bir güç Dünya'ya saldırdı. Ardından gezegen tamamen yok oldu."
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/dialog/wakePlayer/0/0",
-      "value": "Sistem devre dışı, lütfen yeniden başlat."
+      "value": "Sistem devre dışı. Lütfen yeniden başlat."
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/dialog/wakePlayer/2/0",
-      "value": "Yeniden başlatma işlemi hâlâ başlatılmadı."
+      "value": "Sistem hâlâ yeniden başlatılmadı."
     }
   ],
   [
@@ -104,7 +104,7 @@
     {
       "op": "replace",
       "path": "/dialog/wakePlayer/3/0",
-      "value": "S.A.I.L. sistemini kullanmak için lütfen yeniden başlat."
+      "value": "S.A.I.L. hizmetlerinden yararlanmak için lütfen sistemi yeniden başlat."
     }
   ],
   [
@@ -116,7 +116,7 @@
     {
       "op": "replace",
       "path": "/dialog/wakePlayer/4/0",
-      "value": "Yeniden başlatmanın gemi etkileşimi memnuniyetini %73 artırdığı görülmüştür."
+      "value": "Sistemi yeniden başlatanların gemiyi kullanırken duyduğu memnuniyetin %73 arttığı gözlemlenmiştir."
     }
   ],
   [
@@ -128,7 +128,115 @@
     {
       "op": "replace",
       "path": "/dialog/wakePlayer/5/0",
-      "value": "Yeniden başlatma için bilinçli bir varlığın S.A.I.L. konsoluyla etkileşime geçmesi gerekir."
+      "value": "Sistemi yeniden başlatmak için bilinç sahibi bir varlığın S.A.I.L. konsolunu kullanması gerekir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/apexDescription",
+      "value": "When it's working, I can talk to SAIL through this console."
+    },
+    {
+      "op": "replace",
+      "path": "/apexDescription",
+      "value": "Konsol çalışır duruma gelince buradan S.A.I.L. ile konuşabilirim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/avianDescription",
+      "value": "Rebooting this station should enable me to talk to SAIL."
+    },
+    {
+      "op": "replace",
+      "path": "/avianDescription",
+      "value": "Bu istasyonu yeniden başlatırsam S.A.I.L. ile konuşabilirim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ship-based Artificial Intelligence Lattice, or S.A.I.L for short."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gemi Tabanlı Yapay Zekâ Ağı, kısaca S.A.I.L."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/floranDescription",
+      "value": "Floran fix thisss panel to wake ship up!"
+    },
+    {
+      "op": "replace",
+      "path": "/floranDescription",
+      "value": "Floran bu paneli onarsın, gemi uyansssın!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Distressed. I first need to reboot this station to communicate with SAIL."
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "Endişeli. S.A.I.L. ile iletişim kurmak için önce bu istasyonu yeniden başlatmalıyım."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/humanDescription",
+      "value": "If I can reboot this station SAIL should come back online!"
+    },
+    {
+      "op": "replace",
+      "path": "/humanDescription",
+      "value": "Bu istasyonu yeniden başlatabilirsem S.A.I.L. tekrar devreye girecek!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/hylotlDescription",
+      "value": "This console will allow me to communicate with SAIL. I need to reboot it first."
+    },
+    {
+      "op": "replace",
+      "path": "/hylotlDescription",
+      "value": "S.A.I.L. ile buradan konuşabilirim. Önce konsolu yeniden başlatmalıyım."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/novakidDescription",
+      "value": "Time to reboot this station so I can talk to SAIL."
+    },
+    {
+      "op": "replace",
+      "path": "/novakidDescription",
+      "value": "S.A.I.L. ile konuşmak için bu istasyonu yeniden başlatma zamanı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Science S.A.I.L"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bilim S.A.I.L"
     }
   ]
 ]

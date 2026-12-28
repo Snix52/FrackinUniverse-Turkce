@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Solid, reliable Kirhosi construction."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sağlam, güvenilir Kirhos yapımı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kirhosi Sloped Panel"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kirhos Eğimli Paneli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

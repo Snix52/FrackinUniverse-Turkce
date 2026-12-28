@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/slimepersonDescription",
+      "value": "Ah, the double helix. The spiral of life. "
+    },
+    {
+      "op": "replace",
+      "path": "/slimepersonDescription",
+      "value": "Ah, çift sarmal. Yaşamın spirali."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cell Door"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hücre Kapısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A barrier composed of two coiling bars."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İki kıvrımlı çubuktan oluşan bir bariyer."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "...The larger question still remains, however: What are Black Stars? How do they fail to generate any real light and yet maintain orbits and gravity...and allow for life in their sphere of influence? None of it makes any sense and there must be -some- sort of sense to it. And yet...conventional physics cannot adequately explain it. Not even Denshubbs Law of Matter can apply to them in full, a fact that still baffles science to this day."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "...Asıl soru hâlâ yanıtsız. Kara Yıldızlar nedir? Neredeyse hiç ışık yaymadan nasıl oluyor da çekim güçlerini koruyor, gökcisimlerini yörüngede tutuyor ve çevrelerinde yaşama izin veriyorlar? Bunun bir mantığı olmalı. Oysa... bildiğimiz fizik yetersiz kalıyor. Denshubbs'un Madde Yasası bile onlara tam olarak uygulanamıyor. Bilim dünyası hâlâ şaşkın."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Datacube"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Veri Küpü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "Black Stars"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Kara Yıldızlar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

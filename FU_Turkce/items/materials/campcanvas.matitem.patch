@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ultra light, yet ultra strong. Avali tents can stop bullets!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Son derece hafif ve bir o kadar sağlam. Avali çadırları mermi bile durdurur!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Nanocanvas"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Nano Tuval"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

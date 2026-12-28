@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a unique, powerful crew member that provides a 20% reduction to fuel costs and ^yellow;Extreme Radiation Immunity^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yakıt tüketimini %20 azaltan ve ^yellow;Aşırı Radyasyona Bağışıklık^reset; sağlayan eşsiz, güçlü bir mürettebat üyesi tutar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "X'ian Explorer Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "X'ian Kâşifi Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Essential"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

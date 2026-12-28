@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Simple Pharitu headwear made for sparring."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Talim için yapılmış sade bir Pharitu başlığı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Scrapper's Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Dövüşçü Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

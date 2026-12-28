@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Our scanners indicate this will be a popular product."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tarayıcılarımıza göre bu ürün çok tutulacak."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Scandroid Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Scandroid Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

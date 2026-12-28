@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Nicely finished ornate metallic fence"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Güzel işlenmiş, süslü metal çit."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Steel Support Fence"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çelik Destek Çiti"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

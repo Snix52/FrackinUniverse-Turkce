@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Protovex"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Protovex"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A sort of energy-infused, beer-ish liquid.\n^cyan;+^white;20% ^pink;Poison ^cyan;Res^gray;, ^cyan;+^white;50 ^cyan;EP^gray;, ^red;Hammered ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Enerji aşılanmış, birayı andıran bir sıvı.\n^cyan;+^white;%20 ^pink;Zehir ^cyan;Direnci^gray;, ^cyan;+^white;50 ^cyan;Enerji^gray;, ^red;Zilzurna Sarhoş ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A sort of energy-infused, beer-ish liquid.\r\n^cyan;+^white;20% ^pink;Poison ^cyan;Res^gray;, ^cyan;+^white;50 ^cyan;EP^gray;, ^red;Hammered ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Enerji aşılanmış, birayı andıran bir sıvı.\n^cyan;+^white;%20 ^pink;Zehir ^cyan;Direnci^gray;, ^cyan;+^white;50 ^cyan;Enerji^gray;, ^red;Zilzurna Sarhoş ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A strange, ethereal brew. Perfect for an out of body experience.\n^cyan;Ethereal^reset; and ^red;Drunk^reset; for 30s."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tuhaf, ruhani bir içki. Bedeninden ayrılma deneyimi için ideal.\n30 sn boyunca ^cyan;Ruhani^reset; ve ^red;Sarhoş^reset; olursun."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A strange, ethereal brew. Perfect for an out of body experience.\r\n^cyan;Ethereal^reset; and ^red;Drunk^reset; for 30s."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tuhaf, ruhani bir içki. Bedeninden ayrılma deneyimi için ideal.\n30 sn boyunca ^cyan;Ruhani^reset; ve ^red;Sarhoş^reset; olursun."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Soulleaf Spritz"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ruhyaprağı Kokteyli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

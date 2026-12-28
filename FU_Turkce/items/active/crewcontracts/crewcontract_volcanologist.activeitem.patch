@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a volcanologist to provide ^red;30% Fire resistance^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^red;%30 Ateş Direnci^reset; sağlayan bir yanardağ bilimci tutar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Volcanologist Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yanardağ Bilimci Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

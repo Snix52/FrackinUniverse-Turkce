@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Stalker's Robe"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İz Sürücü Cübbesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Death themed body armor!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ölüm temalı gövde zırhı!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

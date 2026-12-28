@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Listen in style. Perfect for Floyd."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Müziği tarzınla dinle. Floyd için birebir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hi-Fi Earphones"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hi-Fi Kulaklık"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Scorched Core"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kavrulmuş Çekirdek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Alazlanmış Çekirdek"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kavrulmuş Çekirdek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The source of a creature's fiery abilities. Can be used for crafting."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir yaratığın ateş güçlerinin kaynağı. Üretimde kullanılır."
+    }
+  ]
+]

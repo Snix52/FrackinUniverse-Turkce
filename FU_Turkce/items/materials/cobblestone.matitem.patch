@@ -1,0 +1,90 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hard cobblestones, smooth to the touch.\n^green;Extractable^reset;, ^orange;Crushable^reset;, ^red;Smeltable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Dokununca pürüzsüz gelen sert parke taşları.\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;, ^red;Eritilebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hard cobblestones, smooth to the touch.\r\n^green;Extractable^reset;, ^orange;Crushable^reset;, ^red;Smeltable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Dokununca pürüzsüz gelen sert parke taşları.\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;, ^red;Eritilebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cobblestone"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kaldırım Taşı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Parke Taşı"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kaldırım Taşı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

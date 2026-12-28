@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "Day 4 - I found a solid metal of a sort. It remains translucent but glowing, even in darkness. Whether it is metal or crystal, I can't tell. I'm glad it's here though, because I can see some movement in the darkness around me. Little glowing eyes are peering from the shadows..."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "4. Gün - Katı bir metal buldum galiba. Yarı saydam, karanlıkta bile parlıyor. Metal mi kristal mi anlayamadım. İyi ki buldum, çünkü etrafımdaki karanlıkta bir kıpırtı var. Gölgelerin içinden küçük parlak gözler bakıyor..."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Datacube"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Veri Küpü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "Travel Log: Penumbra 4"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Seyir Defteri - Penumbra 4"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

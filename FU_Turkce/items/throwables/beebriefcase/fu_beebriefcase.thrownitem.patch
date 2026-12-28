@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Throw to release a swarm of bees!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir arı sürüsü salmak için fırlat!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Briefcase o' Bees"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Arı Dolu Evrak Çantası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

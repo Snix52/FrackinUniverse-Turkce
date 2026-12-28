@@ -2,13 +2,65 @@
   [
     {
       "op": "test",
-      "path": "/category",
-      "value": "seed"
+      "path": "/shortdescription",
+      "value": "Lactarius Indigo"
     },
     {
       "op": "replace",
-      "path": "/category",
-      "value": "Tohum"
+      "path": "/shortdescription",
+      "value": "Lactarius Indigo Sporu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Resistant to shadow effects."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gölge etkilerine karşı dayanıklı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

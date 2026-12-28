@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Primary^reset;: Plays the selected music\n^yellow;Secondary^reset;: Resets the background music"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;Sol tık^reset;: Seçili müziği çal\n^yellow;Sağ tık^reset;: Arka plan müziğini sıfırla"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Primary^reset;: Plays the selected music\r\n^yellow;Secondary^reset;: Resets the background music"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;Sol tık^reset;: Seçili müziği çal\n^yellow;Sağ tık^reset;: Arka plan müziğini sıfırla"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Portable Music Player"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Taşınabilir Müzik Çalar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

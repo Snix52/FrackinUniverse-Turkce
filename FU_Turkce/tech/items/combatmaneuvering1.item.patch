@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Short-ranged double-tap dodge. Increases Shield Bash chance and Protection.\n^green;It's safe to sell this item, you won't lose the tech.^reset;\n^yellow;In multiplayer:^reset; giving this item to another player will teach them this tech."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yön tuşuna art arda iki kez basarak kısa mesafeli bir kaçınma hareketi yap. Kalkan Darbesi şansını ve Korumayı artırır.\n^green;Bu eşyayı güvenle satabilirsin. Tech'i kaybetmezsin.^reset;\n^yellow;Çok oyunculuda:^reset; Bu eşyayı başka bir oyuncuya verirsen o da bu Tech'i öğrenir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Short-ranged double-tap dodge. Increases Shield Bash chance and Protection.\r\n^green;It's safe to sell this item, you won't lose the tech.^reset;\r\n^yellow;In multiplayer:^reset; giving this item to another player will teach them this tech."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yön tuşuna art arda iki kez basarak kısa mesafeli bir kaçınma hareketi yap. Kalkan Darbesi şansını ve Korumayı artırır.\n^green;Bu eşyayı güvenle satabilirsin. Tech'i kaybetmezsin.^reset;\n^yellow;Çok oyunculuda:^reset; Bu eşyayı başka bir oyuncuya verirsen o da bu Tech'i öğrenir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "^#77acc3;Dodge^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "^#77acc3;Kaçınma^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

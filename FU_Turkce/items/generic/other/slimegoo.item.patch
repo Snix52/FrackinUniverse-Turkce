@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Goo"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yapışkan Balçık"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Gloppy, runny and rather gross looking slime goo."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Cıvık, yapış yapış ve epey iğrenç görünen bir balçık."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

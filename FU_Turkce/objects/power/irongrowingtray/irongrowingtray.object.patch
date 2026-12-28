@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Isı lambasıyla çalışan bir yetiştirme tepsisi. 3 tohum ve ^red;ekstra^reset; su gerekir. ^cyan;Üretimi artırmak için ^orange;1W ^cyan;güç gerekir^reset;. Bilgi için tara."
+      "value": "Isı lambalı bir yetiştirme tepsisi. 3 tohum ve ^red;daha fazla^reset; su gerekir. ^cyan;Üretimi artırmak için ^orange;1W ^cyan;güç gerekir^reset;. Bilgi için tara."
     }
   ],
   [
@@ -21,6 +21,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^cyan;Isı Lambalı Tepsi^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

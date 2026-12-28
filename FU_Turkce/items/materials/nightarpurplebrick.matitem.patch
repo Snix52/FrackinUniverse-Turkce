@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A strong wall made of penumbral bricks."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Penumbra tuğlalarından yapılmış sağlam bir duvar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Penumbral Brick"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Penumbra Tuğlası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

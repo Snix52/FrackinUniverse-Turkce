@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A light breathable top suitable for working out. No pain, no gain, right?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Spora uygun, hafif ve hava alan bir üst. Emek olmadan yemek olmaz, değil mi?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Sleeveless Top"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kolsuz Üst"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -140,7 +140,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/0",
-      "value": "ÖZGÜRÜM! NİHAYET! Efendim, minnettarlığımın karşılığı olarak sizinle yolculuk etmek isterim!"
+      "value": "ÖZGÜRÜM! SONUNDA! Efendim, minnettarlığımı göstermek için yolculuğunuzda size eşlik etmek isterim!"
     }
   ],
   [
@@ -152,7 +152,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/1",
-      "value": "Muhteşem, harika oksijen. Kendine bir iyilik et: Avianlarla arkadaş olma. Berbattı. Uygun görürsen artık sana eşlik edeceğim."
+      "value": "Ah, güzelim oksijen! Kendine bir iyilik et, Avianlarla arkadaş olma. Berbattı. İzin verirsen bundan böyle seninle geleceğim."
     }
   ],
   [
@@ -164,7 +164,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/2",
-      "value": "Beni böylesine nazikçe kurtardığına göre, artık birlikte sırları çözelim."
+      "value": "Lütfedip beni özgürlüğüme kavuşturdun. Gel, şimdi de sırları birlikte çözelim."
     }
   ],
   [
@@ -176,7 +176,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/3",
-      "value": "Sanırım beni sonsuza dek alıkoyacaklarını söylediklerinde bunu kelimenin tam anlamıyla kastetmişler. Avianların konukseverliği pek iyi değil."
+      "value": "Beni sonsuza dek burada tutacaklarını söylediklerinde ciddilermiş demek. Avianlar pek konuksever sayılmaz."
     }
   ],
   [
@@ -273,6 +273,30 @@
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/default/default/2",
       "value": "Burada kalmamı ister misin, <entityname>?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Investigation"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Soruşturma"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Occult Scholar"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Okült Bilgini"
     }
   ]
 ]

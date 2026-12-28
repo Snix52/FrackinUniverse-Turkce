@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Helps all of your strikes really count."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Her darbenin hakkını vermene yardım eder."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Targeting Goggles"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hedefleme Gözlüğü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

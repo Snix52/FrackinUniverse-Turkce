@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A lesser-known brand of Mountain Dew. Still tastes like crap. ^pink;Frost ^cyan;Immunity^gray;, ^cyan;+^white;20% ^pink;Ice ^cyan;Res ^gray;(^white;30s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Mountain Dew'un pek bilinmeyen bir çeşidi. Tadı yine berbat. ^pink;Donma ^cyan;Bağışıklığı^gray;, ^cyan;+^white;%20 ^pink;Buz ^cyan;Direnci ^gray;(^white;30 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Code Zerchesium"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kod Zerchesium"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

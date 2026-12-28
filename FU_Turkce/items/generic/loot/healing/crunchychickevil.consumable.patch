@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Possessed by Richard Simmons. Unimaginably evil. And fit.\n^red;Insanity ^gray;(^white;1m^gray;)^reset;\n^red;Type: Raw Meat^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İçine Richard Simmons girmiş. İnanılmaz kötü. Ve formda.\n^red;Delilik ^gray;(^white;1 dk^gray;)^reset;\n^red;Tür: Çiğ Et^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Possessed by Richard Simmons. Unimaginably evil. And fit.\r\n^red;Insanity ^gray;(^white;1m^gray;)^reset;\r\n^red;Type: Raw Meat^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İçine Richard Simmons girmiş. İnanılmaz kötü. Ve formda.\n^red;Delilik ^gray;(^white;1 dk^gray;)^reset;\n^red;Tür: Çiğ Et^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Crunchy Evil Chick"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çıtır Kötü Civciv"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

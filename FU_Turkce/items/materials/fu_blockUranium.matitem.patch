@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Slab of purified Uranium. I wouldn't touch this stuff - Radioactive."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Saflaştırılmış Uranyumdan yapılmış bir döşeme. Radyoaktif; dokunmanı önermem."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Uranium Slab"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Uranyum Döşemesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

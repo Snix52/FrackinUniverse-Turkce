@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The combination of a poisonous berry and a frozen steak ends up with a surprisingly tasty meal!\n^green;Heal ^white;30 ^gray;(^white;2s^gray;)^reset; ^orange;Type: Cooked Meat + Fruits^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Zehirli bir yemişle donmuş bifteğin birleşiminden şaşırtıcı derecede lezzetli bir yemek çıkıyor!\n^green;İyileştirme ^white;30 ^gray;(^white;2 sn^gray;)^reset; ^orange;Tür: Pişmiş Et + Meyve^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The combination of a poisonous berry and a frozen steak ends up with a surprisingly tasty meal!\r\n^green;Heal ^white;30 ^gray;(^white;2s^gray;)^reset; ^orange;Type: Cooked Meat + Fruits^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Zehirli bir yemişle donmuş bifteğin birleşiminden şaşırtıcı derecede lezzetli bir yemek çıkıyor!\n^green;İyileştirme ^white;30 ^gray;(^white;2 sn^gray;)^reset; ^orange;Tür: Pişmiş Et + Meyve^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Berrymeat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yemişli Et"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

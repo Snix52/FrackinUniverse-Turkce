@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Hâlâ canlı beyinlerle dolu kapsüllerle çalışıyor gibi görünen bir çılgın bilim ürünü. ^orange;Yavaş yavaş uyanır; bilinç düzeyi üretimi belirler.^reset; Azami güç ^orange;60W^reset;. ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
+      "value": "Çılgın bir bilim deneyi ürünü. İçinde canlı beyinler bulunan kapsüllerle çalışıyor gibi. ^orange;Yavaş yavaş uyanır. Ürettiği güç bilinç düzeyine bağlıdır.^reset; En fazla ^orange;60W^reset; güç üretir. ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
     }
   ],
   [
@@ -21,6 +21,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^cyan;Nöro-Psiyonik Jeneratör^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

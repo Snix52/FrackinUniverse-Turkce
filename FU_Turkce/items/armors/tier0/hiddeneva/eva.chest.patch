@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This E.V.A suit is charred and no longer operational."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu E.V.A giysisi kömürleşmiş ve artık çalışmıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Charred E.V.A Suit"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kömürleşmiş E.V.A Giysisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

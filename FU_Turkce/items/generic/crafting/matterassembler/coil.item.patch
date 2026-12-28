@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A special electrical coil. It has the ability to charge itself."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kendi kendini şarj edebilen özel bir elektrik bobini."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Coil"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bobin"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

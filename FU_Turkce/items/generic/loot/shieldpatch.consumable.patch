@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;Repair ^white;140% ^green;Shield HP^reset;, and gain +^cyan;42^reset;% Defense Tech Efficiency (^white;30s^reset;)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;Kalkan Canını ^white;%140 ^green;onarır^reset; ve +%^cyan;42^reset; Savunma Teknolojisi Verimliliği (^white;30 sn^reset;)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Shield Patch"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kalkan Yaması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

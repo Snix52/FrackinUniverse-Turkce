@@ -20,7 +20,59 @@
     {
       "op": "replace",
       "path": "/description",
+      "value": "Duvara takılan çok rahatsız bir yatak. En fazla 4 tane yerleştirebilirsin. ^yellow;Mürettebat +1^reset;. Mürettebat Tapusu sayılır. ^red;Yalnızca BYOS^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
       "value": "Bu berbat yataklar duvara takılır ve korkunç derecede rahatsızdır. En fazla 4 tane yerleştirebilirsin. ^yellow;Mürettebat +1^reset;. Mürettebat tapusu sayılır. ^red;Yalnızca BYOS^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Duvara monte edilen çok rahatsız bir yatak. En fazla 4 tane kurabilirsin. ^yellow;Mürettebat +1^reset;. Mürettebat Tapusu sayılır. ^red;Yalnızca BYOS^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
     }
   ]
 ]

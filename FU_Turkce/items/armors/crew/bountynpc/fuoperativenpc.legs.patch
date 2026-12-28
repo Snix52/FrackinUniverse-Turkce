@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Operative Leg Armor"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ajan Bacak Zırhı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Stylish, classy, and dangerous."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Şık, zarif ve tehlikeli."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

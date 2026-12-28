@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Radioactive Barrier"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Radyasyon Bariyeri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An EPP module that resists the Radioactive element, ^green;+25% Rad Resist, Rad-Burn Immunity^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Radyasyona karşı EPP modülü. ^green;+%25 Radyasyon Direnci, Radyasyon Yanığı Bağışıklığı^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Radioactive Barrier"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Radyasyon Bariyeri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

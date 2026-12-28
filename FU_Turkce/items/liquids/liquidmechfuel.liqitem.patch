@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An industrial-grade fuel obtained from refining lesser fuel using a catalyst."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Düşük kaliteli yakıtın katalizörle rafine edilmesiyle elde edilen sanayi tipi yakıt."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Refined Fuel"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Rafine Yakıt"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A mysterious substance that can directly affect organic brainwaves."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Organik beyin dalgalarını doğrudan etkileyebilen gizemli bir madde."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Protheon"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Protheon"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

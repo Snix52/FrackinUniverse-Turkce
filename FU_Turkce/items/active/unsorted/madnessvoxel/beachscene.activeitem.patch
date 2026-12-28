@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A picture of you on a beach, dated 600 years ago. On the horizon, a misty figure stands. It emanates cold malice."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Seni kumsalda gösteren, 600 yıl öncesine ait bir fotoğraf. Ufukta sisler içinde bir siluet var. Buz gibi bir kötülük saçıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "A Beach Photograph"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bir Kumsal Fotoğrafı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

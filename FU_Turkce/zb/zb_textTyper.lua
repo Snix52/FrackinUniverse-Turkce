@@ -70,9 +70,9 @@ function textTyper.init(textData, stringToPrint, sound)
 	end
 
 	if textCopy == nil then
-		textCopy = "^red;ERROR -^reset;\ntextTyper.init received a nil value in 'stringToPrint'"
+		textCopy = "^red;HATA -^reset;\ntextTyper.init için 'stringToPrint' değeri eksik."
 	elseif type(textCopy) ~= "string" then
-		textCopy = "^red;ERROR -^reset;\ntextTyper.init received a non-string value in 'stringToPrint'"
+		textCopy = "^red;HATA -^reset;\ntextTyper.init için 'stringToPrint' değeri metin olmalı."
 	end
 
 	for i = 1, string.len(textCopy) do

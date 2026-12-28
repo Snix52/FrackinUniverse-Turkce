@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "The Kir'vat are a faction made up of artisans, scholars and artisans, their burning curiosity drives them to pursue knowledge above all else, to the point that it can sometimes lead them into trouble. They travel the galaxy and set up temporary outposts to complete a new vein of research before moving on again. They are naturally optimistic, see a silver lining in everything and are always willing to lend a hand to help those in need."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "Kir'vat, zanaatkâr ve bilginlerden oluşan bir topluluk. İçlerini yakan merak yüzünden her şeyden önce bilginin peşinden giderler. Bazen bu yüzden başları derde girer. Galaksiyi dolaşır, yeni bir araştırmayı tamamlamak için geçici karakollar kurar, sonra yine yola çıkarlar. Doğuştan iyimserdirler. Her şeyin iyi yanını görür, ihtiyacı olana seve seve el uzatırlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Details the Kir'vat sect of the Veluu."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Vel'uu halkının Kir'vat kolunu anlatıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "The Kir'vat"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Kir'vat"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

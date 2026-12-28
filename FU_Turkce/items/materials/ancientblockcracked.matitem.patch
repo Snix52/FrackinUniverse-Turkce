@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "These bricks have been weathered by time."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu tuğlalar zamanla aşınmış."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ancient Cracked Block"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kadim Çatlak Blok"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

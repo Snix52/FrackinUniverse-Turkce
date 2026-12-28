@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;Weight : 1g^reset;.\n^blue;Madness Gain^reset; 3\n"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;Ağırlık: 1 g^reset;.\n^blue;Delilik Kazanımı^reset; 3\n"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;Weight : 1g^reset;.\r\n^blue;Madness Gain^reset; 3\r\n"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;Ağırlık: 1 g^reset;.\n^blue;Delilik Kazanımı^reset; 3\n"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

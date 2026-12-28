@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Impervium walls made to support heavy weights."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ağır yükleri taşımak için tasarlanmış Impervium duvarlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Impervium Wall Beams"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Impervium Duvar Kirişleri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

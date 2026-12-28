@@ -1,0 +1,69 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Charm Necklace"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Cazibe Kolyesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Positively marvellous, darling!\n^green;+20%^reset; Charisma (Trading)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tek kelimeyle harika, tatlım!\n^green;+20%^reset; Karizma (Ticaret)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Positively marvellous, darling!\r\n^green;+20%^reset; Charisma (Trading)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tek kelimeyle harika, tatlım!\n^green;+20%^reset; Karizma (Ticaret)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Charm Necklace"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Cazibe Kolyesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

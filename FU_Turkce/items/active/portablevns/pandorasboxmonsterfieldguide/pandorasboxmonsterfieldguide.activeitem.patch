@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;[Arrow Keys] - Navigate options, [Space or Enter] - Select options^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;[Yön Tuşları] - Seçenekler arasında gezin, [Boşluk veya Enter] - Seç^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Monster Field Guide"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Canavar Saha Rehberi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

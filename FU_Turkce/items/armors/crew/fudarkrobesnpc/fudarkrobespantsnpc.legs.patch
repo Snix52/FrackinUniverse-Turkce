@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Stalker's Legs"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İz Sürücü Pantolonu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Dangerous and deadly pants!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tehlikeli ve ölümcül pantolon!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

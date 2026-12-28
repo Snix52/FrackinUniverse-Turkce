@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "We once included a button on the side of the mask that released Miasmop fumes. (Those eventually got recalled.)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir ara yanına Miasmop dumanı salan bir düğme koymuştuk. (Sonradan o maskeleri geri çağırdık.)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Miasmop Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Miasmop Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

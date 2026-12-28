@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Her şeyi kızart gitsin! İnsanların eski gözdesi. ^orange;Tür: Pişmiş Deniz Ürünü + Sebze^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fish and Chips"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Balık ve Patates Kızartması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Balık Ve Cips"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Balık ve Patates Kızartması"
+    }
   ]
 ]

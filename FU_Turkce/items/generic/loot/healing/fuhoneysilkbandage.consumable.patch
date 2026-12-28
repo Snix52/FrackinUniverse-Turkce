@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;Heal ^white;120 ^gray;over ^white;20s\n^green;Cures ^pink;Burning^gray;, ^pink;Cold^gray;, ^pink;Electrified^gray;, ^pink;Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;İyileştirme ^white;120 ^gray;Süre ^white;20 sn\n^green;Giderir ^pink;Yanma^gray;, ^pink;Soğuk^gray;, ^pink;Elektriklenme^gray;, ^pink;Zehirlenme^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^green;Heal ^white;120 ^gray;over ^white;20s\r\n^green;Cures ^pink;Burning^gray;, ^pink;Cold^gray;, ^pink;Electrified^gray;, ^pink;Poisoned^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^green;İyileştirme ^white;120 ^gray;Süre ^white;20 sn\n^green;Giderir ^pink;Yanma^gray;, ^pink;Soğuk^gray;, ^pink;Elektriklenme^gray;, ^pink;Zehirlenme^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Honeysilk Bandage"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bal İpeği Bandajı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

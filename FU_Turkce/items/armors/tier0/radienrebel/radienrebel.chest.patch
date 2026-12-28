@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A crop top worn by X'i war rebels. ^reset;+5%^reset; to Mental Protection."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "X'i isyancılarının savaşta giydiği kısa üst. ^reset;+%5^reset; Zihinsel Koruma."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "X'i Tailored Shirt"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "X'i Özel Dikim Gömleği"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

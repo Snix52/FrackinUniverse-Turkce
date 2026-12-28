@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/collar/displayName",
+      "value": "Gravity Harness"
+    },
+    {
+      "op": "replace",
+      "path": "/collar/displayName",
+      "value": "Yerçekimi Koşumu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A floaty pet. Okay then."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Havada süzülen bir evcil hayvan. Peki öyleyse."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Gravity Harness"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yerçekimi Koşumu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

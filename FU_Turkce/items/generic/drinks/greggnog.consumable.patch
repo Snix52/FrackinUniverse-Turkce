@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Greggnog"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Greggnog"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An alcoholic drink made of eggs and Gregs. It's god-damned delicious!\n^green;Heal ^white;50% ^green;HP ^gray;(^white;30s^gray;)^reset;, 35% ^red;Slow^reset;, ^red;Drunk^gray; (^white;30s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yumurta ve Greg ile yapılan alkollü bir içki. Acayip lezzetli!\n^green;İyileştirme ^white;%50 ^green;Can ^gray;(^white;30 sn^gray;)^reset;, %35 ^red;Yavaşlık^reset;, ^red;Sarhoş^gray; (^white;30 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An alcoholic drink made of eggs and Gregs. It's god-damned delicious!\r\n^green;Heal ^white;50% ^green;HP ^gray;(^white;30s^gray;)^reset;, 35% ^red;Slow^reset;, ^red;Drunk^gray; (^white;30s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yumurta ve Greg ile yapılan alkollü bir içki. Acayip lezzetli!\n^green;İyileştirme ^white;%50 ^green;Can ^gray;(^white;30 sn^gray;)^reset;, %35 ^red;Yavaşlık^reset;, ^red;Sarhoş^gray; (^white;30 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
+    }
+  ]
+]

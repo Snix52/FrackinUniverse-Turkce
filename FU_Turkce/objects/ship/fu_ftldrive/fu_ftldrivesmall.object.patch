@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Uzay gemileri için bir FTL motoru. Yıldızlararası ve STL yolculuğu sağlar. ^orange;Gemi Hızı: +3^reset;. ^red;Yalnızca BYOS^reset;"
+      "value": "Bu FTL motoruyla hem yıldızlar arası yolculuk hem de STL yolculuğu yapabilirsin. ^orange;Gemi Hızı: +3^reset;. ^red;Yalnızca BYOS^reset;"
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "FTL motoru küçççük ama Floran idare eder."
+      "value": "FTL motoru küçük olsssun, Floran idare eder."
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/humanDescription",
-      "value": "Küçük ama her gemide bir FTL motoru olmalı."
+      "value": "Biraz küçük ama her gemiye bir FTL motoru şart."
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/hylotlDescription",
-      "value": "Galaksilerarası yolculuk için küçük model bir FTL motoru."
+      "value": "Galaksiler arası yolculuk için tasarlanmış küçük bir FTL motoru."
     }
   ],
   [
@@ -105,6 +105,46 @@
       "op": "replace",
       "path": "/novakidDescription",
       "value": "Bu ışıktan hızlı makine gayet iyi çalışıyo, biraz ufak ama."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Temel"
     }
   ]
 ]

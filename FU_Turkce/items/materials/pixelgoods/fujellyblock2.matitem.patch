@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Gelatinous Block"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Jelatinimsi Blok"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Thickened jelly. It's really tempting to eat it."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Koyulaştırılmış jöle. Yememek için kendimi zor tutuyorum."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

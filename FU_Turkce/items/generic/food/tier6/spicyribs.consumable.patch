@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Tatlı ve acılı kaburga. Nefis! ^orange;Tür: Pişmiş Et^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Spicy Ribs"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Acılı Kaburga"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Baharatlı Kaburga"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Acılı Kaburga"
+    }
   ]
 ]

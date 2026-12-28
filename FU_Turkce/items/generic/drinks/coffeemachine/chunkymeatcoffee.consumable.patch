@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Please don't.\n^cyan;+^white;15% ^cyan;Run ^gray;(^white;1m^gray;)\n^cyan;Caffeinated ^gray;(^white;1m^gray;)\n^blue;Madness Gain^reset; 2"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Lütfen yapma.\n^cyan;+^white;%15 ^cyan;Koşu ^gray;(^white;1 dk^gray;)\n^cyan;Kafeinli ^gray;(^white;1 dk^gray;)\n^blue;Delilik Kazanımı^reset; 2"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Please don't.\r\n^cyan;+^white;15% ^cyan;Run ^gray;(^white;1m^gray;)\r\n^cyan;Caffeinated ^gray;(^white;1m^gray;)\r\n^blue;Madness Gain^reset; 2"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Lütfen yapma.\n^cyan;+^white;%15 ^cyan;Koşu ^gray;(^white;1 dk^gray;)\n^cyan;Kafeinli ^gray;(^white;1 dk^gray;)\n^blue;Delilik Kazanımı^reset; 2"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Chunky Meat Coffee"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Et Parçalı Kahve"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
+    }
+  ]
+]

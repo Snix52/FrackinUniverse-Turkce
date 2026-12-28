@@ -1,0 +1,69 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/collar/displayName",
+      "value": "Shock Aura I"
+    },
+    {
+      "op": "replace",
+      "path": "/collar/displayName",
+      "value": "Şok Halesi I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets an electric aura!\n^green;+20%^reset; Electric Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evcil hayvanın elektrik halesi kazanır!\n^green;+%20^reset; Elektrik Direnci"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your pet gets an electric aura!\r\n^green;+20%^reset; Electric Resistance"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evcil hayvanın elektrik halesi kazanır!\n^green;+%20^reset; Elektrik Direnci"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Shock Aura Collar I"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Şok Halesi Tasması I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

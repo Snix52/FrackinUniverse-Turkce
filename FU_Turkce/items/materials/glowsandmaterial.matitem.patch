@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Glowing Sand"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Işıldayan Kum"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An interesting and unusual irradiated sand.\n^blue;+^white;1 ^blue;Fuel^reset;\n^green;Extractable^reset;, ^orange;Siftable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İlginç, sıra dışı, radyasyona maruz kalmış kum.\n^blue;+^white;1 ^blue;Yakıt^reset;\n^green;Çıkarılabilir^reset;, ^orange;Elenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An interesting and unusual irradiated sand.\r\n^blue;+^white;1 ^blue;Fuel^reset;\r\n^green;Extractable^reset;, ^orange;Siftable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İlginç, sıra dışı, radyasyona maruz kalmış kum.\n^blue;+^white;1 ^blue;Yakıt^reset;\n^green;Çıkarılabilir^reset;, ^orange;Elenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

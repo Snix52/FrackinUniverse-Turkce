@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An amazing grappler. Use carefully, as it is ^orange;very^reset; fast."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Müthiş bir tutunma kancası. ^orange;Çok^reset; hızlı, dikkatli kullan."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Nano-Tether"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Nano Bağ"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

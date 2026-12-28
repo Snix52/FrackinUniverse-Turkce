@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A simple hood to shield your sensitive eyes from the harsh light of the sun."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Hassas gözlerini sert güneş ışığından koruyan basit bir kapüşon."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Black Hood"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Siyah Kapüşon"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

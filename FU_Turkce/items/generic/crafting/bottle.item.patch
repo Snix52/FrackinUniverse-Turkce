@@ -14,6 +14,30 @@
   [
     {
       "op": "test",
+      "path": "/description",
+      "value": "Sıvıların saklanması için uygundur."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıvıları saklamak için ideal."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Sıvı saklamak için mükemmel."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıvıları saklamak için ideal."
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/shortdescription",
       "value": "Empty Bottle"
     },
@@ -21,6 +45,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Boş Şişe"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

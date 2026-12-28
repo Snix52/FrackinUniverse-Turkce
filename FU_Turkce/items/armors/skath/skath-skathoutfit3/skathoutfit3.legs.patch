@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Moderately comfy, reasonably easy to wear."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Epey rahat, giymesi oldukça kolay."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Skathian Straights"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Skath Düz Pantolonu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

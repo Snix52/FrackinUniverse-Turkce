@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Mark of the Edgelord.\n^cyan;Immune^reset;: ^red;Common Sense^reset;, ^red;Charisma^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Aykırılık meraklısının alameti.\n^cyan;Bağışıklık^reset;: ^red;Sağduyu^reset;, ^red;Karizma^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Mark of the Edgelord.\r\n^cyan;Immune^reset;: ^red;Common Sense^reset;, ^red;Charisma^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Aykırılık meraklısının alameti.\n^cyan;Bağışıklık^reset;: ^red;Sağduyu^reset;, ^red;Karizma^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Douche Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hıyar Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

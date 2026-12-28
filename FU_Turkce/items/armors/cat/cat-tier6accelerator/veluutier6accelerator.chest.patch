@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Imbued with extra defensive power, this collar fills its wielder with extra energy."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ek savunma gücüyle aşılanmış bu tasma takana fazladan enerji verir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cat's Prime Energy Collar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Üstün Kedi Enerji Tasması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

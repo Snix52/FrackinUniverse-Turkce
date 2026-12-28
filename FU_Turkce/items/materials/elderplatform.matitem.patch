@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Whatever this is made from, it's not normal."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Her neyden yapıldıysa, sıradan bir şey değil."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Elder Platform"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Elder Platformu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

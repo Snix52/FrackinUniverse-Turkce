@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A diamond lantern. Refracts light for high brightness."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Elmas bir fener. Işığı kırarak yüksek parlaklık sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Diamond Lantern"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Elmas Fener"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

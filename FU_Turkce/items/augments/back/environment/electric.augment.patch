@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Electric Resist I"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Elektrik Direnci I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Provides +10% Electric Resist"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%10 Elektrik Direnci sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Electric Resist I"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Elektrik Direnci I"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

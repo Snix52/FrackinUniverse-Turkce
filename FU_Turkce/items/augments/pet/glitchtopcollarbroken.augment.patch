@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/collar/displayName",
+      "value": "Glitch Aura (Broken)"
+    },
+    {
+      "op": "replace",
+      "path": "/collar/displayName",
+      "value": "Glitch Halesi (Kırık)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A broken collar from a glitchtop. What can you do with this?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir Glitchtop'tan kalma kırık tasma. Bununla ne yapabilirsin?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Glitchtop Collar (Broken)"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Glitchtop Tasması (Kırık)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

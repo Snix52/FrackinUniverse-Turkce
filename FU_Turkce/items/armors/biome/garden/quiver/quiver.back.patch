@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;10^reset;% Damage (Bows)\n+^green;10^reset;% Draw Speed (Bows)\n+^green;2^reset;% Airborne Damage (Bows)\n-^green;2^reset; Energy Per Shot (Bows)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%^green;10^reset; Hasar (Yaylar)\n+%^green;10^reset; Germe Hızı (Yaylar)\n+%^green;2^reset; Havada Hasar (Yaylar)\n-^green;2^reset; Atış Başına Enerji (Yaylar)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+^green;10^reset;% Damage (Bows)\r\n+^green;10^reset;% Draw Speed (Bows)\r\n+^green;2^reset;% Airborne Damage (Bows)\r\n-^green;2^reset; Energy Per Shot (Bows)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%^green;10^reset; Hasar (Yaylar)\n+%^green;10^reset; Germe Hızı (Yaylar)\n+%^green;2^reset; Havada Hasar (Yaylar)\n-^green;2^reset; Atış Başına Enerji (Yaylar)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Basic Quiver"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Basit Sadak"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

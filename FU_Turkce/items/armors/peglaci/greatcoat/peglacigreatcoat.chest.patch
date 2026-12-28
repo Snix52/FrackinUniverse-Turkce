@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A heavy, fur-lined leather coat embroidered with glyphs."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gliflerle işlenmiş, kürk astarlı ağır bir deri palto."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fur Greatcoat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kürklü Palto"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

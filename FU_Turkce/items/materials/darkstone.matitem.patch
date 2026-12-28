@@ -1,0 +1,81 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A stone of solid darkness found in the Umbra.\n^green;Extractable^reset;, ^orange;Crushable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Umbra'da bulunan katı karanlıktan bir taş.\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A stone of solid darkness found in the Umbra.\r\n^green;Extractable^reset;, ^orange;Crushable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Umbra'da bulunan katı karanlıktan bir taş.\n^green;Çıkarılabilir^reset;, ^orange;Kırılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/floranDescription",
+      "value": "Sssstone of darknessss."
+    },
+    {
+      "op": "replace",
+      "path": "/floranDescription",
+      "value": "Karanlık taşşşı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Statement. Hard darkness."
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "Bildirim. Sert karanlık."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Block of Darkstone"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kara Taş Bloğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Uzaylı meyvesi reçeli. Yapış yapış. ^green;Tür: Meyve Tatlısı^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Alien Fruit Jam"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Uzaylı Meyvesi Reçeli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Uzaylı Meyve Reçeli"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Uzaylı Meyvesi Reçeli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
   ]
 ]

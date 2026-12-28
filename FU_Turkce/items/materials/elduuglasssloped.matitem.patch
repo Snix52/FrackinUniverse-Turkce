@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Glass made from refined crystal."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İşlenmiş kristalden yapılmış cam."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Basic Crystal Glass"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Temel Kristal Cam"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

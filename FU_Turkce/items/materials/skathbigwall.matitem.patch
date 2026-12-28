@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Thick panelling used to reinforce structures."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yapıları güçlendirmek için kullanılan kalın kaplama."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Large Impervium Wall"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Büyük Impervium Duvar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

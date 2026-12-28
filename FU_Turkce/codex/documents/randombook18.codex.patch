@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "Floranlar savaşı başlatınca Hylotl'ları korumaya neden bu kadar kolay geçtiğimizi biliyorsun, değil mi? Onları korumaya gerçekten yardım ettik ama Floranlar gelmeden önce sayılarının bu kadar artmasını zaten biz önlüyorduk. Bitkilerin nüfusu fazla agresif biçimde denetlemesine engel oluyoruz, hepsi bu. Biraz düşününce anlarsın. Balıklar ve kurbağalar ne yapar? Bir sürü yumurta bırakır. Hylotl'lar da buna çok benzer. Bu kadar çok Floran nasıl var, daha fazlası nasıl oluyor bilmiyorum ama Hylotl'larda yumurta gırla."
+      "value": "Floranlar savaşı başlatınca Hylotlları korumaya nasıl bu kadar kolay karar verdiğimizi biliyorsun, değil mi? Kendilerini savunmalarına gerçekten yardım ettik ama biz olmasak da nüfuslarını bu düzeyde tutabilirlerdi. Floranlar gelmeden önce sayılarının hızla artmasını zaten biz önlüyorduk. Şimdi tek yaptığımız, o bitkilerin nüfus kontrolünde aşırıya kaçmasını önlemek. Biraz düşününce anlarsın. Balıklar ve kurbağalar ne yapar? Bir sürü yumurta bırakır. Hylotllar da öyle. Floranlar nasıl ürüyor, nasıl bu kadar çoğaldılar, bilmiyorum. Ama Hylotllarda yumurta gırla."
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/contentPages/1",
-      "value": "Bir dahaki sefere sayılarından yakınsalar onlara bunu düşündür. Sürekli akınlarımızdan kurtulanların yalnızca %15'i Hylotl-Floran savaşlarının öbür tarafından sağ çıkmış olabilir; yani genel nüfusun yaklaşık %10'u kurtulmuş demek. Yine de biraz yardımımızla yem olmak yerine kendilerini savunmaya yetti. Ama türümüz imzaladığımız anlaşmayı bozarsa nüfuslarının azalmasından gerçekten endişe etmeleri gerekebilir."
+      "value": "Bir dahaki sefere sayılarının azlığından yakınırlarsa bunu hatırlat. Sürekli akınlarımızdan kurtulanların belki de yalnızca %15’i Hylotl-Floran savaşlarından sağ çıktı. Bu da toplam nüfusun yaklaşık %10’u demek. Yine de biraz yardımla kendilerini savunup yem olmaktan kurtulacak kadar kalabalıklardı. Ama bizimkiler imzaladığımız anlaşmayı bozarsa işte o zaman nüfuslarının azalmasından korkmakta haklı olurlar."
     }
   ],
   [
@@ -45,6 +45,46 @@
       "op": "replace",
       "path": "/title",
       "value": "Hylotl'ların Sayısı Neden Az..."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

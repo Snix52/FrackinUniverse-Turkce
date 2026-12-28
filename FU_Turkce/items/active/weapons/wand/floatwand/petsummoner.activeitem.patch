@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Used to summon your pets to your side.\nHold ^green;Shift^reset; to summon crew instead.\n^red;Consumes ALL energy^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evcil hayvanlarını yanına çağırır.\nMürettebatı çağırmak için ^green;Shift^reset; tuşunu basılı tut.\n^red;TÜM enerjiyi tüketir^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Used to summon your pets to your side.\r\nHold ^green;Shift^reset; to summon crew instead.\r\n^red;Consumes ALL energy^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evcil hayvanlarını yanına çağırır.\nMürettebatı çağırmak için ^green;Shift^reset; tuşunu basılı tut.\n^red;TÜM enerjiyi tüketir^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Companion Recall Device"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yoldaş Çağırma Aygıtı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

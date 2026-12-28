@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a hunter. Provides ^red;Burning^reset;, ^yellow;Proto-Poison^reset;, jungle and mud slow immmunities."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir avcı tutar. ^red;Yanma^reset; ve ^yellow;Proto-Zehir^reset; ile orman ve çamurda yavaşlamaya karşı bağışıklık sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hunter Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Avcı Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

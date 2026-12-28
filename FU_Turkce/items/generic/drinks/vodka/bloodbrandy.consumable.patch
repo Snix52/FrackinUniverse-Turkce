@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Blood Brandy"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kanlı Brendi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Red honey and booze combine with a little blood. Super tasty!\n^red;Drunk ^gray;(^white;1m^gray;)\n^green;Heal ^white;25% ^green;HP ^gray;(^white;15s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kırmızı bal ve içkiye biraz kan katılmış. Çok lezzetli!\n^red;Sarhoş ^gray;(^white;1 dk^gray;)\n^green;İyileştirme ^white;%25 ^green;Can ^gray;(^white;15 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Red honey and booze combine with a little blood. Super tasty!\r\n^red;Drunk ^gray;(^white;1m^gray;)\r\n^green;Heal ^white;25% ^green;HP ^gray;(^white;15s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kırmızı bal ve içkiye biraz kan katılmış. Çok lezzetli!\n^red;Sarhoş ^gray;(^white;1 dk^gray;)\n^green;İyileştirme ^white;%25 ^green;Can ^gray;(^white;15 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

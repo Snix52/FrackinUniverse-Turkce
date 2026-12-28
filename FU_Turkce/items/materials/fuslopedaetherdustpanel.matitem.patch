@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Sturdy hull panels made from tungsten and aether material."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tungsten ve Aether malzemesinden yapılmış sağlam gövde panelleri."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Aether Dust Panel"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Aether Toz Paneli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

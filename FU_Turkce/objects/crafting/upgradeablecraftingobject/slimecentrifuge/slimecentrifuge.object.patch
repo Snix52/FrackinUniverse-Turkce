@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/0/itemSpawnParameters/apexDescription",
-      "value": "Bir Biyokimyacı Tezgâhı. Apex'ler bunları burada kullanıldığı şekilde kullanmaz."
+      "value": "Bir Biyokimyacı Tezgâhı. Biz Apex'ler bu tezgâhları böyle kullanmayız."
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/0/itemSpawnParameters/floranDescription",
-      "value": "Çok yatışştırıcı, balçık kurtuluşşş."
+      "value": "Pek rahatlatıcı. Kurtuluşşş balçıkta."
     }
   ],
   [
@@ -104,7 +104,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/0/itemSpawnParameters/humanDescription",
-      "value": "Bir Biyokimyacı Tezgâhı. Dünya hâlâ bütünken bunlar çok kullanılırdı."
+      "value": "Bir Biyokimyacı Tezgâhı. Dünya yok olmadan önce bunlar çok yaygındı."
     }
   ],
   [
@@ -128,7 +128,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/0/itemSpawnParameters/novakidDescription",
-      "value": "Biyokimya ha, bilimin pek hoş bir yanı."
+      "value": "Ah, biyokimya! Bilimin ne hoş bir dalı."
     }
   ],
   [
@@ -140,7 +140,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/0/itemSpawnParameters/slimepersonDescription",
-      "value": "Burada diğer balçıkları bağlayabilirim."
+      "value": "Burada diğer balçıkları birbirine bağlayabilirim."
     }
   ],
   [
@@ -260,7 +260,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/1/itemSpawnParameters/hylotlDescription",
-      "value": "Metalden ekipman üretmeye adanmış bir üretim istasyonu."
+      "value": "Özellikle metal ekipman üretmek için tasarlanmış bir istasyon."
     }
   ],
   [
@@ -284,7 +284,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/1/itemSpawnParameters/slimepersonDescription",
-      "value": "Burada diğer balçıkları bağlayabilirim."
+      "value": "Burada diğer balçıkları birbirine bağlayabilirim."
     }
   ],
   [
@@ -404,7 +404,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/2/itemSpawnParameters/hylotlDescription",
-      "value": "Bu çoğaltıcı, kaliteli malzemelerden yüksek kaliteli ekipman üretmemi sağlıyor."
+      "value": "Bu çoğaltıcıyla iyi malzemelerden üstün nitelikli ekipman üretebilirim."
     }
   ],
   [
@@ -428,7 +428,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/2/itemSpawnParameters/slimepersonDescription",
-      "value": "Burada diğer balçıkları bağlayabilirim."
+      "value": "Burada diğer balçıkları birbirine bağlayabilirim."
     }
   ],
   [
@@ -453,6 +453,46 @@
       "op": "replace",
       "path": "/upgradeStages/2/interactData/paneLayoutOverride/windowtitle/subtitle",
       "value": " ^#b9b5b2;Balçıklı işler"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
     }
   ]
 ]

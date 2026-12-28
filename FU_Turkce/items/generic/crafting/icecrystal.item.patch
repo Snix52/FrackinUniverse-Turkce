@@ -14,6 +14,30 @@
   [
     {
       "op": "test",
+      "path": "/description",
+      "value": "Hiç erimiyormuş gibi görünen soğuk bir buz kristali."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Hiç erimeyecekmiş gibi duran soğuk bir buz kristali."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Soğuk buz kristali, hiç çözülmeyecekmiş gibi görünüyor."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Hiç erimeyecekmiş gibi duran soğuk bir buz kristali."
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/shortdescription",
       "value": "Ice Crystal"
     },
@@ -21,6 +45,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Buz Kristali"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

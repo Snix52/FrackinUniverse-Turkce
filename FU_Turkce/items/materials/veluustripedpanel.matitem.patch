@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "High-tech golden panels."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yüksek teknoloji ürünü altın paneller."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Vel'uuish Striped Paneling"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Vel'uuish Çizgili Kaplama"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

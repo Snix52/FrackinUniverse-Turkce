@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Ağzınızda kuru bir tat bırakan, kaba taneli ve tohumlu bir reçel. ^green;Tür: Sebze Tatlısı^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Wartweed Jam"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Siğil Otu Reçeli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Siğil Reçeli"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Siğil Otu Reçeli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
   ]
 ]

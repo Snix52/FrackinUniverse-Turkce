@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Some form of broadcasting device, 'acquired' by Khe and modified."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Khe'nin 'edindiği' ve üzerinde değişiklik yaptığı bir tür yayın aygıtı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Modified Broadcast Node"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Değiştirilmiş Yayın Düğümü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

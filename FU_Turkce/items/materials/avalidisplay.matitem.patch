@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "LED Display"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "LED Ekran"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "These LED displays are a thin adhesive film that can be stuck on any surface."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu LED ekranlar her yüzeye yapıştırılabilen ince bir film tabakasıdır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

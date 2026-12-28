@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Çikolatadan yapılmış bir kek! Bir de kek için gereken diğer malzemelerden. ^orange;Tür: Tahıl + Süt Ürünü + Yumurta + Şeker^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Chocolate Cake"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çikolatalı Kek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Çikolatalı Pasta"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çikolatalı Kek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
   ]
 ]

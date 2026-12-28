@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/contentPages/0",
-      "value": "Dikiş ve dekoratif el işleri üzerine türlü harika talimatlarla dolu, rengârenk bir dergi. Her nesne, başka ırklardan alınan etlerle dikilmiş; Floran değilsen bu muhtemelen seni epey rahatsız eder. Özellikle üç ayrı yazı, hâlâ hayatta olan bir 'bağışçıdan' etin nasıl söküleceğini anlatıyor."
+      "value": "Dikiş ve süsleme işlerinin inceliklerini anlatan rengârenk bir dergi. Buradaki her şey başka ırkların etinden yapılmış. Floran değilsen bu seni epey rahatsız edebilir. Özellikle de 'bağışçı' hâlâ hayattayken etinin nasıl söküleceğini anlatan üç ayrı yazı."
     }
   ],
   [
@@ -33,6 +33,46 @@
       "op": "replace",
       "path": "/title",
       "value": "Üç Aylık Et Dokuma Dergisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

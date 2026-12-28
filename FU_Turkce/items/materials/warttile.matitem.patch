@@ -1,0 +1,81 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Warts"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Siğiller"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A chunk of purple warts, seemingly growing out of itself.\n^green;Extractable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kendi kendine büyüyor gibi görünen mor siğil öbeği.\n^green;Çıkarılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A chunk of purple warts, seemingly growing out of itself.\r\n^green;Extractable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kendi kendine büyüyor gibi görünen mor siğil öbeği.\n^green;Çıkarılabilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/floranDescription",
+      "value": "Slimy wartsss."
+    },
+    {
+      "op": "replace",
+      "path": "/floranDescription",
+      "value": "Sssümüksü siğiller."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Disgust. A chunk of slimy warts."
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "İğrenme. Sümüksü siğil öbeği."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

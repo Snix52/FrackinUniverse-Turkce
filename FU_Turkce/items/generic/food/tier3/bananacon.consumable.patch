@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Pastırma, muz ve biraz sihirle bananacon elde edersiniz. ^orange;Tür: Pişmiş Et + Meyve^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Bananacon"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Muzlu Pastırma"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Muzlu Domuz Pastırması"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Muzlu Pastırma"
+    }
   ]
 ]

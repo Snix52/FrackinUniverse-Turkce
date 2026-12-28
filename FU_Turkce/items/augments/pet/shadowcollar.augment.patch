@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/collar/displayName",
+      "value": "Ghost"
+    },
+    {
+      "op": "replace",
+      "path": "/collar/displayName",
+      "value": "Hayalet"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A collar that makes your pet almost invisible."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evcil hayvanını neredeyse görünmez yapan bir tasma."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Shadow Collar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gölge Tasması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Kolayca içilen hafif bir yahni. ^orange;Tür: Pişmiş Deniz Ürünü + Sebze^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fish Stew"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Balık Yahnisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Balık Güveç"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Balık Yahnisi"
+    }
   ]
 ]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Güneş ışığını kullanarak elektrik üretir. En uygun koşullarda ^orange;4W^reset; üzerinde güç üretebilir."
+      "value": "Güneş ışığından elektrik üretir. İdeal koşullarda ürettiği güç ^orange;4W^reset; değerini aşabilir."
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/avianDescription",
-      "value": "Güneşin sayısız kullanımından yalnızca biri."
+      "value": "Güneşten yararlanmanın sayısız yolundan biri."
     }
   ],
   [
@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/glitchDescription",
-      "value": "Analitik. Atmosferik parazit, bu panelin alçak irtifalarda daha az güç üretmesine neden olur."
+      "value": "Analitik. Atmosferin etkisiyle bu panel alçak irtifalarda daha az güç üretir."
     }
   ],
   [
@@ -93,6 +93,46 @@
       "op": "replace",
       "path": "/hylotlDescription",
       "value": "Bunları yalnızca okyanus yüzeyine yakın yapılar kullanabilir. Yazık."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

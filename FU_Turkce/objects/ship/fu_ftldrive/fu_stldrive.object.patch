@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Uzay gemileri için bir STL motoru. Aynı yıldız sistemi içinde yolculuk sağlar ancak başka sistemlere ulaşacak kadar güçlü değildir.\n^red;Yalnızca BYOS^reset;"
+      "value": "Bu STL motoruyla aynı yıldız sistemi içinde yolculuk edebilirsin. Gücü başka sistemlere ulaşmaya yetmez.\n^red;Yalnızca BYOS^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Uzay gemileri için bir STL motoru. Aynı yıldız sistemi içinde yolculuk sağlar ancak başka sistemlere ulaşacak kadar güçlü değildir.\n^red;Yalnızca BYOS^reset;"
+      "value": "Bu STL motoruyla aynı yıldız sistemi içinde yolculuk edebilirsin. Gücü başka sistemlere ulaşmaya yetmez.\n^red;Yalnızca BYOS^reset;"
     }
   ],
   [
@@ -104,7 +104,7 @@
     {
       "op": "replace",
       "path": "/hylotlDescription",
-      "value": "Bir yere yavaş gitmek, hiçbir yere hızlı gidememekten iyidir."
+      "value": "Yavaş da olsa bir yere varmak, hızla yol alıp hiçbir yere varamamaktan iyidir."
     }
   ],
   [
@@ -117,6 +117,46 @@
       "op": "replace",
       "path": "/novakidDescription",
       "value": "Aslında buharlı motordan pek farkı yok ama iş görür."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Temel"
     }
   ]
 ]

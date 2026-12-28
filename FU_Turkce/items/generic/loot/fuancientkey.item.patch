@@ -1,0 +1,69 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/category",
+      "value": "Unknown Artifact"
+    },
+    {
+      "op": "replace",
+      "path": "/category",
+      "value": "Bilinmeyen Artefakt"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^red;This item is no longer needed, it's safe to sell it.^reset;\nA strange device made by the Ancients."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^red;Bu eşyaya artık ihtiyaç yok, güvenle satabilirsin.^reset;\nKadimlerin yaptığı tuhaf bir aygıt."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^red;This item is no longer needed, it's safe to sell it.^reset;\r\nA strange device made by the Ancients."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^red;Bu eşyaya artık ihtiyaç yok, güvenle satabilirsin.^reset;\nKadimlerin yaptığı tuhaf bir aygıt."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ancient Device"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kadim Aygıt"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Stunning. +^green;5^reset;% Charisma."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Göz alıcı. +%^green;5^reset; Karizma."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Nonpareil Pants"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Benzersiz Pantolon"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

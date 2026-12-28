@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Free your mane with this handy item!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu kullanışlı eşyayla saçlarını özgür bırak!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Invisible Head"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Görünmez Başlık"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

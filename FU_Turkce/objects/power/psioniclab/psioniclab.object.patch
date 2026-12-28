@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Birkaç beynin yardımıyla yeni oluşan psiyonik enerji üretir. ^cyan;Her çıkarım için ^orange;100J^cyan; gerekir.^reset;"
+      "value": "Birkaç beynin yardımıyla ham psiyonik enerji üretir. ^cyan;Her çıkarma işlemi için ^orange;100J^cyan; gerekir.^reset;"
     }
   ],
   [
@@ -33,6 +33,46 @@
       "op": "replace",
       "path": "/category",
       "value": "^#d1d1d1;Çıkarıcı^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

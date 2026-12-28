@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A mask. Made of wood. You really need this described? C'mon!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Maske işte. Ahşaptan. Bunun için gerçekten açıklama mı lazım? Hadi ama!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Wood Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ahşap Maske"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

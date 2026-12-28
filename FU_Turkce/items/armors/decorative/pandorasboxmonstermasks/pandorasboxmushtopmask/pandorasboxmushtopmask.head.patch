@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fungal spore free! (Potentially..)"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Mantar sporu içermez! (Muhtemelen...)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mushtop Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Mushtop Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

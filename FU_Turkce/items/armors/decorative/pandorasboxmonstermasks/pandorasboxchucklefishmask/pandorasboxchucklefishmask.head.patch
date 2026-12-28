@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Has built-in snack holders, television and air conditioning."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Dahili atıştırmalık bölmeleri, televizyonu ve kliması var."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Chucklefish Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Chucklefish Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

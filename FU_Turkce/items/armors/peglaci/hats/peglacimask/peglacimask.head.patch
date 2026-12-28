@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Protect your mouth from getting too cold - also bugs and stuff."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ağzını aşırı soğuktan, böceklerden ve benzerlerinden koru."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Peglaci Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Peglaci Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

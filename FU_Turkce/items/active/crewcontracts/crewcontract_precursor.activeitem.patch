@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The control chip for a Precursor Drone, able to increase fuel efficiency by ^green;10%^reset;, protect you with ^cyan;30% Shadow resistance^reset; and ^pink;Shadow Taint immunity^reset;, and grant ^green;+3 passive research^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Precursor Dronu için kontrol çipi. Yakıt verimliliğini ^green;%10^reset; artırır. ^cyan;%30 Gölge Direnci^reset;, ^pink;Gölge Lekesi Bağışıklığı^reset; ve ^green;+3 pasif Araştırma^reset; sağlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Precursor Drone Control Chip"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Precursor Dronu Kontrol Çipi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Essential"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

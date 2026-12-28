@@ -68,7 +68,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/default/default/0",
-      "value": "Ben henüz yapılandırılmamış, bir amaca hazır mürettebat üyesiyim. İşe alındığımda söylediğim söz bu; buraya karaktere özgü bir replik yazın."
+      "value": "Henüz yapılandırılmamış bir mürettebat üyesiyim. Görevimi bekliyorum. İşe alındığımda bu sözleri söyleyeceğim. Buraya karaktere uygun bir replik yazın."
     }
   ],
   [
@@ -81,6 +81,30 @@
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/default/default/0",
       "value": "Gemide kalmamı mı istiyorsun? Yalnız kalmaz mısın?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Mod developer"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Mod Geliştiricisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Template Crewmate"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Örnek Mürettebat Üyesi"
     }
   ]
 ]

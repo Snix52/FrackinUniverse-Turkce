@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Gazlardan çıkarım yapabilen ve radyoaktif izotopları işleyebilen en gelişmiş santrifüj. Verimli ama yavaştır. ^cyan;^orange;36W^cyan; güç gerekir.^reset;"
+      "value": "Gazlardan madde ayırabilen ve radyoaktif izotopları işleyebilen en gelişmiş santrifüj. Verimli ama yavaştır. ^cyan;^orange;36W^cyan; güç gerekir.^reset;"
     }
   ],
   [
@@ -38,13 +38,41 @@
   [
     {
       "op": "test",
-      "path": "/category",
-      "value": "^orange;Centrifuge^reset;"
+      "path": "/rarity",
+      "value": "legendary"
     },
     {
-      "op": "replace",
-      "path": "/category",
-      "value": "^orange;Santrifüj^reset;"
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
     }
   ]
 ]

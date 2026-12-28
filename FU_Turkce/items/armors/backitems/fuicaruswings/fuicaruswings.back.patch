@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Beware the sun. Increases Energy and Health by +50"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Güneşe dikkat et. Enerji ve Can +50"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Icarus Wings"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İkarus Kanatları"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

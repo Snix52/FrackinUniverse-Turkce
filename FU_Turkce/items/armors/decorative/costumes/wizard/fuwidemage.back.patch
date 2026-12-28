@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Wands/Staves: +^green;5^reset; Projectiles, +^red;100^reset;% Cast/Charge Time, +^green;100^reset;% Range"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Değnekler/Asalar: +^green;5^reset; Mermi, +%^red;100^reset; Büyü/Şarj Süresi, +%^green;100^reset; Menzil"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Scroll of Devastation"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yıkım Parşömeni"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A useful tile for making hidden walls and backgrounds."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gizli duvarlar ve arka planlar oluşturmaya yarayan kullanışlı bir karo."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Invisible Tile"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Görünmez Karo"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

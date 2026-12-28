@@ -34,5 +34,24 @@
       "path": "/description",
       "value": "+^green;20^reset;% Hasar (Yaylar)\n+^green;20^reset;% Germe Hızı (Yaylar)\n+^green;8^reset;% Havada Hasar (Yaylar)\n-^green;4^reset; Atış Başına Enerji (Yaylar)"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
   ]
 ]

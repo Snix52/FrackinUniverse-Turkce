@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/BYOSCompletionText",
-      "value": "^orange;Protectorate'e^reset; yeniden hoş geldin, Ajan. Senin yardımınla başaracağımızı biliyorum. Ama önce o ^red;bozuk FTL motorunu^reset; onarman gerek! ^cyan;Mühendislik ağacında gerekli araştırmayı aç^reset; ve ^orange;İmalat Tezgâhında^reset; bir ^green;STL Motoru üret^reset;."
+      "value": "^orange;Protectorate'e^reset; yeniden hoş geldin, Ajan. Senin yardımınla başaracağımızı biliyorum. Ama önce o ^red;bozuk FTL motorunu^reset; onarman gerek! ^cyan;Mühendislik ağacında gerekli araştırmayı aç^reset; ve ^orange;İmalat Tezgâhı^reset;nda bir ^green;STL Motoru^reset; üret."
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/descriptions/findGate",
-      "value": "^green;Karşılama Sinyalinin^reset; kaynağını bul."
+      "value": "^green;Karşılama İşaretçisini^reset; bul."
     }
   ],
   [
@@ -69,6 +69,126 @@
       "op": "replace",
       "path": "/scriptConfig/outpostBookmark2/bookmarkName",
       "value": "Bilim Karakolu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "Getting Started"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Başlarken"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/text",
+      "value": "We are currently in orbit around an unknown world. The ship is heavily damaged and we are unable to leave orbit. I suggest you ^green;beam down to the planet's surface using the ^orange;teleporter^white;, and search for supplies and perhaps a means of fixing the ship."
+    },
+    {
+      "op": "replace",
+      "path": "/text",
+      "value": "Bilinmeyen bir gezegenin yörüngesindeyiz. Gemi ağır hasar gördüğü için buradan ayrılamıyoruz. ^green;Gemideki ^orange;Işınlayıcı^white;yı kullanarak gezegenin yüzeyine inmeni öneririm. Biraz malzeme ve belki de gemiyi onarmanın bir yolunu bulabilirsin."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/descriptions/explore",
+      "value": "Explore the ^orange;orbited planet^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/descriptions/explore",
+      "value": "^orange;Gezegenin yüzeyini^reset; keşfet"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/descriptions/explore",
+      "value": "^orange;Yörüngedeki Gezegeni^reset; Keşfedin"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/descriptions/explore",
+      "value": "^orange;Gezegenin yüzeyini^reset; keşfet"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/descriptions/repairGate",
+      "value": "Use the ^orange;Core Fragments^reset; to activate the Gate"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/descriptions/repairGate",
+      "value": "^orange;Çekirdek Parçası^reset; ile geçidi etkinleştir"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/descriptions/repairGate",
+      "value": "Kapıyı Etkinleştirmek İçin ^orange;Çekirdek Parçalarını^reset; Kullanın"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/descriptions/repairGate",
+      "value": "^orange;Çekirdek Parçası^reset; ile geçidi etkinleştir"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/descriptions/findEsther",
+      "value": "Find the source of the ^orange;mysterious messages^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/descriptions/findEsther",
+      "value": "^orange;Gizemli mesajların^reset; kaynağını bul"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/descriptions/findEsther",
+      "value": "^orange;Gizemli Mesajın^reset; Kaynağını Bulun"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/descriptions/findEsther",
+      "value": "^orange;Gizemli mesajların^reset; kaynağını bul"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/outpostBookmark/bookmarkName",
+      "value": "Outpost - The Ark"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/outpostBookmark/bookmarkName",
+      "value": "Karakol - Ark"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/text",
+      "value": "Göksel taramalar başarısız. Şu anda gemi, bilinmeyen bir dünyanın yörüngesinde yer almakta. Gemi ağır hasar gördü ve yörüngeyi terk edemiyoruz. ^green;Gemi ışınlayıcısını kullanarak gezegenin yüzeyine ^orange;ışınlanmanı^white; erzak temini ve gemiyi tamir etmenin bir yolunu aramanı öneririm."
+    },
+    {
+      "op": "replace",
+      "path": "/text",
+      "value": "Bilinmeyen bir gezegenin yörüngesindeyiz. Gemi ağır hasar gördüğü için buradan ayrılamıyoruz. ^green;Gemideki ^orange;Işınlayıcı^white;yı kullanarak gezegenin yüzeyine inmeni öneririm. Biraz malzeme ve belki de gemiyi onarmanın bir yolunu bulabilirsin."
     }
   ]
 ]

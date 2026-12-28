@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Buldum! Kusursuzluğu daha iyi hâle getirmenin tek yolu onu çoğaltmak. ^green;Tür: Şekerleme^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Bon Bon Bon Bons"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bon Bon Bonbonlar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Bon Bon Bon Bonlar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bon Bon Bonbonlar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
   ]
 ]

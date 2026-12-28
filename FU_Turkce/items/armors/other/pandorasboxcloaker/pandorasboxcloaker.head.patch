@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A helmet that hides headwear."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Başa takılan eşyaları gizleyen miğfer."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Helmet Cloaker"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Miğfer Gizleyici"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

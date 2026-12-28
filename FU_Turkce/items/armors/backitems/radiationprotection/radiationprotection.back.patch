@@ -14,6 +14,18 @@
   [
     {
       "op": "test",
+      "path": "/shortdescription",
+      "value": "Radyasyon ÇKP Yükseltmesi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Radyasyon EPP'si"
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/description",
       "value": "+20% Radiation Resist. Use it on planets with ^cyan;mild radiation levels^reset;."
     },
@@ -21,6 +33,37 @@
       "op": "replace",
       "path": "/description",
       "value": "+20% Radyasyon Direnci. ^cyan;Hafif radyasyon düzeyine^reset; sahip gezegenlerde kullanılır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Bu yükseltme, ÇKP'nizin yeteneklerine radyasyonu nötralize etme yeteneği sağlar. ^red;Yüksek radyasyon^reset; seviyesine sahip gezegenlerde kullanılabilir."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+20% Radyasyon Direnci. ^cyan;Hafif radyasyon düzeyine^reset; sahip gezegenlerde kullanılır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
     }
   ]
 ]

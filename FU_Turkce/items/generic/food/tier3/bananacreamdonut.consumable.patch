@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Muz ve kremayla doldurulmuş nefis bir donut. Neredeyse sağlıklı! ^orange;Tür: Meyve, Süt Ürünü, Tatlı^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Banana Cream Donut"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Muz Kremalı Donut"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Muzlu Kremalı Çörekler"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Muz Kremalı Donut"
+    }
   ]
 ]

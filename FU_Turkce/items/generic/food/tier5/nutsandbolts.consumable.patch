@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Bakır aromalı çeşitli lokmalık atıştırmalıklar. ^yellow;Tür: Robot Yemeği^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Nuts'n'Bolts"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Somun ve Cıvata"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Somun Ve Cıvata"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Somun ve Cıvata"
+    }
   ]
 ]

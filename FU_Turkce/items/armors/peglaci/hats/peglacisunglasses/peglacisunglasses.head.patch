@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Twice as much sun protection for your eyes!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gözlerine iki kat güneş koruması!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Peglaci Sunglasses"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Peglaci Güneş Gözlüğü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

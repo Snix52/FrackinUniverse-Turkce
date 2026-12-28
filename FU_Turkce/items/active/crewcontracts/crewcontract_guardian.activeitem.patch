@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Impressive defensive crewmate. Provides a massive ^green;Defense Boost^reset; and 5% increased fuel efficiency."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Savunmada çok iyi bir mürettebat üyesi. Büyük bir ^green;Savunma Artışı^reset; sağlar ve yakıt verimliliğini %5 artırır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Guardian Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Muhafız Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Launches a grenade that accelerates before firing off three missiles the other way."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Hızlandıktan sonra ters yönde üç füze ateşleyen bir bomba fırlatır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Backscatter"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ters Saçılım"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

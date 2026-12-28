@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A specially crafted orb that emits freezing bursts to slow targets and cover an area with pain."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Dondurucu dalgalar yayarak hedefleri yavaşlatan ve çevreye acı saçan özel yapım küre."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hobbler"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Köstek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

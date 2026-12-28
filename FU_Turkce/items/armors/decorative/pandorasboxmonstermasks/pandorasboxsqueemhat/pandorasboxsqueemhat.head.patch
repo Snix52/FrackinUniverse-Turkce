@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "There is no orb on this hat, because 'you' are the orb!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu şapka küresiz çünkü küre 'sensin'!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Squeem Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Squeem Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

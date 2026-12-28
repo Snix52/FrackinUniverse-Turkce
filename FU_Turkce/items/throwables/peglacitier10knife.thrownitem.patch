@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Freezes the target's skin, stopping them in their tracks and sapping their heat."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Hedefin derisini dondurarak onu olduğu yerde durdurur ve ısısını çeker."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Disabler"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Etkisizleştirici"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

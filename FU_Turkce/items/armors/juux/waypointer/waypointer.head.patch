@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Those who are lost count on Pharitu Waypointers."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yolunu kaybedenler Pharitu Rehberlerine güvenir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Waypointer Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Rehber Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

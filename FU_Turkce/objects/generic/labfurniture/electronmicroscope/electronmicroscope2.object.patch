@@ -1,0 +1,90 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/subtitle",
+      "value": "Inspect Bees & Items"
+    },
+    {
+      "op": "replace",
+      "path": "/subtitle",
+      "value": "Arıları ve Eşyaları İncele"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "N. Electron Microscope"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "N. Elektron Mikroskobu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Examine things really, really close up.\nScan after placement for info."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Nesneleri çok yakından incele.\nBilgi için yerleştirdikten sonra tara."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Examine things really, really close up.\r\nScan after placement for info."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Nesneleri çok yakından incele.\nBilgi için yerleştirdikten sonra tara."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

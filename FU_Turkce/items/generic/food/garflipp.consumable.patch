@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Daha çok Nitrojen denizlerinde bulunan bir beyin paraziti.\n^cyan;+^white;%2 ^cyan;Can ^gray;(^white;1 dk^gray;)\n^cyan;-^white;%20 ^cyan;Delilik Etkisi Riski^reset;"
+      "value": "Daha çok Azot Denizi’nde bulunan bir beyin paraziti.\n^cyan;+^white;%2 ^cyan;Can ^gray;(^white;1 dk^gray;)\n^cyan;-^white;%20 ^cyan;Delilik Etkisi Riski^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Daha çok Nitrojen denizlerinde bulunan bir beyin paraziti.\n^cyan;+^white;%2 ^cyan;Can ^gray;(^white;1 dk^gray;)\n^cyan;-^white;%20 ^cyan;Delilik Etkisi Riski^reset;"
+      "value": "Daha çok Azot Denizi’nde bulunan bir beyin paraziti.\n^cyan;+^white;%2 ^cyan;Can ^gray;(^white;1 dk^gray;)\n^cyan;-^white;%20 ^cyan;Delilik Etkisi Riski^reset;"
     }
   ],
   [
@@ -33,6 +33,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Garflipp"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

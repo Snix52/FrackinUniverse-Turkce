@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "Contact with the other pockets of resistance has proven to be difficult. We're always unsure if we are being followed. On many planets we have found standalone temples with Ahvis' worshippers infesting them, ready for us. Where do they even come from to get to our destinations this fast? I fear we may spend the rest of our lives on this ship."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "Diğer direniş gruplarıyla bağlantı kurmak zorlaştı. Peşimizde biri var mı, hiç emin olamıyoruz. Pek çok gezegende tek başına duran tapınaklar bulduk. Ahvis'e tapanlar her yanı sarmış, bizi bekliyordu. Nereden çıkıyorlar da gideceğimiz yere bu kadar çabuk varıyorlar? Korkarım ömrümüz bu gemide geçecek."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A resistance leaders ship log"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir direniş önderinin seyir defteri."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "77245 - Worried"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "77245 - Endişeli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

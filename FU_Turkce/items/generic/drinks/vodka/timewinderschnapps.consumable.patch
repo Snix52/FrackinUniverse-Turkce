@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A bottle of...time...flavored schnapps? The best drink that never happened!\n^white;Temporal Loop ^gray;(^white;5s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir şişe... zaman... aromalı şnaps mı? Hiç var olmamış en güzel içki!\n^white;Zaman Döngüsü ^gray;(^white;5 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A bottle of...time...flavored schnapps? The best drink that never happened!\r\n^white;Temporal Loop ^gray;(^white;5s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir şişe... zaman... aromalı şnaps mı? Hiç var olmamış en güzel içki!\n^white;Zaman Döngüsü ^gray;(^white;5 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Timewinder Schnapps"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Zamanbüken Şnapsı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A box of ores seized from a raid on an illegal Novakid asteroid mine. You can have the surplus."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Novakidlerin kaçak asteroit madenine yapılan baskında ele geçirilen bir kutu cevher. Fazlası senin olsun."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Box of Contraband Ores"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kaçak Cevher Sandığı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

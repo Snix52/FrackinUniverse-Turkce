@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Wired Support"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kablolu Destek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Support beams laced with high-grade wiring."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İçinden kaliteli kablolar geçen destek kirişleri."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Explosive, deadly biological darts."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Patlayıcı, ölümcül biyolojik dartlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Arkaen Dart"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Arkaen Dartı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

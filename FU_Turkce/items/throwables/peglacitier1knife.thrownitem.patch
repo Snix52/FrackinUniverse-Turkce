@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The traditional Peglaci throwing knife for sports and hunting."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Peglacilerin spor ve av için kullandığı geleneksel fırlatma bıçağı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Farclaw"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Uzak Pençe"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

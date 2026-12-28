@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Sloped Darkness"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Eğimli Karanlık Bloğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An old friend. Now 45 degrees cooler!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Eski bir dost. Şimdi 45 derece daha havalı!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/category",
+      "value": "Motion Device"
+    },
+    {
+      "op": "replace",
+      "path": "/category",
+      "value": "Hareket Aygıtı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Constantly applies increased movement so long as it is held."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Elinde tuttuğun sürece hareket hızını artırır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Perpetual Accelerator"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sürekli Hızlandırıcı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

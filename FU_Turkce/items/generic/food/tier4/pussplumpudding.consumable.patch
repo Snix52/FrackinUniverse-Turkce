@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Üzeri irin eriği kompostosuyla kaplı, sulu bir sütlaç. ^orange;Tür: Meyve, Süt Ürünü, Tatlı^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Pussplum Pudding"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İrin Eriği Pudingi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Pusplam Pudingi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İrin Eriği Pudingi"
+    }
   ]
 ]

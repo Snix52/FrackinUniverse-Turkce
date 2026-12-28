@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Place a user-controlled tram that works with rail tram stops"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tramvay duraklarıyla uyumlu, senin yönettiğin bir tramvay yerleştir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Rail Tram"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Raylı Tramvay"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

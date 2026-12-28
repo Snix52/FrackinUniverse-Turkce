@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Corvex as a beverage. Likely quite unsafe.\n^cyan;+^white;20% ^pink;Cosmic ^cyan;Res ^gray;(^white;30s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İçecek hâlinde Corvex. Muhtemelen çok tehlikeli.\n^cyan;+^white;%20 ^pink;Kozmik ^cyan;Direnci ^gray;(^white;30 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Corvex as a beverage. Likely quite unsafe.\r\n^cyan;+^white;20% ^pink;Cosmic ^cyan;Res ^gray;(^white;30s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İçecek hâlinde Corvex. Muhtemelen çok tehlikeli.\n^cyan;+^white;%20 ^pink;Kozmik ^cyan;Direnci ^gray;(^white;30 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Corvexxor"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Corvexxor"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

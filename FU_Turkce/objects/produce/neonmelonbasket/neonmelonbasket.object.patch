@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/apexDescription",
-      "value": "Sulu, lezzetli Neonmelon. Rengi ne kadar canlıysa tadı da o kadar güzel."
+      "value": "Sulu, lezzetli Neon Kavunu. Rengi ne kadar canlıysa tadı da o kadar güzel."
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/avianDescription",
-      "value": "Lezzetli, ışıldayan tohumlarla dolu sulu bir Neonmelon."
+      "value": "Lezzetli, ışıldayan tohumlarla dolu sulu bir Neon Kavunu."
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Neonmelon'un canlı renkli eti balonlu sakız tadında."
+      "value": "Neon kavununun canlı renkli içi sakız tadında."
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "Floran Neonmelon'u şapır şupur ssses çıkarsın diye ezer. Bir de yemek için."
+      "value": "Floran Neon Kavununu şapır şupur ssses çıkarsın diye ezer. Bir de yemek için."
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/glitchDescription",
-      "value": "Memnun. Neonmelon'un hep lezzetli göründüğünü düşünmüşümdür."
+      "value": "Memnun. Neon Kavununun hep lezzetli göründüğünü düşünmüşümdür."
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/hylotlDescription",
-      "value": "Neonmelon'un tadı fazla tatlı. Ama görünüşü enfes."
+      "value": "Neon Kavununun tadı fazla tatlı. Ama görünüşü enfes."
     }
   ],
   [
@@ -92,7 +92,7 @@
     {
       "op": "replace",
       "path": "/novakidDescription",
-      "value": "Neonmelon'un içi lezzetli görünüyor."
+      "value": "Neon Kavununun içi lezzetli görünüyor."
     }
   ],
   [
@@ -104,7 +104,47 @@
     {
       "op": "replace",
       "path": "/shortdescription",
-      "value": "Neonmelon Sepeti"
+      "value": "Neon Kavunu Sepeti"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

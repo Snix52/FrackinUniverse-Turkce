@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The rocks are very real, and still very sharp. We suggest you don't leave this lying around!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Taşlar gerçek ve hâlâ çok keskin. Bunu ortalıkta bırakmamanı öneririz!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Crustoise Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Crustoise Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

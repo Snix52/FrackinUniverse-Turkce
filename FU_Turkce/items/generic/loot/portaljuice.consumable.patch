@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;If near death, warps you elsewhere and gives ^gray;(^white;10m^gray;) ^blue;Madness Gain^reset; 1"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;Ölümün eşiğinde seni başka yere ışınlar ve ^gray;(^white;10 dk^gray;) ^blue;Delilik Kazanımı^reset; 1 verir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Portal Juice"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Geçit Suyu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

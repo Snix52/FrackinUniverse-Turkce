@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "İnci bezelyesiyle doldurulmuş bir dirturchin. Tadı biraz yavan... ^orange;Tür: Sebze + Süt Ürünü^reset;"
+      "value": "İnci bezelyesiyle doldurulmuş bir Çamurlu Deniz Kestanesi. Tadı biraz yavan... ^orange;Tür: Sebze + Süt Ürünü^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Stuffed Dirturchin"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çamurlu Deniz Kestanesi Dolması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Doldurulmuş Deniz Kestanesi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çamurlu Deniz Kestanesi Dolması"
     }
   ]
 ]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Freeze enemies with your mind."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Düşmanlarını zihninle dondur."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cryokinesis Ammo"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kriyokinezi Mühimmatı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

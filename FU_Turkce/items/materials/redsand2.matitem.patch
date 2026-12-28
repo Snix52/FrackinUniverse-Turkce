@@ -1,0 +1,81 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/floranDescription",
+      "value": "Sssand."
+    },
+    {
+      "op": "replace",
+      "path": "/floranDescription",
+      "value": "Tısss, kum."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Red Sand"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kızıl Kum"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A fine glittering red sand. Could probably be made into glass!\n^green;Extractable^reset;, ^orange;Siftable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İnce, ışıltılı kırmızı kum. Belki cama dönüştürülebilir!\n^green;Çıkarılabilir^reset;, ^orange;Elenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A fine glittering red sand. Could probably be made into glass!\r\n^green;Extractable^reset;, ^orange;Siftable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İnce, ışıltılı kırmızı kum. Belki cama dönüştürülebilir!\n^green;Çıkarılabilir^reset;, ^orange;Elenebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Statement. Red sand."
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "Bildirim. Kırmızı kum."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

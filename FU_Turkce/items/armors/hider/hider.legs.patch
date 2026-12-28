@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Let 'em hang with this handy item!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu kullanışlı eşyayla bacaklarını serbest bırak!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Invisible Legs"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Görünmez Bacaklık"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

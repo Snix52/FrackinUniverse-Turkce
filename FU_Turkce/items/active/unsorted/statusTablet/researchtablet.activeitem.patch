@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your ^red;most important^reset; piece of equipment. Used for all core ^cyan;FrackinUniverse^reset; functions.\nUse to access the following features:\n^cyan;Primary^reset;: Check Status\n^yellow;Secondary^reset;: Quest Menu\n^green;Shift^reset;: Configure MM Settings"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^red;En önemli^reset; ekipmanın. Tüm temel ^cyan;FrackinUniverse^reset; işlevlerini yönetir.\nÖzelliklere erişmek için kullan:\n^cyan;Sol tık^reset;: Durumu kontrol et\n^yellow;Sağ tık^reset;: Görev menüsü\n^green;Shift^reset;: MM ayarlarını düzenle"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Your ^red;most important^reset; piece of equipment. Used for all core ^cyan;FrackinUniverse^reset; functions.\r\nUse to access the following features:\r\n^cyan;Primary^reset;: Check Status\r\n^yellow;Secondary^reset;: Quest Menu\r\n^green;Shift^reset;: Configure MM Settings"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^red;En önemli^reset; ekipmanın. Tüm temel ^cyan;FrackinUniverse^reset; işlevlerini yönetir.\nÖzelliklere erişmek için kullan:\n^cyan;Sol tık^reset;: Durumu kontrol et\n^yellow;Sağ tık^reset;: Görev menüsü\n^green;Shift^reset;: MM ayarlarını düzenle"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Research Tablet"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Araştırma Tableti"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

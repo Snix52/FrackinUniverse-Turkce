@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/0/itemSpawnParameters/floranDescription",
-      "value": "Floran yemeği çıplak ellerle hazırlarrr. Ama tezgâh da işe yarar."
+      "value": "Floran yemeğini çıplak elleriyle hazırlar. Ama tezgâh da işşşe yarar."
     }
   ],
   [
@@ -104,7 +104,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/0/itemSpawnParameters/novakidDescription",
-      "value": "Bununla ortalığı yemek kokusuna boğarım."
+      "value": "Bununla ne ziyafetler hazırlarım ben!"
     }
   ],
   [
@@ -188,7 +188,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/1/itemSpawnParameters/floranDescription",
-      "value": "Floran yemeği çıplak ellerle hazırlarrr. Ama tezgâh da işe yarar."
+      "value": "Floran yemeğini çıplak elleriyle hazırlar. Ama tezgâh da işşşe yarar."
     }
   ],
   [
@@ -236,7 +236,7 @@
     {
       "op": "replace",
       "path": "/upgradeStages/1/itemSpawnParameters/novakidDescription",
-      "value": "Bununla ortalığı yemek kokusuna boğarım."
+      "value": "Bununla ne ziyafetler hazırlarım ben!"
     }
   ],
   [
@@ -261,6 +261,70 @@
       "op": "replace",
       "path": "/upgradeStages/1/interactData/paneLayoutOverride/windowtitle/subtitle",
       "value": " ^#b9b5b2;Çok daha iyi bir mutfak."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "^orange;Kitchen Counter^white;"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "^orange;Mutfak Tezgâhı^white;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Used to produce wholesome foods with a variety of effects."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Çeşitli etkileri olan besleyici yemekler hazırlamaya yarar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
     }
   ]
 ]

@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "[Equip] Detects placement points of nearby objects.\n[Primary] Show Colony Tags."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "[Kuşan] Yakındaki nesnelerin yerleşim noktalarını algıla.\n[Birincil] Koloni etiketlerini göster."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "[Equip] Detects placement points of nearby objects.\r\n[Primary] Show Colony Tags."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "[Kuşan] Yakındaki nesnelerin yerleşim noktalarını algıla.\n[Birincil] Koloni etiketlerini göster."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Object Data Sensor"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Nesne Veri Sensörü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

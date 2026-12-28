@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The standard issue Peglaci explosive hunting dart."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Peglacilerin standart patlayıcı av dartı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Burster"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Patlatıcı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

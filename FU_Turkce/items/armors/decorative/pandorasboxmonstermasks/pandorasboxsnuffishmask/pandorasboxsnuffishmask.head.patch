@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "You'd probably startle the real thing if you wore this!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bunu taksan muhtemelen gerçeğini korkutursun!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Snuffish Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Snuffish Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

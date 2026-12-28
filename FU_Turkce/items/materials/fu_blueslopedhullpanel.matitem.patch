@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Cheap, resilient panelling widely used for Hylotl ship construction."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Hylotl gemilerinde yaygın kullanılan ucuz ve dayanıklı kaplama."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hylotl Hull Panel"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hylotl Gövde Paneli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

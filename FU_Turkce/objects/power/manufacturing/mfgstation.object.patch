@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Ham maddeleri bitmiş ürünlere dönüştüren bir üretim hattı.\nHer üretim için ^orange;140J^cyan; güç gerekir.^reset;"
+      "value": "Ham maddeleri işleyip nihai ürüne dönüştüren bir üretim hattı.\nHer üretim için ^orange;140J^cyan; enerji gerekir.^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Ham maddeleri bitmiş ürünlere dönüştüren bir üretim hattı.\nHer üretim için ^orange;140J^cyan; güç gerekir.^reset;"
+      "value": "Ham maddeleri işleyip nihai ürüne dönüştüren bir üretim hattı.\nHer üretim için ^orange;140J^cyan; enerji gerekir.^reset;"
     }
   ],
   [
@@ -33,6 +33,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^cyan;Üretim İstasyonu^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

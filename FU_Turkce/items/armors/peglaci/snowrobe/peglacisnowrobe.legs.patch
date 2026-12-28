@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Heavy, fur and leather robes to keep your legs warm."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bacaklarını sıcak tutan ağır kürk ve deri cüppe."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Taiga Robe"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Tayga Cüppesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

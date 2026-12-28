@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/0",
-      "value": "Beni kurtardın! O şey beni yakalayınca işim bitti sanmıştım. Mürettebat mı arıyorsun? Letheia'daki işimin artık var olduğunu sanmıyorum..."
+      "value": "Beni kurtardın! O şey beni yakaladığında işim bitti sanmıştım. Mürettebat mı arıyorsun? Sanırım Letheia'da artık bana iş yok..."
     }
   ],
   [
@@ -105,6 +105,30 @@
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/default/default/0",
       "value": "Anlaşıldı, kaptan. Dönene kadar burada bekleyeceğim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Mining"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Madencilik"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Lunar Miner"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Ay Madencisi"
     }
   ]
 ]

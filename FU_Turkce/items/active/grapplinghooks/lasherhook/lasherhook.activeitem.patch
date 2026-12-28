@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/category",
+      "value": "^#e43774;Upgradeable Tool^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/category",
+      "value": "^#e43774;Yükseltilebilir Alet^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Zip through the air like a boss, and slice foes too! Weighted."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Havada ustaca süzülürken düşmanlarını da biç! Ağırlıklı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Lasher Hook"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kamçı Kancası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

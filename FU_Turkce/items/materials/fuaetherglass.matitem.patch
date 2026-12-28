@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Cosmic glass made from superheated aether dust."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Aşırı ısıtılmış Aether tozundan yapılmış kozmik cam."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Aether Dark Glass"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Aether Kara Cam"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

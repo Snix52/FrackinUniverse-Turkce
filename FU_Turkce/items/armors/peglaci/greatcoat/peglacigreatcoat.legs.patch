@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Comfortable, fur-lined leather pants."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Rahat, kürk astarlı deri pantolon."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fur Pants"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kürklü Pantolon"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

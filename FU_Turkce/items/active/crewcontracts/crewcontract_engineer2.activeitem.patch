@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Provides 20% reduced fuel costs, and +3.75 ship speed. Also provides extra special coffee."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yakıt tüketimini %20 azaltır ve gemi hızına +3,75 ekler. Çok özel kahve de verir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Engineer II Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Mühendis II Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

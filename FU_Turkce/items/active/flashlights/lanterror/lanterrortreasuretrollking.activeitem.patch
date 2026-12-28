@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "It's covered in what appears to be drool, and rustles when you shake it."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Üstü salyaya benzer bir şeyle kaplı. Sallayınca hışırdıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Khe's Ghost Lantern"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Khe'nin Hayalet Feneri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

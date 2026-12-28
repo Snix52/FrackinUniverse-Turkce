@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Pierces through foes while draining their very energy!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Düşmanların enerjisini emerek onları delip geçer!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Witherblade"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Solduran Bıçak"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

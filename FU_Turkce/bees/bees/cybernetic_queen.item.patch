@@ -2,18 +2,6 @@
   [
     {
       "op": "test",
-      "path": "/category",
-      "value": "craftingMaterial"
-    },
-    {
-      "op": "replace",
-      "path": "/category",
-      "value": "Üretim Malzemesi"
-    }
-  ],
-  [
-    {
-      "op": "test",
       "path": "/description",
       "value": "Cybernetic Queen"
     },
@@ -33,6 +21,58 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Sibernetik Ana Arısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/builder",
+      "value": "/bees/beeBuilder.lua"
+    },
+    {
+      "op": "replace",
+      "path": "/builder",
+      "value": "/scripts/fu_tr_vendor_bee.lua"
     }
   ]
 ]

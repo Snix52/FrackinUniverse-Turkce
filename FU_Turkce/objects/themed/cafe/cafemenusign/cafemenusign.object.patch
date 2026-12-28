@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/avianDescription",
-      "value": "'Beakseed Ekmeği Tostunda Feather Crown Reçeli' kulağa müthiş geliyor."
+      "value": "“Kızarmış Gaga Çekirdeği Ekmeği üzerine Taçtüyü Reçeli” kulağa müthiş geliyor."
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "Hımm, sotelenmiş Boneboo dilimleri..."
+      "value": "Hımm, sssotelenmiş Kemikboo dilimleri..."
     }
   ],
   [
@@ -105,6 +105,46 @@
       "op": "replace",
       "path": "/novakidDescription",
       "value": "Bana güzel bir kahve yeter."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

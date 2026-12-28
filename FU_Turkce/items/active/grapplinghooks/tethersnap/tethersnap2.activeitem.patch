@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An amazing grappler that ^orange;regenerates your energy^reset; when extended."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Uzandığında ^orange;enerjini yenileyen^reset; harika bir tutunma kancası."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Energy Tether"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Enerji Bağı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

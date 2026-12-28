@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "Fragment must explore and be the Eyes of the One. Through Fragment we learn. Through Fragment we experience and the One is richer for it. Explore. Learn. Consume. Then Fragment can return to the One and share of Memories."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "Parça keşfetmeli ve Bir'in Gözleri olmalı. Parça aracılığıyla öğreniriz. Parça aracılığıyla deneyimleriz ve Bir böylece zenginleşir. Keşfet. Öğren. Tüket. Sonra Parça, Bir'e dönüp Anılarını paylaşabilir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A fragment reads"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir parçada şöyle yazıyor"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "One and Many"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Bir ve Çok"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

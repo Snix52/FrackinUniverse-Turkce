@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "We thought about using real Oculob goop.. but that would be too unsanitary."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gerçek Oculob salgısı kullanmayı düşündük... ama pek hijyenik olmazdı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Oculob Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Oculob Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

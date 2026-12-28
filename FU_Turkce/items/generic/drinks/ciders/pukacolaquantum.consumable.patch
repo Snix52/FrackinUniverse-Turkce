@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ingesting this seems distinctly unwise. But screw it! DOWN THE HATCH!\n^red;Frost Burn ^gray;(^white;5s^gray;), ^red;Insane^gray;(^white;2m^gray;), ^cyan;+^white;8 ^cyan;Defense^gray;, ^cyan;+^white;15% ^pink;All ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bunu içmek pek akıllıca görünmüyor. Ama boş ver! DİK KAFANA!\n^red;Ayaz Yanığı ^gray;(^white;5 sn^gray;), ^red;Deli^gray;(^white;2 dk^gray;), ^cyan;+^white;8 ^cyan;Savunma^gray;, ^cyan;+^white;%15 ^pink;Tüm ^cyan;Dirençler ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ingesting this seems distinctly unwise. But screw it! DOWN THE HATCH!\r\n^red;Frost Burn ^gray;(^white;5s^gray;), ^red;Insane^gray;(^white;2m^gray;), ^cyan;+^white;8 ^cyan;Defense^gray;, ^cyan;+^white;15% ^pink;All ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bunu içmek pek akıllıca görünmüyor. Ama boş ver! DİK KAFANA!\n^red;Ayaz Yanığı ^gray;(^white;5 sn^gray;), ^red;Deli^gray;(^white;2 dk^gray;), ^cyan;+^white;8 ^cyan;Savunma^gray;, ^cyan;+^white;%15 ^pink;Tüm ^cyan;Dirençler ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Puka-Cola"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Puka Kola"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

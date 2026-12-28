@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Scumslim"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Scumslim"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Looks pretty toxic, but it tastes surprisingly great.\n^red;Drunk^gray;, ^cyan;+^white;30% ^pink;Poison ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Çok zehirli görünüyor ama tadı şaşırtıcı derecede güzel.\n^red;Sarhoş^gray;, ^cyan;+^white;%30 ^pink;Zehir ^cyan;Res ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Looks pretty toxic, but it tastes surprisingly great.\r\n^red;Drunk^gray;, ^cyan;+^white;30% ^pink;Poison ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Çok zehirli görünüyor ama tadı şaşırtıcı derecede güzel.\n^red;Sarhoş^gray;, ^cyan;+^white;%30 ^pink;Zehir ^cyan;Res ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A servitor chassis. Perhaps I could build my own droid!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir hizmet robotu şasisi. Belki kendi droidimi yapabilirim!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Servitor Chassis"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hizmet Robotu Şasisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Temel endüstriyel kullanım için ideal, oldukça geliştirilmiş bir pil.^truncate; ^red;Bilgi için tara^reset;\nDepolama Kapasitesi: ^green;4000^reset;J"
+      "value": "Temel endüstriyel işler için ideal, gelişmiş bir pil.^truncate; ^red;Bilgi için tara^reset;\nDepolama Kapasitesi: ^green;4000^reset;J"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Temel endüstriyel kullanım için ideal, oldukça geliştirilmiş bir pil.^truncate; ^red;Bilgi için tara^reset;\nDepolama Kapasitesi: ^green;4000^reset;J"
+      "value": "Temel endüstriyel işler için ideal, gelişmiş bir pil.^truncate; ^red;Bilgi için tara^reset;\nDepolama Kapasitesi: ^green;4000^reset;J"
     }
   ],
   [
@@ -33,6 +33,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "^green;Endüstriyel^reset; Pil"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

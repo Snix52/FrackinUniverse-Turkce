@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Iron Bar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Demir Külçesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Demir Külçe"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Demir Külçesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ore for iron bars is primarily found on planets orbiting gentle stars."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Demir Külçesi için gereken cevher en çok sakin yıldızların gezegenlerinde bulunur."
+    }
+  ]
+]

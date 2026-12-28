@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A more advanced lasher hook that also deals more damage. Weighted."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Daha fazla hasar veren gelişmiş bir kamçı kancası. Ağırlıklı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Lasher Hook II"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kamçı Kancası II"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

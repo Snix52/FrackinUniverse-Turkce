@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Öncelikle ölüleri incelemek (veya üzerlerinde deney yapmak) için kullanılır. Başka laboratuvar uygulamaları da vardır."
+      "value": "Asıl amacı cesetleri incelemek (ya da üzerlerinde deney yapmak). Laboratuvarda başka işlere de yarar."
     }
   ],
   [
@@ -33,6 +33,46 @@
       "op": "replace",
       "path": "/category",
       "value": "Çıkarıcı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

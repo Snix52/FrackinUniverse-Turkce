@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Useful for adhesives, and hardening certain materials."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yapıştırıcılarda ve bazı malzemeleri sertleştirmede işe yarar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Resin"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Reçine"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

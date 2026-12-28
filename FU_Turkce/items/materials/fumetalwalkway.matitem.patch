@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Comfortable aesthetic, solid construction."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Göze hoş gelen sağlam bir yapı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Metal Walkway"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Metal Yürüyüş Yolu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

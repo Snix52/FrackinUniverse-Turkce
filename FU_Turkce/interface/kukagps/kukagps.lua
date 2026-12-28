@@ -241,9 +241,9 @@ function populateMaterialsList()
             addText("^green;Rüzgâr düzeyi:^reset; "..windLevel)
 
             -- print enviroment status effects
-            local enviro="None"
+            local enviro="Yok"
             for _,env in pairs(parameters.environmentStatusEffects) do
-                if enviro=="None" then
+                if enviro=="Yok" then
                     -- its the first.
                     enviro = enviroment[env] or env
                 else
@@ -362,10 +362,10 @@ function timeConversion()
         hubTime = (world.timeOfDay() + 0.25) * 24    -- the 0.25 is to make 0 am = 6 am (when the day starts)
         if hubTime > 12 then
             hubTime = hubTime - 12
-            hubTimeModifier = " pm"
+            hubTimeModifier = " ÖS"
             if hubTime > 12 then
                 hubTime = hubTime - 12
-                hubTimeModifier = " am"
+                hubTimeModifier = " ÖÖ"
                 if hubTime < 1 then
                     hubTime = hubTime + 12
                 end
@@ -373,7 +373,7 @@ function timeConversion()
                 hubTime = hubTime + 12
             end
         else
-            hubTimeModifier = " am"
+            hubTimeModifier = " ÖÖ"
         end
         hubHours = math.floor(hubTime, 0)
         hubMinutes = math.floor((hubTime - hubHours) * 60)
@@ -397,7 +397,7 @@ function getDate(days)
        month=month+1
     end
     days=days+1
-    return "Year "..year..", Month "..month.." and Day "..days
+    return "Yıl "..year..", Ay "..month..", Gün "..days
 end
 
 local precursorBiomes = {

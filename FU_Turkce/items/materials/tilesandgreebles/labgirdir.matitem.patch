@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A strong looking plasteel girder."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sağlam görünümlü bir Plasteel kirişi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Plasteel Girder"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Plasteel Kiriş"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

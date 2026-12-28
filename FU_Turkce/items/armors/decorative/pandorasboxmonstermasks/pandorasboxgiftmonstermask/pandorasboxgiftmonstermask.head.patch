@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "You can look like you're wrapped up for the holidays with this!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bununla bayram hediyesi gibi paketlenmiş görünebilirsin!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Gift Monster Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hediye Canavarı Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Not even we're sure what it does. How mysterious!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ne yaptığını biz bile bilmiyoruz. Ne gizemli!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mysterix Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Mysterix Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

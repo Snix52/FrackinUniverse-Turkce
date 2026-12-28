@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Nadir ve kadim bir uğur sikkesi. Bir şekilde kemirilmiş; artık tanınmıyor."
+      "value": "Nadir, kadim bir uğur sikkesi. Öyle kemirilmiş ki ne olduğu bile anlaşılmıyor."
     }
   ],
   [
@@ -21,6 +21,25 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Kemirilmiş Sikke"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
     }
   ]
 ]

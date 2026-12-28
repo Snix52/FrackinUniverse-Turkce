@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "It should be noted that Highstorms are not the only thing that can refill the power into their gemstones; harsh weather on most worlds can provide the means to do so albeit at a severely reduced rate. Typically, the more dangerous the planet the more effective this is."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "Mücevherlerini yeniden doldurmanın tek yolu Büyük Fırtınalar değil. Çoğu dünyadaki sert hava koşulları da çok daha yavaş olsa bile işe yarar. Genellikle gezegen ne kadar tehlikeliyse bu yöntem o kadar etkilidir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Details life as a Pharitu."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Pharitu olarak yaşamı anlatıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "Pharitu Highstorms"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Pharitu Büyük Fırtınaları"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

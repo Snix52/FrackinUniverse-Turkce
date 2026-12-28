@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Impervium, carefully prepared for crafting furniture with."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Mobilya yapımı için özenle hazırlanmış Impervium."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Impervium Plating"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Impervium Kaplama"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

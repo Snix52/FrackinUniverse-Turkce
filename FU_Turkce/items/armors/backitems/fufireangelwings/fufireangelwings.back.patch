@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Rise like the phoenix. +30% Fire Resist, +15 Health/Energy"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Anka kuşu gibi yüksel. +%30 Ateş Direnci, +15 Can/Enerji"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Burning Wings"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yanan Kanatlar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

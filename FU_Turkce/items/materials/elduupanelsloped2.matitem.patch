@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Panelling made from gold and a crystal alloy."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Altın ve kristal alaşımından yapılmış panel kaplama."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Advanced Crystal Panels"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gelişmiş Kristal Paneller"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

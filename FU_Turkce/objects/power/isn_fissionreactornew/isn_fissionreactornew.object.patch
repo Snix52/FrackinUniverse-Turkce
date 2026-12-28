@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Radyoaktif malzemelerle güç üretir. ^orange;10-360W^reset; üretir; her yakıt yuvası bağımsız çıkış verir. Daha yüksek güç daha fazla ^red;radyasyon^reset; oluşturur. ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
+      "value": "Radyoaktif malzemelerden ^orange;10-360W^reset; güç üretir. Her yakıt yuvası ayrı ayrı güç sağlar. Güç arttıkça yayılan ^red;radyasyon^reset; da artar. ^blue;Sol Giriş^reset;: Aç/Kapat Anahtarı"
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/apexDescription",
-      "value": "Radyasyon seviyelerini gözlemem gerekecek."
+      "value": "Radyasyon düzeyini takip etmem gerekecek."
     }
   ],
   [
@@ -93,6 +93,46 @@
       "op": "replace",
       "path": "/hylotlDescription",
       "value": "Zehirli atıkları düzenli olarak bertaraf etmem gerekecek."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

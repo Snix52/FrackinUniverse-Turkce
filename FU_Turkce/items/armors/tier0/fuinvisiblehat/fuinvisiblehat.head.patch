@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hides the player and whatever they're holding. Good for screenshots."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Oyuncuyu ve elindekileri gizler. Ekran görüntüleri için ideal."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hat of Invisibility"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Görünmezlik Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

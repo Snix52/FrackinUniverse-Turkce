@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "High tech golden panels."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yüksek Teknolojili Altın Paneller"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Vel'uuish Golden Panel"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Vel'uuish Altın Paneli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

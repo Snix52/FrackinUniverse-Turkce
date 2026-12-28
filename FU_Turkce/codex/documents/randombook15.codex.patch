@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/contentPages/3",
-      "value": "Gözcü gemime sessizce dönmem mümkün değildi; silah denemelerinin sesi havayı çınlatıp içimi titretiyordu. Orman kulübelerini görüş alanımdan çıkarıp mekiğimi park ettiğim açıklığa ulaşınca park yerinin feci bir hata olduğunu anladım. Kişisel mekiğim başıboş güllelerle ezilip parçalanmış,\nbirkaç sistemi hasar görmüş, yörünge motorlarıysa neredeyse kritik hâle gelmişti. Bu lanet gezegenden kaçarken Bitching Betty cihazımdan mermi uyarıları geliyordu. Mekiğim ancak ağır ağır kaçabilecek durumdaydı; gemime isabet etmemesi için sesli dua ettim. Ablatif kaplaması çok pahalı bir top hâlinde ezilmişti."
+      "value": "Gözcü gemime sessiz sedasız dönmem mümkün değildi. Denedikleri silahların gümbürtüsü yeri göğü inletiyor, içimi titretiyordu. Ormandaki kulübeleri iyice geride bırakıp mekiğimi indirdiğim açıklığa vardığımda ne kadar kötü bir yer seçtiğimi anladım. Hedefini şaşıran gülleler mekiğimi ezip hurdaya çevirmiş,\nbirkaç sistemine zarar vermişti. Yörünge motorları neredeyse devre dışıydı. Bu lanet gezegenden kaçarken Bitching Betty cihazımdan durmadan mermi uyarıları geliyordu. Hasarlı mekiğimle ancak ağır aksak manevra yapabiliyordum. Gemime bir şey isabet etmesin diye yüksek sesle dua ettim. O pahalı ablatif kaplama çoktan buruşup topa dönmüştü."
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/contentPages/3",
-      "value": "Gözcü gemime sessizce dönmem mümkün değildi; silah denemelerinin sesi havayı çınlatıp içimi titretiyordu. Orman kulübelerini görüş alanımdan çıkarıp mekiğimi park ettiğim açıklığa ulaşınca park yerinin feci bir hata olduğunu anladım. Kişisel mekiğim başıboş güllelerle ezilip parçalanmış,\nbirkaç sistemi hasar görmüş, yörünge motorlarıysa neredeyse kritik hâle gelmişti. Bu lanet gezegenden kaçarken Bitching Betty cihazımdan mermi uyarıları geliyordu. Mekiğim ancak ağır ağır kaçabilecek durumdaydı; gemime isabet etmemesi için sesli dua ettim. Ablatif kaplaması çok pahalı bir top hâlinde ezilmişti."
+      "value": "Gözcü gemime sessiz sedasız dönmem mümkün değildi. Denedikleri silahların gümbürtüsü yeri göğü inletiyor, içimi titretiyordu. Ormandaki kulübeleri iyice geride bırakıp mekiğimi indirdiğim açıklığa vardığımda ne kadar kötü bir yer seçtiğimi anladım. Hedefini şaşıran gülleler mekiğimi ezip hurdaya çevirmiş,\nbirkaç sistemine zarar vermişti. Yörünge motorları neredeyse devre dışıydı. Bu lanet gezegenden kaçarken Bitching Betty cihazımdan durmadan mermi uyarıları geliyordu. Hasarlı mekiğimle ancak ağır aksak manevra yapabiliyordum. Gemime bir şey isabet etmesin diye yüksek sesle dua ettim. O pahalı ablatif kaplama çoktan buruşup topa dönmüştü."
     }
   ],
   [
@@ -93,6 +93,46 @@
       "op": "replace",
       "path": "/title",
       "value": "Floran Silahları Üzerine Bir İnceleme"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

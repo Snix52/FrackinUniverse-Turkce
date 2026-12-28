@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Çubuk şeklinde kızarmış nefis balık. Yanına muhallebi nerede? ^orange;Tür: Pişmiş Deniz Ürünü + Sebze^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fish Fingers"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Balık Kroket"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Parmak Balık"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Balık Kroket"
+    }
   ]
 ]

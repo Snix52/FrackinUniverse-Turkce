@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Makes cute headwear, and actually and actually provides some light if worn in the regular headgear slot."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sevimli bir başlık. Normal başlık yuvasına takarsan biraz da ışık verir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Lumoth Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Lumoth Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

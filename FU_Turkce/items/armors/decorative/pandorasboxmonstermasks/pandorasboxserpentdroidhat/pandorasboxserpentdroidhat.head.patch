@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "We used some robots from some abandoned bunkers to make these hats... Not like they were being used for anything else anyway."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu şapkaları yapmak için terk edilmiş sığınaklardan birkaç robot kullandık... Zaten başka işe yaradıkları yoktu."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Serpentdroid Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Serpentdroid Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

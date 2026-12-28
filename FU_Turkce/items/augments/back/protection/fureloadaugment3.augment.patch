@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Reloader III"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Hızlı Doldurucu III"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Decreases weapon reload time by -0.3s."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Silah doldurma süresi -0.3 sn."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Reloader III"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Hızlı Doldurucu III"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

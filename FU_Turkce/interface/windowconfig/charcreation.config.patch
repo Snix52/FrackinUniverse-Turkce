@@ -176,7 +176,7 @@
     {
       "op": "replace",
       "path": "/paneLayout/mode/buttons/0/data/description",
-      "value": "Yemek gerekmez ve ölmenin cezası yoktur."
+      "value": "Acıkmazsın. Ölümün cezası yoktur."
     }
   ],
   [
@@ -225,6 +225,105 @@
       "op": "replace",
       "path": "/paneLayout/saveChar/caption",
       "value": "Tamam"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/paneLayout/background/fileBody",
+      "value": "/interface/title/charactercreation.png"
+    },
+    {
+      "op": "test",
+      "path": "/paneLayout/fuTrHeader",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/paneLayout/fuTrTitle",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/paneLayout/fuTrHeader",
+      "value": {
+        "type": "image",
+        "position": [
+          179,
+          327
+        ],
+        "zlevel": 2,
+        "file": "/interface/title/charactercreation.png?crop=20;236;150;247?replace;102f64ed=102f64ff?scalenearest=1.28"
+      }
+    },
+    {
+      "op": "add",
+      "path": "/paneLayout/fuTrTitle",
+      "value": {
+        "type": "label",
+        "position": [
+          262,
+          329
+        ],
+        "zlevel": 3,
+        "hAnchor": "mid",
+        "value": "^#d6e6ff;KARAKTER OLUŞTUR",
+        "fontSize": 12
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/paneLayout/labelToggleClothing/value",
+      "value": "Kıyafetleri göster"
+    },
+    {
+      "op": "replace",
+      "path": "/paneLayout/labelToggleClothing/value",
+      "value": "Giysileri göster"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/paneLayout/btnToggleClothing/position",
+      "value": [
+        226,
+        215
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/paneLayout/btnToggleClothing/position",
+      "value": [
+        222,
+        215
+      ]
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/paneLayout/mode/buttons/1/data/description",
+      "value": "Hayatta kalmak için ye; ölünce eşyaların düşer."
+    },
+    {
+      "op": "replace",
+      "path": "/paneLayout/mode/buttons/1/data/description",
+      "value": "Yemek gerekir. Ölünce eşyaların düşer."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/paneLayout/labelPortrait/value",
+      "value": "HUMAN"
+    },
+    {
+      "op": "replace",
+      "path": "/paneLayout/labelPortrait/value",
+      "value": "İNSAN"
     }
   ]
 ]

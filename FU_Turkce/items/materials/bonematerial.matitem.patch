@@ -1,0 +1,90 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A collection of bones tightly packed together.\n^green;Extractable^reset;, ^red;Smeltable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıkıca istiflenmiş kemikler.\n^green;Çıkarılabilir^reset;, ^red;Eritilebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A collection of bones tightly packed together.\r\n^green;Extractable^reset;, ^red;Smeltable^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıkıca istiflenmiş kemikler.\n^green;Çıkarılabilir^reset;, ^red;Eritilebilir^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Packed Bones"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sıkıştırılmış Kemikler"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kemik Bloğu"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Sıkıştırılmış Kemikler"
+    }
+  ]
+]

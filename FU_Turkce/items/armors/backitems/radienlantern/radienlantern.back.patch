@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Grows out of your back when you need it most. ^green;+1 Gene production^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "En çok ihtiyacın olduğunda sırtından çıkar. ^green;+1 Gen üretimi^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "X'ian Lantern Bulb"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "X'ian Fener Soğanı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

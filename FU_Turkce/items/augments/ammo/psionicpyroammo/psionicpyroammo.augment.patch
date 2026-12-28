@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Create flame from thought, and roast enemies."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Düşünce gücüyle alev oluşturup düşmanları kızart."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Pyrokinesis Ammo"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Pirokinezi Mühimmatı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Acı biberle közlenmiş boneboo, kıtır kıtır ve acılı bir Floran ikramına dönüşür. ^green;Tür: Etli Bitki^reset;"
+      "value": "Acı biberle közlenmiş Kemikboo, kıtır kıtır ve acılı bir Floran ikramına dönüşür. ^green;Tür: Etli Bitki^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hot Bone"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Acılı Kemik"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Sıcak Kemik"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Acılı Kemik"
     }
   ]
 ]

@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "When held, will weigh you down. Great to sink fast."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Elinde tuttuğunda seni ağırlaştırır. Hızla dibe batmak için ideal."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Pocket Anchor"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Cep Çapası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/dialog/wakePlayer/0/0",
-      "value": "Sistem devre dışı, lütfen yeniden başlat."
+      "value": "Sistem devre dışı. Lütfen yeniden başlat."
     }
   ],
   [
@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/dialog/wakePlayer/2/0",
-      "value": "Yeniden başlatma işlemi hâlâ başlatılmadı."
+      "value": "Sistem hâlâ yeniden başlatılmadı."
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/dialog/wakePlayer/3/0",
-      "value": "S.A.I.L. sistemini kullanmak için lütfen yeniden başlat."
+      "value": "S.A.I.L. hizmetlerinden yararlanmak için lütfen sistemi yeniden başlat."
     }
   ],
   [
@@ -56,7 +56,7 @@
     {
       "op": "replace",
       "path": "/dialog/wakePlayer/4/0",
-      "value": "Yeniden başlatmanın gemi etkileşimi memnuniyetini %73 artırdığı görülmüştür."
+      "value": "Sistemi yeniden başlatanların gemiyi kullanırken duyduğu memnuniyetin %73 arttığı gözlemlenmiştir."
     }
   ],
   [
@@ -68,7 +68,271 @@
     {
       "op": "replace",
       "path": "/dialog/wakePlayer/5/0",
-      "value": "Yeniden başlatma için bilinçli bir varlığın S.A.I.L. konsoluyla etkileşime geçmesi gerekir."
+      "value": "Sistemi yeniden başlatmak için bilinç sahibi bir varlığın S.A.I.L. konsolunu kullanması gerekir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/aegiDescription",
+      "value": "This panel allows for interaction with S.A.I.L., the ship-based AI."
+    },
+    {
+      "op": "replace",
+      "path": "/aegiDescription",
+      "value": "Bu panelden geminin yapay zekâsı S.A.I.L. ile etkileşime geçebilirim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/akkimariDescription",
+      "value": "Interface-S.A.I.L.. Akki talk to ship here."
+    },
+    {
+      "op": "replace",
+      "path": "/akkimariDescription",
+      "value": "S.A.I.L. arayüzü. Akki burada gemiyle konuşur."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/avikanDescription",
+      "value": "The Nomada doesn't like AIs like S.A.I.L., but the Protectorate insisted on installing it."
+    },
+    {
+      "op": "replace",
+      "path": "/avikanDescription",
+      "value": "Nomada, S.A.I.L. gibi yapay zekâları sevmez ama Protectorate onun kurulmasında ısrar etti."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Ship-based Artificial Intelligence Lattice, or S.A.I.L for short."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gemi Tabanlı Yapay Zekâ Ağı, kısaca S.A.I.L."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/draunaarDescription",
+      "value": "A station for interacting with S.A.I.L.."
+    },
+    {
+      "op": "replace",
+      "path": "/draunaarDescription",
+      "value": "S.A.I.L. ile etkileşim kurma istasyonu."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/drodenDescription",
+      "value": "Detected S.A.I.L. interface. Console enables communication with S.A.I.L.."
+    },
+    {
+      "op": "replace",
+      "path": "/drodenDescription",
+      "value": "S.A.I.L. arayüzü algılandı. Konsol S.A.I.L. ile iletişim kurmayı sağlıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/floranDescription",
+      "value": "Floran fix thisss panel to wake ship up!"
+    },
+    {
+      "op": "replace",
+      "path": "/floranDescription",
+      "value": "Floran bu paneli onarsın, gemi uyansssın!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/fukirhosDescription",
+      "value": "I can use this to load up on augs or chat with S.A.I.L., if I get lonely."
+    },
+    {
+      "op": "replace",
+      "path": "/fukirhosDescription",
+      "value": "Burada geliştirmelerimi takabilir ya da yalnız hissedersem S.A.I.L. ile sohbet edebilirim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/fumantiziDescription",
+      "value": "I can mess with my techs here, as well as talk to the AI, S.A.I.L."
+    },
+    {
+      "op": "replace",
+      "path": "/fumantiziDescription",
+      "value": "Burada Tech'lerimi kurcalayabilir ve yapay zekâ S.A.I.L. ile konuşabilirim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/fupeglaciDescription",
+      "value": "A tech station - S.A.I.L displays data in both 'visible' and infrared light best suited for Peglaci eyes."
+    },
+    {
+      "op": "replace",
+      "path": "/fupeglaciDescription",
+      "value": "Bir Tech istasyonu. S.A.I.L. verileri Peglaci gözlerine uygun biçimde hem görünür hem kızılötesi ışıkla gösterir."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/hymidDescription",
+      "value": "This console allows for interaction with S.A.I.L.. It's nice to have someone to talk to."
+    },
+    {
+      "op": "replace",
+      "path": "/hymidDescription",
+      "value": "Bu konsol S.A.I.L. ile etkileşim kurmayı sağlıyor. Konuşacak birinin olması güzel."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/jorgasianDescription",
+      "value": "A console for communicating with S.A.I.L.."
+    },
+    {
+      "op": "replace",
+      "path": "/jorgasianDescription",
+      "value": "S.A.I.L. ile iletişim kurmaya yarayan bir konsol."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/notixDescription",
+      "value": "S.A.I.L. is one companion who will never fail you."
+    },
+    {
+      "op": "replace",
+      "path": "/notixDescription",
+      "value": "S.A.I.L. seni asla yarı yolda bırakmayacak bir dosttur."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/slimepersonDescription",
+      "value": "My friend."
+    },
+    {
+      "op": "replace",
+      "path": "/slimepersonDescription",
+      "value": "Dostum."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/trinkDescription",
+      "value": "I can speak to S.A.I.L. using this console. It's good to have another AI on the ship."
+    },
+    {
+      "op": "replace",
+      "path": "/trinkDescription",
+      "value": "Bu konsoldan S.A.I.L. ile konuşabilirim. Gemide başka bir yapay zekânın olması güzel."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/apexDescription",
+      "value": "When it's working, I can talk to S.A.I.L. through this console."
+    },
+    {
+      "op": "replace",
+      "path": "/apexDescription",
+      "value": "Konsol çalışır duruma gelince buradan S.A.I.L. ile konuşabilirim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/avianDescription",
+      "value": "Rebooting this station should enable me to talk to S.A.I.L.."
+    },
+    {
+      "op": "replace",
+      "path": "/avianDescription",
+      "value": "Bu istasyonu yeniden başlatırsam S.A.I.L. ile konuşabilirim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/glitchDescription",
+      "value": "Distressed. I first need to reboot this station to communicate with S.A.I.L.."
+    },
+    {
+      "op": "replace",
+      "path": "/glitchDescription",
+      "value": "Kaygılı. S.A.I.L ile iletişim kurmak için önce bu istasyonu yeniden başlatmalıyım."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/humanDescription",
+      "value": "If I can reboot this station S.A.I.L. should come back online!"
+    },
+    {
+      "op": "replace",
+      "path": "/humanDescription",
+      "value": "Bu istasyonu yeniden başlatabilirsem S.A.I.L tekrar devreye girecektir!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/hylotlDescription",
+      "value": "This console will allow me to communicate with S.A.I.L.. I need to reboot it first."
+    },
+    {
+      "op": "replace",
+      "path": "/hylotlDescription",
+      "value": "S.A.I.L. ile buradan konuşabilirim. Önce konsolu yeniden başlatmam gerek."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/novakidDescription",
+      "value": "Time to reboot this station so I can talk to S.A.I.L.."
+    },
+    {
+      "op": "replace",
+      "path": "/novakidDescription",
+      "value": "S.A.I.L ile konuşmak için bu istasyonu yeniden başlatma zamanı."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shadowDescription",
+      "value": "This reminds me of the One."
+    },
+    {
+      "op": "replace",
+      "path": "/shadowDescription",
+      "value": "Bu bana Bir Olan'ı hatırlatıyor."
     }
   ]
 ]

@@ -1,0 +1,69 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "^#ffcd00;The King in Yellow^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "^#ffcd00;Sarılar İçindeki Kral^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Energy x^green;1.6^reset;\n^red;-20% ^reset;Cosmic Resistance\n^red;-20% ^reset;Shadow Resistance\n^red;-20% ^reset;Mental Protection"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Enerji x^green;1.6^reset;\n^red;-%20 ^reset;Kozmik Direnç\n^red;-%20 ^reset;Gölge Direnci\n^red;-%20 ^reset;Zihinsel Koruma"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Energy x^green;1.6^reset;\r\n^red;-20% ^reset;Cosmic Resistance\r\n^red;-20% ^reset;Shadow Resistance\r\n^red;-20% ^reset;Mental Protection"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Enerji x^green;1.6^reset;\n^red;-%20 ^reset;Kozmik Direnç\n^red;-%20 ^reset;Gölge Direnci\n^red;-%20 ^reset;Zihinsel Koruma"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "^#ffcd00;The King in Yellow^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "^#ffcd00;Sarılar İçindeki Kral^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A pump that has been modified to drain your blood at a slower rate than your body can replace it. ^red;Health x0.95^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Vücudunun kan üretme hızından daha yavaş kan çekecek şekilde ayarlanmış pompa. ^red;Can x0,95^reset;."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Blood Drainer"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kan Pompası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

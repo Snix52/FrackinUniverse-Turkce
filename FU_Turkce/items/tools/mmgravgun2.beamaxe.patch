@@ -26,13 +26,26 @@
   [
     {
       "op": "test",
-      "path": "/category",
-      "value": "Matter Manipulator"
+      "path": "/tooltipFields",
+      "inverse": true
     },
     {
-      "op": "replace",
-      "path": "/category",
-      "value": "Madde Manipülatörü"
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
     }
   ]
 ]

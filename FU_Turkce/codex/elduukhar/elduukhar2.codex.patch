@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "A novel of sorts, etched in crystalline ink on amazingly honed pages, also formed from crystals. It details the travels and trials of one Yettikash Justiri'var, hero of the Garix Clan. It seems he was a figure of historical significance in Eld'uukharic history."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "İncecik işlenmiş kristal sayfalara kristal mürekkeple kazınmış bir tür roman. Garix Klanı'nın kahramanı Yettikash Justiri'var'ın yolculuklarını ve karşılaştığı sınavları anlatıyor. Eld'uukhar tarihinde önemli biri olsa gerek."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "They call me the Wanderer."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bana Gezgin derler."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "Wanderer's Lament"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Gezginin Ağıtı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

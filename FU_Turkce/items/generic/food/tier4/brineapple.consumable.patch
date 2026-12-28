@@ -8,7 +8,59 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Şeker kaplı bir ananasın içine jöle kıvamında coralcreep doldurulup ılık servis edilir. Hylotl'lara özgü şık bir ikram! ^green;Tür: Meyveler^reset;"
+      "value": "Şeker kaplı bir ananasın içine jöle kıvamında Mercanyatağı doldurulup ılık servis edilir. Hylotl'lara özgü şık bir ikram! ^green;Tür: Meyveler^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Brineapple"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Salamura Ananas"
     }
   ]
 ]

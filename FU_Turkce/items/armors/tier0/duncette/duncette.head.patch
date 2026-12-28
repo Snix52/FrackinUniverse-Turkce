@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Some tacky, stupid-looking girly crown only a moron would obsess over.\n^green;When wearer is ^orange;active^green;, generate madness.^reset;\n^red;Causes insanity^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ancak bir aptalın kafayı takacağı, zevksiz ve gülünç bir kız tacı.\n^green;Takan kişi ^orange;hareketliyken^green; Delilik üretir.^reset;\n^red;Delirmeye yol açar^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Some tacky, stupid-looking girly crown only a moron would obsess over.\r\n^green;When wearer is ^orange;active^green;, generate madness.^reset;\r\n^red;Causes insanity^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ancak bir aptalın kafayı takacağı, zevksiz ve gülünç bir kız tacı.\n^green;Takan kişi ^orange;hareketliyken^green; Delilik üretir.^reset;\n^red;Delirmeye yol açar^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Crown of the Idiot"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Budala Tacı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

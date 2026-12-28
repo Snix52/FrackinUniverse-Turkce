@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Slim, contoured and light."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İnce, kıvrımlı ve hafif."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Thelusian Sleek Resin"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Pürüzsüz Thelusian Reçinesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

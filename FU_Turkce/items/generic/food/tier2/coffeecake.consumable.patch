@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Kahveyle zenginleştirilmiş nemli bir kek. Tadı damağınızda kalır! ^orange;Tür: Tahıl + Süt Ürünü + Yumurta + Şeker^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Coffee Cake"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kahveli Kek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kahveli Pasta"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kahveli Kek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
   ]
 ]

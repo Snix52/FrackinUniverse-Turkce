@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Thankfully not nearly as poisonous as the real thing!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Neyse ki gerçeği kadar zehirli değil!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Crutter Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Crutter Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

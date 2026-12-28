@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires... a homeless guy that pukes on things. Increases max fuel by 250, but constantly makes you drunk."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Etrafa kusan... evsiz birini tutar. Yakıt kapasitesini 250 artırır ama seni sürekli sarhoş eder."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hobo Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Evsiz Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

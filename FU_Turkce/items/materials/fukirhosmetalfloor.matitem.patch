@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Alloy Flooring"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Alaşımlı Döşeme"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A high quality industrial flooring."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Yüksek kaliteli sanayi tipi döşeme."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A cat's collar imbued with protective power."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Koruyucu güçle aşılanmış bir kedi tasması."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cat's Collar Tier 4"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kedi Tasması Kademe 4"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

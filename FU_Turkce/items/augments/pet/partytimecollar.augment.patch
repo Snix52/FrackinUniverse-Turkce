@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/collar/displayName",
+      "value": "PLUR Collar"
+    },
+    {
+      "op": "replace",
+      "path": "/collar/displayName",
+      "value": "PLUR Tasması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "....wtf?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "...Bu da ne lan?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "PLUR Collar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "PLUR Tasması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

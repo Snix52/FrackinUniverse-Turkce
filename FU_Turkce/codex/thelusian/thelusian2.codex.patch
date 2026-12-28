@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "The Thelusians are not known as such to their own kind. Their language is completely unusable by other known spacefaring races due to their unique vocalizations. While they can mimic the speech of other races, it will never sound right and always contain a sort of buzzing-tick."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "Thelusianlar kendilerine bu adı vermiyor. Çıkardıkları benzersiz sesler yüzünden uzaya açılmış diğer ırkların Thelusian dilini kullanması imkânsız. Başka ırkların konuşmalarını taklit edebilseler de sesleri hiçbir zaman tam doğru çıkmıyor. Hep bir vızıltı ve tıkırtı duyuluyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Thelusian Life Vol 2"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Thelusian Yaşamı, Cilt 2"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "Thelusian Naming"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Thelusian Adları"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

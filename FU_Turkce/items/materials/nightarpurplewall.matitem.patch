@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fortified penumbral stone panels"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Güçlendirilmiş Penumbral taş paneller."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Penumbral Panel"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gölgeli Panel"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

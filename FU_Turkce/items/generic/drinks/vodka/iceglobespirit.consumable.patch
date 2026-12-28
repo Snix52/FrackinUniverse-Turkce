@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A chilling drink. Har har.\n^red;Drunk^gray;, ^cyan;+^white;20% ^pink;Ice ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İnsanı ürperten bir içki. Ha ha.\n^red;Sarhoş^gray;, ^cyan;+^white;%20 ^pink;Buz ^cyan;Direnci ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A chilling drink. Har har.\r\n^red;Drunk^gray;, ^cyan;+^white;20% ^pink;Ice ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İnsanı ürperten bir içki. Ha ha.\n^red;Sarhoş^gray;, ^cyan;+^white;%20 ^pink;Buz ^cyan;Direnci ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ice Spirits"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Buz İçkisi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

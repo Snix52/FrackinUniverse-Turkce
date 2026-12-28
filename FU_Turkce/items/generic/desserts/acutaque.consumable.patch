@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Dondurulmuş Oculemon ve püre hâline getirilmiş yağdan oluşan ekşimsi, kremamsı karışım. \n^cyan;+^white;%2.5 ^cyan;Enerji Yenilenmesi & -^white;%1.25^cyan; Enerji Yenilenme Gecikmesi ^gray;(^white;20 sn^gray;)^reset; ^Red;Tür: Çiğ Et^reset;"
+      "value": "Dondurulmuş Osa Limonu ve püre hâline getirilmiş yağdan oluşan ekşimsi, kremamsı karışım. \n^cyan;+^white;%2.5 ^cyan;Enerji Yenilenmesi & -^white;%1.25^cyan; Enerji Yenilenme Gecikmesi ^gray;(^white;20 sn^gray;)^reset; ^Red;Tür: Çiğ Et^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Dondurulmuş Oculemon ve püre hâline getirilmiş yağdan oluşan ekşimsi, kremamsı karışım. \n^cyan;+^white;%2.5 ^cyan;Enerji Yenilenmesi & -^white;%1.25^cyan; Enerji Yenilenme Gecikmesi ^gray;(^white;20 sn^gray;)^reset; ^Red;Tür: Çiğ Et^reset;"
+      "value": "Dondurulmuş Osa Limonu ve püre hâline getirilmiş yağdan oluşan ekşimsi, kremamsı karışım. \n^cyan;+^white;%2.5 ^cyan;Enerji Yenilenmesi & -^white;%1.25^cyan; Enerji Yenilenme Gecikmesi ^gray;(^white;20 sn^gray;)^reset; ^Red;Tür: Çiğ Et^reset;"
     }
   ],
   [
@@ -33,6 +33,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Acutaque"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

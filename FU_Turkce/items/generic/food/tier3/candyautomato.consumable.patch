@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Automato aromalı lolipop gibi! Biraz tuhaf tabii. ^yellow;Tür: Robot Yemeği^reset;"
+      "value": "Otomates aromalı lolipop gibi! Biraz tuhaf tabii. ^yellow;Tür: Robot Yemeği^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Candy Automato"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Şekerli Otomates"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Domates Şekeri"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Şekerli Otomates"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

@@ -166,5 +166,41 @@
       "path": "/gui/shopSellButton/caption",
       "value": "Sat"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/gui/text/value",
+      "value": "I AM ERROR"
+    },
+    {
+      "op": "replace",
+      "path": "/gui/text/value",
+      "value": "HATA"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/gui/goodsTradeList/children/itemList/schema/listTemplate/sellStockLabel/value",
+      "value": "Your stock:     "
+    },
+    {
+      "op": "replace",
+      "path": "/gui/goodsTradeList/children/itemList/schema/listTemplate/sellStockLabel/value",
+      "value": "Sende:     "
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/gui/goodsTradeList/children/itemList/schema/listTemplate/stationStockLabel/value",
+      "value": "Station stock: "
+    },
+    {
+      "op": "replace",
+      "path": "/gui/goodsTradeList/children/itemList/schema/listTemplate/stationStockLabel/value",
+      "value": "İstasyonda: "
+    }
   ]
 ]

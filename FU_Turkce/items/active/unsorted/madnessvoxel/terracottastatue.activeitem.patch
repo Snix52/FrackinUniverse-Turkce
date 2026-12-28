@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Whatever being this represents is unknown, but it chills you."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Hangi varlığı temsil ettiği bilinmiyor ama içini ürpertiyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "A Terracotta Bust"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Pişmiş Topraktan Bir Büst"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

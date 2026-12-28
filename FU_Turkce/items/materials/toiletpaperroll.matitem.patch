@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Usually placed next to a toilet for finishing personal business... though it's also possible to construct things using these."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Genellikle işin bitince kullan diye tuvaletin yanına konur... ama bunlarla bir şeyler inşa etmek de mümkün."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Toilet Paper"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Tuvalet Kâğıdı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

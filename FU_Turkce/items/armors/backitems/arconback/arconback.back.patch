@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "+25% Cosmic Resist. Immune: Acid, Oxygen. Helpful on ^red;Aether^reset; planets."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+%25 Kozmik Direnç. Bağışıklık: Asit, Oksijensizlik. ^red;Aether^reset; gezegenlerinde işe yarar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "ArCon Protector"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "ArCon Koruyucusu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Look slick and protect your noggin from the sun."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Şık görün ve başını güneşten koru."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Peglaci Visor"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Peglaci Güneşliği"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

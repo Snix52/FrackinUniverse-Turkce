@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/slimepersonDescription",
+      "value": "I won't just slide out of this chair. I approve."
+    },
+    {
+      "op": "replace",
+      "path": "/slimepersonDescription",
+      "value": "Bu sandalyeden öylece kayıp gitmem. Onaylıyorum."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Modern Chair"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Modern Sandalye"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A contemporary chair."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Modern bir sandalye."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

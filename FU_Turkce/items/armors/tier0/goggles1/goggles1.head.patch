@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Look good while obliterating reality. +^green;5^reset;% Knockback Resist."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Gerçekliği yok ederken iyi görün. +%^green;5^reset; Geri Tepme Direnci."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Obliterator Goggles"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yok Edici Gözlüğü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

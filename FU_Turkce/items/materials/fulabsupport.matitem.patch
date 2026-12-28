@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A handy load-bearing pillar for labs."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Laboratuvarlarda işe yarayan bir taşıyıcı sütun."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Lab Pillar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Laboratuvar Sütunu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

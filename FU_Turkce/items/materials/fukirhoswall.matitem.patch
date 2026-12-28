@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Alloy Wall"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Alaşım Duvar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A tough, dense alloy wall."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sağlam, yoğun alaşım duvar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

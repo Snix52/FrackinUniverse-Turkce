@@ -8,7 +8,59 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Bir toxictop ile uzaylı bir meyveyi karıştırırsanız ne elde edersiniz? Evet, doğru bildiniz. ^green;Tür: Meyveler^reset;"
+      "value": "Zehirbaşı ile Uzaylı Meyvesini karıştırırsan ne elde edersin? Evet, bildin. ^green;Tür: Meyveler^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Toxic Juice"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Zehirli Meyve Suyu"
     }
   ]
 ]

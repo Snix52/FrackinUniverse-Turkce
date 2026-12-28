@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Place at the end of platforms and certain sloped pipe blocks to change their appearance. Paint pink for visibility."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Görünüşünü değiştirmek için platformların ve belirli eğimli boru bloklarının ucuna yerleştir. Görünürlüğü artırmak için pembe boya."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Control Widget"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kontrol Modülü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

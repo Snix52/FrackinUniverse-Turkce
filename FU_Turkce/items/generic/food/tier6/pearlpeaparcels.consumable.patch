@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Wartweed demetine özenle sarılmış inci bezelyeleri. ^green;Tür: Sebze^reset;"
+      "value": "Siğil Otu demetine özenle sarılmış inci bezelyeleri. ^green;Tür: Sebze^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Pearlpea Parcels"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İnci Bezelyeli Çörek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Bezelye Çöreği"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İnci Bezelyeli Çörek"
     }
   ]
 ]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Seems awfully wasteful. This is fuel."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu büyük bir israf gibi. Sonuçta bu yakıt."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Protocite Block"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Protocite Bloğu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

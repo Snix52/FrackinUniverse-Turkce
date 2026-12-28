@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Lightened wood that has been prepared for building and crafting."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İnşaat ve üretime hazırlanmış açık renkli ahşap."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Light Timber"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Açık Renkli Kereste"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

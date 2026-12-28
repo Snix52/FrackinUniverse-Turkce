@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Throw at friends trying to pick up chicks."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kız tavlamaya çalışan arkadaşlarına at."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Cock Block"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Horoz Engeli"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

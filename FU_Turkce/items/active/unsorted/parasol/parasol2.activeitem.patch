@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Open to gently fall upwards while falling. Because screw physics."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Düşerken usulca yukarı doğru düşmek için aç. Fizik de neymiş!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Reverse Parasol"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ters Güneş Şemsiyesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/contentPages/0",
+      "value": "<Written in Eld'uukharic script, this draconic guide informs the user on the best method of growing various crystals to what it describes as 'most holy perfection'."
+    },
+    {
+      "op": "replace",
+      "path": "/contentPages/0",
+      "value": "<Eld'uukhar yazısıyla kaleme alınmış bu ejderha rehberi, çeşitli kristalleri kendi deyimiyle 'en kutsal kusursuzluğa' ulaştırmanın en iyi yollarını anlatıyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A guide to vibrant crystals"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Canlı kristallere dair bir rehber."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/title",
+      "value": "Pellucid Shaping"
+    },
+    {
+      "op": "replace",
+      "path": "/title",
+      "value": "Berrak Kristal İşleme"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/itemConfig/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/itemConfig/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
+    }
+  ]
+]

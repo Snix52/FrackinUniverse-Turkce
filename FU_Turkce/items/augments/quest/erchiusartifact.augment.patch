@@ -1,0 +1,69 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Erchius Shard"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Erchius Parçası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "E. Regen x^green;1.15^reset;\n^green;+Glow^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Enerji Yenilenmesi x^green;1.15^reset;\n^green;+Parıltı^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "E. Regen x^green;1.15^reset;\r\n^green;+Glow^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Enerji Yenilenmesi x^green;1.15^reset;\n^green;+Parıltı^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Erchius Shard"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Erchius Parçası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

@@ -34,5 +34,24 @@
       "path": "/description",
       "value": "Ultra güçlü gübre.\n^green;Büyüme Hızı x^white;2 ^gray;& ^green;+^white;3 ^green;ürün.\n^cyan;Tüketim -^white;0.25 ^cyan;sıvı ^gray;& ^cyan;-^white;2 ^cyan;tohum^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
   ]
 ]

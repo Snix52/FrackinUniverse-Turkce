@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Well...it's alcohol. For sure. It might be safe to drink.\n^red;Drunk^gray;, ^cyan;+^white;30% ^pink;Shadow ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Şey... Alkol olduğu kesin. İçmek güvenli olabilir.\n^red;Sarhoş^gray;, ^cyan;+^white;%30 ^pink;Gölge ^cyan;Direnci ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Well...it's alcohol. For sure. It might be safe to drink.\r\n^red;Drunk^gray;, ^cyan;+^white;30% ^pink;Shadow ^cyan;Res ^gray;(^white;1m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Şey... Alkol olduğu kesin. İçmek güvenli olabilir.\n^red;Sarhoş^gray;, ^cyan;+^white;%30 ^pink;Gölge ^cyan;Direnci ^gray;(^white;1 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Gygaxian Shadow Juice"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gygax Gölge Suyu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

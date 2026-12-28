@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Tatlı ve yapış yapış kaburga. Nefis! ^orange;Tür: Pişmiş Et^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Sticky Ribs"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Soslu Kaburga"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kemikli Kaburga"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Soslu Kaburga"
+    }
   ]
 ]

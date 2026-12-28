@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Like a shark mask, but more adorable."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Köpekbalığı maskesinin daha sevimlisi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Lilodon Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Lilodon Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

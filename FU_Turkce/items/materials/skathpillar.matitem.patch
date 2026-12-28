@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Pillars of Impervium alloy able to support enormous structures."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Devasa yapıları taşıyabilecek Impervium alaşımı sütunlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Impervium Pillar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Impervium Sütunu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

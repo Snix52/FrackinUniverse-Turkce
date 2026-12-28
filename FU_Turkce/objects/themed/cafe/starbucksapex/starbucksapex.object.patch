@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "Maymun... İnsan... Balık mı?"
+      "value": "Maymun... İnsssan... Balık mı?"
     }
   ],
   [
@@ -57,6 +57,46 @@
       "op": "replace",
       "path": "/novakidDescription",
       "value": "Şey... yani..."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Immune: Acid, Oxygen. Helpful on ^red;Sulphuric^reset; planets."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bağışıklık: Asit, Oksijensizlik. ^red;Kükürtlü^reset; gezegenlerde işe yarar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "X'i Acid Node"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "X'i Asit Düğümü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

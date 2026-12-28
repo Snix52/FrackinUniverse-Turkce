@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An all-natural Pulpin adhesive helps keep it planted firmly on your head!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Tamamen doğal bir Pulpin yapıştırıcısı başına sıkıca tutunmasını sağlar!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Pulpin Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Pulpin Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

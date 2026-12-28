@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A glowing slime crystal. Grants +^green;12^reset;% to Fire, Ice, Poison and Electric Resists. Immune: Moderate Heat/Cold/Radiation, Oxygen. ^#5500ff;Glows best with bright slimes.^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Parlayan bir balçık kristali. Ateş, Buz, Zehir ve Elektrik Direnci +%^green;12^reset;. Bağışıklık: Orta Dereceli Sıcak/Soğuk/Radyasyon, Oksijensizlik. ^#5500ff;En iyi parlak balçıklarda ışıldar.^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Slime Bio-Light Growth"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Balçık Biyoışık Uzantısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

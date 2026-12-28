@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/avianDescription",
-      "value": "Kristalleri ipliğe dönüştürmek için kullanılan bir araç."
+      "value": "Kristallerden iplik eğirmeye yarayan bir araç."
     }
   ],
   [
@@ -105,6 +105,46 @@
       "op": "replace",
       "path": "/novakidDescription",
       "value": "Belki bununla kendime yeni bir gömlek dikerim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
     }
   ]
 ]

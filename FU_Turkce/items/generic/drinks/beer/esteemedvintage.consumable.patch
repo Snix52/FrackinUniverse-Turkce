@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Yes, you read that right. It's made from insect babies.\n^cyan;+^white;3 ^cyan;Defense ^gray;(^white;45s^gray;)\n^white;35% ^red;Slow ^gray;, ^red;Drunk ^gray;(^white;1m^gray;)\n^orange;\"New Friend\" ^gray;after ^white;2m^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evet, doğru okudun. Böcek yavrularından yapılmış.\n^cyan;+^white;3 ^cyan;Savunma ^gray;(^white;45 sn^gray;)\n^white;%35 ^red;Yavaşlık^gray;, ^red;Sarhoş ^gray;(^white;1 dk^gray;)\n^orange;\"Yeni Arkadaş\" ^gray;için bekle: ^white;2 dk^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Yes, you read that right. It's made from insect babies.\r\n^cyan;+^white;3 ^cyan;Defense ^gray;(^white;45s^gray;)\r\n^white;35% ^red;Slow ^gray;, ^red;Drunk ^gray;(^white;1m^gray;)\r\n^orange;\"New Friend\" ^gray;after ^white;2m^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Evet, doğru okudun. Böcek yavrularından yapılmış.\n^cyan;+^white;3 ^cyan;Savunma ^gray;(^white;45 sn^gray;)\n^white;%35 ^red;Yavaşlık^gray;, ^red;Sarhoş ^gray;(^white;1 dk^gray;)\n^orange;\"Yeni Arkadaş\" ^gray;için bekle: ^white;2 dk^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Esteemed Vintage"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Seçkin Rekolte"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

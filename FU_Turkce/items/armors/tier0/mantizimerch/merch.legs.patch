@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Simple leggings made from comfortably soft materials."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Rahat ve yumuşak malzemelerden yapılmış sade bir tayt."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Hawker's Trousers"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Seyyar Satıcı Pantolonu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

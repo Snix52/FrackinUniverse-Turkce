@@ -14,6 +14,18 @@
   [
     {
       "op": "test",
+      "path": "/shortdescription",
+      "value": "Isıtma ÇKP Yükseltmesi"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Isıtma EPP'si"
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/description",
       "value": "+20% Ice Resist. Useful on ^cyan;mildly cold^reset; planets."
     },
@@ -21,6 +33,37 @@
       "op": "replace",
       "path": "/description",
       "value": "+20% Buz Direnci. ^cyan;Hafif soğuk^reset; gezegenlerde kullanışlıdır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Bu yükseltme, ÇKP'nizin yeteneklerine ısı üretimi ekler. ^red;Aşırı soğuk^reset; gezegenlerdeki faaliyetlere katkıda bulunur."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "+20% Buz Direnci. ^cyan;Hafif soğuk^reset; gezegenlerde kullanışlıdır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
     }
   ]
 ]

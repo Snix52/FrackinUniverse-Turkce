@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/slimepersonDescription",
+      "value": "No two snowflakes are alike. Though, on a molecular level, the same is true of basically all physical objects."
+    },
+    {
+      "op": "replace",
+      "path": "/slimepersonDescription",
+      "value": "Birbirine tıpatıp benzeyen iki kar tanesi yoktur. Gerçi moleküler düzeyde bakarsak bu neredeyse bütün fiziksel nesneler için geçerli."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Giant Snowflake"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Dev Buz Kristali"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A huge snowflake decoration."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Dev bir kar tanesi süsü."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
+    }
+  ]
+]

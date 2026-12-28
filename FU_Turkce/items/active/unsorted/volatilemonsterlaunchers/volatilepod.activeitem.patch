@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Fires...gleaps?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ateşlediği şey... Gleap mi?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Volatile Gleap Pod"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kararsız Gleap Kapsülü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Never trust a Pharitu Treyarch."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir Pharitu Treyarch'a asla güvenme."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Treyarch Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Treyarch Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

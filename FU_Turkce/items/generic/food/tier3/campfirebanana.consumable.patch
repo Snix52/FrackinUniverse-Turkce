@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Kamp ateşinde közlenmiş bir muz; üzerine bolca çikolata eklenmiş. ^green;Tür: Meyve Tatlısı^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Campfire Banana"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Közde Muz"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kamp Ateşi Muzu"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Közde Muz"
+    }
   ]
 ]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "These were salvaged from damaged Kluex Sentries! Careful. We don't know if we disarmed their energy beams right..."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bunları hasarlı Kluex Nöbetçilerinden söktük! Dikkat et. Enerji ışınlarını doğru devre dışı bıraktık mı bilmiyoruz..."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kluex Sentry Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kluex Nöbetçisi Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

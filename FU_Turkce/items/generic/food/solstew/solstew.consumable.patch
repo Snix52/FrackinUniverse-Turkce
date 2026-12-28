@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Solusberry'den yapılmış yahni. Çarpılabilirsin.\n^cyan;+^white;%20 ^cyan;Can ^gray;ve ^cyan;Enerji ^gray;(^white;228^gray;)\n^red;Elektriklenme ^gray;, ^red;Yanma ^gray;(^white;4 sn^gray;)^reset;"
+      "value": "Solusberry'den yapılmış yahni. Çarpılabilirsin.\n^cyan;+^white;%20 ^cyan;Can ^gray;ve ^cyan;Enerji ^gray;(^white;228^gray;)\n^red;Elektriklenme^gray;, ^red;Yanma ^gray;(^white;4 sn^gray;)^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Solusberry'den yapılmış yahni. Çarpılabilirsin.\n^cyan;+^white;%20 ^cyan;Can ^gray;ve ^cyan;Enerji ^gray;(^white;228^gray;)\n^red;Elektriklenme ^gray;, ^red;Yanma ^gray;(^white;4 sn^gray;)^reset;"
+      "value": "Solusberry'den yapılmış yahni. Çarpılabilirsin.\n^cyan;+^white;%20 ^cyan;Can ^gray;ve ^cyan;Enerji ^gray;(^white;228^gray;)\n^red;Elektriklenme^gray;, ^red;Yanma ^gray;(^white;4 sn^gray;)^reset;"
     }
   ],
   [
@@ -33,6 +33,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Solus Yahni"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
     }
   ]
 ]

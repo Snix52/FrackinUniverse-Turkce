@@ -584,7 +584,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/1",
-      "value": "Ben <selfname>; bir gemiye katılmayı çok istiyorum. Beni işe alır mısın?"
+      "value": "Ben <selfname>. Bir geminin mürettebatına katılmayı çok istiyorum. Beni işe alır mısın?"
     }
   ],
   [
@@ -596,7 +596,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/default/default/2",
-      "value": "TAM da birlikte çalışmam gereken türden birisin! Beni işe almak ister misin?"
+      "value": "TAM da senin gibi biriyle çalışmak istiyordum! Beni işe alır mısın?"
     }
   ],
   [
@@ -668,7 +668,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/glitch/default/0",
-      "value": "Heyecanlı. Yıldızlar arasında sana katılabilir miyim? İşine yarayacak becerilerim var!"
+      "value": "Heyecanlı. Yıldızlara doğru yol alırken sana eşlik edebilir miyim? İşine yarayacak becerilerim var!"
     }
   ],
   [
@@ -704,7 +704,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/hylotl/default/0",
-      "value": "Belki de gezgin hayatı bana göredir? Mürettebatına katılma konusunda bilgi alabilir miyim?"
+      "value": "Belki de gezginlik tam bana göredir. Mürettebatına nasıl katılabilirim acaba?"
     }
   ],
   [
@@ -716,7 +716,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/hylotl/default/1",
-      "value": "Yıldızlar arasında yol almak kadar ilham verici bir şey düşünemiyorum. Gemine katılabilir miyim?"
+      "value": "Yıldızlar arasında yolculuk etmek kadar ilham verici bir şey düşünemiyorum. Beni de gemine alır mısın?"
     }
   ],
   [
@@ -776,7 +776,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/novakid/default/3",
-      "value": "Şu şahane yıldız mürettebatına katılacak birini arıyorsan, aradığın kişi benim!"
+      "value": "Şu şahane geminin mürettebatına birini arıyorsan tam adamına denk geldin!"
     }
   ],
   [
@@ -836,7 +836,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/offer/penguin/default/4",
-      "value": "Son zamanlarda kozmik bir türbülans var gibi hisseden başka biri var mı?"
+      "value": "Son zamanlarda kozmik bir türbülans sezen başka biri var mı?"
     }
   ],
   [
@@ -1028,7 +1028,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/respawned/floran/default/2",
-      "value": "Yeniden doğmak gıdıklıyor."
+      "value": "Yeniden doğunca içim gıdıklanıyorrr."
     }
   ],
   [
@@ -1280,7 +1280,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/avian/default/2",
-      "value": "Korunmaya ihtiyacın olursa nerede olacağımı bil diye burada kalacağım!"
+      "value": "Burada kalacağım. Seni koruyacak biri gerekirse beni nerede bulacağını biliyorsun!"
     }
   ],
   [
@@ -1328,7 +1328,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/floran/default/0",
-      "value": "Floran, bir şeylere bıçak sssaplamak ya da ateş etmek için ona ihtiyaç duyana dek burada kalır."
+      "value": "Floran burada bekler. Bir şeyi bıçaklamak ya da vurmak gerekirse Floran’a sssesslen."
     }
   ],
   [
@@ -1460,7 +1460,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/novakid/default/1",
-      "value": "Bir dahaki sefere hizmetime ihtiyaç duyana kadar burada bekleyeceğim."
+      "value": "Hizmetime yine ihtiyaç duyana kadar burada beklerim."
     }
   ],
   [
@@ -1472,7 +1472,7 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/novakid/default/2",
-      "value": "Beni merak etme, bana yine ihtiyaç duyana kadar burada bekleyeceğim, dostum."
+      "value": "Beni merak etme, dostum. Bana yine ihtiyacın olursa buradayım."
     }
   ],
   [
@@ -1665,6 +1665,30 @@
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/unfollow/novakid/default/2",
       "value": "Biraz burada kalacağım."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Hunter/Gatherer"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Avcılık ve Toplayıcılık"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Beast Hunter"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Canavar Avcısı"
     }
   ]
 ]

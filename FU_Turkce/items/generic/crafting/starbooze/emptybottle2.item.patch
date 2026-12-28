@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Just an empty glass bottle."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Sıradan, boş bir cam şişe."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Empty Glass Bottle"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Boş Cam Şişe"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

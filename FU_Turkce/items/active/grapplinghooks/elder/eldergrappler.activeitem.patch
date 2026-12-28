@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A grappling hook dripping with...stuff. Has strange properties."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Üstünden... bir şeyler damlayan bir tutunma kancası. Tuhaf özellikleri var."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Elder Hook"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Elder Kancası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": false
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Tek Elli"
+      }
+    }
+  ]
+]

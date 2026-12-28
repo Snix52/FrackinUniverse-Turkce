@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Inferno Chest"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İnferno Göğüslüğü"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Designed for combat in super-hot environments.."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Aşırı sıcak ortamlarda savaşmak için tasarlanmış."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

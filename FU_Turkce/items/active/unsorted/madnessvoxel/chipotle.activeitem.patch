@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The fact that this place still exists is maddening."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Buranın hâlâ var olması insanı delirtiyor."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "A Chipotle Coupon (2 for $24.99)"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Chipotle Kuponu (2 adet $24.99)"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

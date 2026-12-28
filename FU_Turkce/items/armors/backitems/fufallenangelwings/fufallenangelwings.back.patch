@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Black, like your soul. +25% Shadow Resist, +15 Health/Energy."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ruhun kadar kara. +%25 Gölge Direnci, +15 Can/Enerji."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fallen Wings"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Düşmüş Kanatlar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

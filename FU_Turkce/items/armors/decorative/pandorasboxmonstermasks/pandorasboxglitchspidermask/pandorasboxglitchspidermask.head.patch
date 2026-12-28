@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "The metal interior is a little cold, but it's a cool mask, so it's definitely worth it!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Metal iç yüzeyi biraz soğuk ama maske o kadar havalı ki kesinlikle değer!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Glitch Spider Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Glitch Örümceği Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

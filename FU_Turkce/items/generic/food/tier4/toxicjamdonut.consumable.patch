@@ -8,7 +8,71 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "İçi toxictop reçeliyle dolu zararsız bir donut. ^orange;Tür: Meyve + Süt Ürünü + Yumurta + Şeker^reset;"
+      "value": "İçi Zehirbaşı reçeliyle dolu zararsız bir donut. ^orange;Tür: Meyve + Süt Ürünü + Yumurta + Şeker^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Nadir"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Toxic Jam Donut"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Zehirli Reçelli Donut"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Zehirli Reçel Çöreği"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Zehirli Reçelli Donut"
     }
   ]
 ]

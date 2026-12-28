@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Suppresses hunger for a time. \n^cyan;-^white;35% ^cyan;Hunger Drain^gray;, ^red;-^white;20 ^red;Defense^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir süreliğine açlığı bastırır.\n^cyan;-^white;%35 ^cyan;Acıkma Hızı^gray;, ^red;-^white;20 ^red;Savunma^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Suppresses hunger for a time. \r\n^cyan;-^white;35% ^cyan;Hunger Drain^gray;, ^red;-^white;20 ^red;Defense^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir süreliğine açlığı bastırır.\n^cyan;-^white;%35 ^cyan;Acıkma Hızı^gray;, ^red;-^white;20 ^red;Savunma^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Diet Pill"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Diyet Hapı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

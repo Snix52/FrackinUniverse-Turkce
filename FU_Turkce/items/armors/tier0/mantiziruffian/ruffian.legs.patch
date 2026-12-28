@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Just enough cloth to keep modest, just enough sandal to kick teeth in. Gives +^green;5^reset;% Damage."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Örtünmeye yetecek kadar kumaş, diş dökmeye yetecek kadar sandalet. +%^green;5^reset; Hasar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Ruffian Sandals"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kabadayı Sandaletleri"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

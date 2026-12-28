@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An indispensable item for a X'i.\n^green;Heal ^white;100 ^gray;(^white;1s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "X'i için vazgeçilmez bir eşya.\n^green;İyileştirme ^white;100 ^gray;(^white;1 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An indispensable item for a X'i.\r\n^green;Heal ^white;100 ^gray;(^white;1s^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "X'i için vazgeçilmez bir eşya.\n^green;İyileştirme ^white;100 ^gray;(^white;1 sn^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Reactive Gel III"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Reaktif Jel III"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

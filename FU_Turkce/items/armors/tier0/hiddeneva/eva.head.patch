@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "This helmet is no longer operational. There also appears to be a burnt skull in it, but it's still wearable!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bu miğfer artık çalışmıyor. İçinde yanmış bir kafatası da var gibi ama hâlâ takılabilir!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Punctured E.V.A Helmet"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Delinmiş E.V.A Miğferi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

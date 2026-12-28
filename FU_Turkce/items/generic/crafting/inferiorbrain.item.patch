@@ -14,6 +14,18 @@
   [
     {
       "op": "test",
+      "path": "/shortdescription",
+      "value": "Kalitesiz Beyin"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Düşük Kaliteli Beyin"
+    }
+  ],
+  [
+    {
+      "op": "test",
       "path": "/description",
       "value": "A waste of brain cells."
     },
@@ -21,6 +33,37 @@
       "op": "replace",
       "path": "/description",
       "value": "Boşa harcanmış beyin hücreleri."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Beyin hücrelerinin saf israfı."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Boşa harcanmış beyin hücreleri."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
     }
   ]
 ]

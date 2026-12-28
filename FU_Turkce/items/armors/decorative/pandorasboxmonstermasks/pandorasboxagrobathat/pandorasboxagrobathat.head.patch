@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Really swooped in to get this one huh?"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bunu kapmak için resmen pike yapmışsın, ha?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Agrobat Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Agrobat Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

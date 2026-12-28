@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a gas specialist to boost max ship fuel by 200 and grant ^pink;Gas Immunity^reset;."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Geminin yakıt kapasitesini 200 artıran ve ^pink;Gaz Bağışıklığı^reset; sağlayan bir gaz uzmanı tutar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Gas Specialist Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gaz Uzmanı Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

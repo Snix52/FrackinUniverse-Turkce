@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/avianDescription",
-      "value": "İlginç bir yere giden yolu gösteren bir harita."
+      "value": "İlginç bir yere nasıl gidileceğini gösteren bir harita."
     }
   ],
   [
@@ -44,7 +44,7 @@
     {
       "op": "replace",
       "path": "/floranDescription",
-      "value": "Floran bir yerlere gitmek için harita kullanırsss."
+      "value": "Floran yolunu bulmak için harita kullanırsss."
     }
   ],
   [
@@ -80,7 +80,7 @@
     {
       "op": "replace",
       "path": "/hylotlDescription",
-      "value": "Nereden geldiği belli olmayan haritaların gösterdiği yolu izlemek pek tavsiye edilmez."
+      "value": "Kaynağı şüpheli bir haritaya bakarak yola çıkmak pek akıllıca olmaz."
     }
   ],
   [
@@ -105,6 +105,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Tuhaf Harita"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
     }
   ]
 ]

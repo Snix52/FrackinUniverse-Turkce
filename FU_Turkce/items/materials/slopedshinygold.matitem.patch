@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Panels made out of pure gold. Perfection."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Saf altından yapılmış paneller. Kusursuz."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Shiny Golden Panels"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Parlak Altın Paneller"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

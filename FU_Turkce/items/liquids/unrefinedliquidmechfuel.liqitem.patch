@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Unrefined fuel modified from oil. If exposed to air, it reverts to oil."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Petrolden elde edilen rafine edilmemiş yakıt. Havayla temas edince yeniden petrole dönüşür."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Unrefined Fuel"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Ham Yakıt"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An interpretation of pure malign chaos"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Saf, uğursuz kaosun bir yorumu."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Yog-Sothoth Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Yog-Sothoth Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

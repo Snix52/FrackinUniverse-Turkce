@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Gorgeous, dahling. Gorgeous! +^green;5^reset;% Charisma."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Muhteşem, hayatım. Muhteşem! +%^green;5^reset; Karizma."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Nonpareil Shirt"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Benzersiz Gömlek"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

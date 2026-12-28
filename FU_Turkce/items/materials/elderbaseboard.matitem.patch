@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Elder Baseboard"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Elder Süpürgeliği"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Etched with a strange language. Kinda creepy, too."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Üzerine tuhaf bir dilde yazılar kazınmış. Biraz da ürkütücü."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

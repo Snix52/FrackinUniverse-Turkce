@@ -34,5 +34,30 @@
       "path": "/notOnPlanetMessage",
       "value": "Ödüllerinden tam yararlanabilmek için bu eşyayı yalnızca gezegenlerde kullanabilirsin."
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
   ]
 ]

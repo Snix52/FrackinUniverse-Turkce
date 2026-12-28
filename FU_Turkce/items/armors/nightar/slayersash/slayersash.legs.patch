@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A traditional garb for a Kingsryche."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kingsryche için geleneksel kıyafet."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Kingsryche Leggings"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kingsryche Taytı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

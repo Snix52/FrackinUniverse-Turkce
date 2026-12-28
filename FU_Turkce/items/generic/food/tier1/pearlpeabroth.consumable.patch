@@ -10,5 +10,69 @@
       "path": "/description",
       "value": "Biraz haşlanmış inci bezelyeden daha doyurucu bir yemek. ^green;Tür: Baklagil^reset;"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Pearlpea Broth"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İnci Bezelyesi Çorbası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Bezelye Yemeği"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İnci Bezelyesi Çorbası"
+    }
   ]
 ]

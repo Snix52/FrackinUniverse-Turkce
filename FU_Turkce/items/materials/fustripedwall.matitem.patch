@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Plasteel and high-grade plastic."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Plasteel ve yüksek kaliteli plastik."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Plasteel Striped Wall"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Çizgili Plasteel Duvar"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

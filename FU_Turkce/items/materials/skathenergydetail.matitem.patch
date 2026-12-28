@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Skath flooring embedded with glowing plasma tubes."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İçine ışıldayan plazma tüpleri yerleştirilmiş Skath döşemesi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Skath Energy Detail"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Skath Enerji Detayı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

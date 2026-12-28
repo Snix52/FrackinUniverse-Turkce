@@ -68,7 +68,31 @@
     {
       "op": "replace",
       "path": "/scriptConfig/dialog/crewmember/roleDescription/glitch/default/0",
-      "value": "Bildirim. İçkim geminize yakıt sağlamaya yardımcı olabilir. Çok iyidir."
+      "value": "Bildirim. İçkim öyle iyidir ki gemine yakıt bile olur."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Intoxicology"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/field",
+      "value": "Sarhoşluk Bilimi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Hobo"
+    },
+    {
+      "op": "replace",
+      "path": "/scriptConfig/crew/role/name",
+      "value": "Berduş"
     }
   ]
 ]

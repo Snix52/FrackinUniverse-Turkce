@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Isn't as protective as it looks. That would cost you extra!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Göründüğü kadar koruyucu değil. O kadar koruma ek ücrete tabi!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Snaggler Hat"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Snaggler Şapkası"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/augment/displayName",
+      "value": "Feed-Munity"
+    },
+    {
+      "op": "replace",
+      "path": "/augment/displayName",
+      "value": "Besin Bağışıklığı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "EPP Module: ^green;Immune to Diet Restrictions^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "EPP modülü: ^green;Beslenme kısıtlamalarını kaldırır^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Feed-Munity Chip"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Besin Bağışıklığı Çipi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ]
+]

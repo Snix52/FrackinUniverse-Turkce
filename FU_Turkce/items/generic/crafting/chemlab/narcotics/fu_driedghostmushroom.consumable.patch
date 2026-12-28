@@ -34,5 +34,24 @@
       "path": "/description",
       "value": "^green;Ağırlık: 1 g^reset;^red; Narkotik\n^white;Savunmayı %80 azaltır ama enerji yenilenme hızını %60 artırır.\n^blue;Delilik Kazanımı^reset; 3\n"
     }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
   ]
 ]

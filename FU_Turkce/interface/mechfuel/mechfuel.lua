@@ -318,11 +318,16 @@ function fuelCountPreview(item)
 	widget.setText("lblModuleCount", "^" .. textColor .. ";" .. string.format("%.02f", self.currentFuel + fuelWillAdd) .. "^white; / " .. self.maxFuel)
 end
 
+local trFuelType = {
+  Oil = "Yağ", ["Mech fuel"] = "Mech Yakıtı", Unrefined = "İşlenmemiş",
+  Isotope = "İzotop", Quantum = "Kuantum", Bio = "Biyoyakıt", Core = "Çekirdek"
+}
+
 function setFuelTypeText(type)
 	local fuelTypeData = self.fuelTypes[type]
 	if fuelTypeData then
 		local textColor = fuelTypeData.textColor
-		widget.setText("lblFuelType", "YAKIT: ^" .. textColor .. ";" .. (fuelTypeData.displayName or type))
+		widget.setText("lblFuelType", "YAKIT: ^" .. textColor .. ";" .. (fuelTypeData.displayName or trFuelType[type] or type))
 	else
 		widget.setText("lblFuelType", "YAKIT: ^red;BOŞ^reset;")
 	end

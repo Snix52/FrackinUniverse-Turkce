@@ -1,0 +1,78 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/slimepersonDescription",
+      "value": "Most other races would end up stuck inside, unable to leave... though, I understand that can be an issue regardless of the bed for some."
+    },
+    {
+      "op": "replace",
+      "path": "/slimepersonDescription",
+      "value": "Diğer ırkların çoğu buna yapışıp bir daha yataktan çıkamazdı... Gerçi anladığım kadarıyla bazıları için yatak ne olursa olsun kalkmak sorun."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Tar Bed"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Katran Yatağı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A simple tar bed."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Katrandan yapılmış basit bir yatak."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Yaygın"
+    }
+  ]
+]

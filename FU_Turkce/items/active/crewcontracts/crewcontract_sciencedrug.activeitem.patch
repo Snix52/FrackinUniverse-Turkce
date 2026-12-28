@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Hires a drug specialist to increase jump height and speed, and reduces your ship's fuel costs by 5%."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Zıplama yüksekliğini ve hızını artıran, geminin yakıt tüketimini %5 azaltan bir ilaç uzmanı tutar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Drug Specialist Contract"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "İlaç Uzmanı Sözleşmesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

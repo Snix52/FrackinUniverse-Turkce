@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Erchius Pillar"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Erchius Sütunu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Solid pillar made of erchius."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Erchius'tan yapılmış sağlam sütun."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/category",
+      "value": "Great At Parties"
+    },
+    {
+      "op": "replace",
+      "path": "/category",
+      "value": "Partilerin Gözdesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Channel the Old Ones thoughts into your mind."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kadimlerin düşüncelerini zihnine aktar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Blood Ritual"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kan Ayini"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

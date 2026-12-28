@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Sloped Cardboard"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Eğimli Karton"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "Cats love this tile, perhaps too much."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Kediler bu karoya bayılıyor. Belki de fazla seviyorlar."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

@@ -1,0 +1,63 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "What's inside? It's pretty heavy."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "İçinde ne var? Epey ağır."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/notOnPlanetMessage",
+      "value": "It's hard to figure out how to open the box in this lighting, perhaps you should open it on a planet to get the most out of your purchase?"
+    },
+    {
+      "op": "replace",
+      "path": "/notOnPlanetMessage",
+      "value": "Bu ışıkta kutunun nasıl açıldığını anlamak zor. Aldığının hakkını vermesi için kutuyu bir gezegende açsan nasıl olur?"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Mystery Box"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gizemli Kutu"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

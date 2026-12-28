@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "High tech ornate golden supports."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Süslü altın destekler. Yüksek teknoloji ürünü."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Vel'uuish Ornate Golden Paneling"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Vel'uuish Süslü Altın Kaplaması"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

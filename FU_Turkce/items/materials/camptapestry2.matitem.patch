@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "An embroidered trim, ideal for wall hangings or providing some style."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Duvar örtülerine veya ortama şıklık katmak için ideal işlemeli bordür."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Fabric Trim"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kumaş Bordür"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Common"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Yaygın"
+      }
+    }
+  ]
+]

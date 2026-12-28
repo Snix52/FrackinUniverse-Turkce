@@ -8,7 +8,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Kişisel ışınlayıcı; yer işaretlerine kaydedilmiş konumlara bağlanır. \n^red;Kırıldığında yok olur.^reset;"
+      "value": "Kaydettiğin konumlara bağlanan kişisel bir ışınlayıcı. \n^red;Kırıldığında yok olur.^reset;"
     }
   ],
   [
@@ -20,7 +20,7 @@
     {
       "op": "replace",
       "path": "/description",
-      "value": "Kişisel ışınlayıcı; yer işaretlerine kaydedilmiş konumlara bağlanır. \n^red;Kırıldığında yok olur.^reset;"
+      "value": "Kaydettiğin konumlara bağlanan kişisel bir ışınlayıcı. \n^red;Kırıldığında yok olur.^reset;"
     }
   ],
   [
@@ -33,6 +33,46 @@
       "op": "replace",
       "path": "/shortdescription",
       "value": "Aether Tozu Işınlayıcısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Legendary"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Efsanevi"
     }
   ]
 ]

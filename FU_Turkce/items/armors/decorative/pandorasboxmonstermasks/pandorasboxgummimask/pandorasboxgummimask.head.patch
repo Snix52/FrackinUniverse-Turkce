@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "We used a sugary substance in the material once, but customers complained it irritated their eyes.. Whoops."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Bir ara malzemeye şekerli bir madde ekledik ama müşteriler gözlerini yaktığından yakındı... Hay aksi."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Gummi Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Gummi Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

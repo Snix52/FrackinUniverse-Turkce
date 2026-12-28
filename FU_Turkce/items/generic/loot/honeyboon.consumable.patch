@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A long-lasting honey repellant.\n^pink;Honey Slow ^cyan;Immunity ^gray;(^white;5m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Uzun etkili bir bal kovucu.\n^pink;Bal Yavaşlatması ^cyan;Bağışıklığı ^gray;(^white;5 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A long-lasting honey repellant.\r\n^pink;Honey Slow ^cyan;Immunity ^gray;(^white;5m^gray;)^reset;"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Uzun etkili bir bal kovucu.\n^pink;Bal Yavaşlatması ^cyan;Bağışıklığı ^gray;(^white;5 dk^gray;)^reset;"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Honeyboon Stim"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Bal Koruma Uyarıcısı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "legendary"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Efsanevi"
+      }
+    }
+  ]
+]

@@ -1,0 +1,45 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "I know what you're thinking, and the answer is no, it isn't real. I'm a businesstop, not a lunatic."
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Ne düşündüğünü biliyorum. Hayır, gerçek değil. Ben tüccar bir Poptop'um, deli değilim."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Po Mask"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Po Maskesi"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Rare"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Nadir"
+      }
+    }
+  ]
+]

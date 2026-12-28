@@ -1,0 +1,51 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "A net for catching bugs! Faster than the wooden one, with less delay!"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "Böcek yakalamak için bir ağ! Ahşap olandan hızlıdır, daha az bekletir!"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Superior Bug Net"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Üstün Böcek Ağı"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/twoHanded",
+      "value": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı",
+        "handednessLabel": "Çift Elli"
+      }
+    }
+  ]
+]

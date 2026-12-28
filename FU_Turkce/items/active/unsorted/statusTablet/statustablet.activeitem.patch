@@ -1,0 +1,57 @@
+[
+  [
+    {
+      "op": "test",
+      "path": "/shortdescription",
+      "value": "Personal Tricorder"
+    },
+    {
+      "op": "replace",
+      "path": "/shortdescription",
+      "value": "Kişisel Tricorder"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Primary^reset;: Check Status\n^yellow;Secondary^reset;: Quest Menu\n^green;Shift + Primary^reset;: Research Tree\n^orange;Shift + Secondary^reset;: Configure MM"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;Sol tık^reset;: Durum\n^yellow;Sağ tık^reset;: Görevler\n^green;Shift + Sol tık^reset;: Araştırma\n^orange;Shift + Sağ tık^reset;: MM ayarları"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/description",
+      "value": "^cyan;Primary^reset;: Check Status\r\n^yellow;Secondary^reset;: Quest Menu\r\n^green;Shift + Primary^reset;: Research Tree\r\n^orange;Shift + Secondary^reset;: Configure MM"
+    },
+    {
+      "op": "replace",
+      "path": "/description",
+      "value": "^cyan;Sol tık^reset;: Durum\n^yellow;Sağ tık^reset;: Görevler\n^green;Shift + Sol tık^reset;: Araştırma\n^orange;Shift + Sağ tık^reset;: MM ayarları"
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "essential"
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Temel"
+      }
+    }
+  ]
+]

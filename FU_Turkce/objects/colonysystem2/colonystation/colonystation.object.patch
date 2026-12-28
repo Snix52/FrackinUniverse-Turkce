@@ -32,7 +32,7 @@
     {
       "op": "replace",
       "path": "/apexDescription",
-      "value": "Değişiklik olsun, bu kez bir şeylerin başında olmak güzel olacak."
+      "value": "Bir kez olsun yönetimin bende olması güzel olacak."
     }
   ],
   [
@@ -129,6 +129,46 @@
       "op": "replace",
       "path": "/interactData/paneLayoutOverride/windowtitle/subtitle",
       "value": " Koloni bileşenleri, çekirdekler ve tapular."
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields",
+      "value": {
+        "rarityLabel": "Sıra Dışı"
+      }
+    }
+  ],
+  [
+    {
+      "op": "test",
+      "path": "/rarity",
+      "value": "Uncommon"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields"
+    },
+    {
+      "op": "test",
+      "path": "/tooltipFields/rarityLabel",
+      "inverse": true
+    },
+    {
+      "op": "add",
+      "path": "/tooltipFields/rarityLabel",
+      "value": "Sıra Dışı"
     }
   ]
 ]
