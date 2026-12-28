@@ -4,7 +4,9 @@
 
 Frackin’ Universe Türkçe Yama, Starbound’un Frackin’ Universe (FU) modundaki görevleri, araştırma ağaçlarını, üretim tariflerini ve eşya açıklamalarını Türkçeleştirir. Görevde istenen eşyayı araştırma ve üretim menülerinde aynı Türkçe adla bulabilmen için terimleri birlikte kontrol ediyoruz.
 
-**Steam sürümü v0.127.0 Beta** · Frackin’ Universe 6.5.8 · **56.783 / 56.783** doğrulanmış metin alanı
+**GitHub sürümü v0.133.0 Beta** · Frackin’ Universe 6.5.8 · [GitHub sürüm notları](CHANGELOG.md)
+
+Görev, araştırma ve envanterdeki eşya adları v0.133’te eşleştirildi. GitHub ve Steam Atölyesi ayrı güncellenir. Steam’de hangi değişikliklerin yayımlandığını [Atölye sürüm notlarından](https://steamcommunity.com/sharedfiles/filedetails/changelog/3805257011) kontrol edebilirsin.
 
 ## Oyundan Türkçe ekran görüntüleri
 
