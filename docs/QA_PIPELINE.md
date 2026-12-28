@@ -10,6 +10,8 @@ Ana katalog `tools/ceviriler.json`, sürüm listeleri `tools/v*_translations.jso
 
 FU kopyası, kayıtlı committe temiz bir Git kökü olmalı. Değiştirilmiş, izlenmeyen veya ignore edilmiş ek dosyalar tarama sonuçlarını etkileyebileceği için reddedilir.
 
+Lua kaynaklarının `source_blob_sha` değerleri, FU deposundaki dosyaların özgün baytlarıyla karşılaştırılır. Windows'ta yeni bir kaynak kopyası oluştururken `git clone -c core.autocrlf=false --no-checkout` kullan ve ardından `tools/kaynaklar.json` içindeki commit'i seç. Mevcut bir kopyada ayarı değiştirmek daha önce dönüştürülen satır sonlarını geri getirmez. Yeni kayıt eklerken kimliği `git -C fu_source rev-parse HEAD:dosya/yolu.lua` ile al.
+
 `tools/check_sources.py`, v0.45'ten katalog sürümüne kadar bütün sürüm kontrollerini, arayüz, gemi S.A.I.L. ve Bilim Karakolu radyo kontrollerini çalıştırır. Karakol kontrolü haritadaki bütün `radioMessage` ve `radioMessages` kimliklerini çeviri kapsamıyla karşılaştırır. Eksik dosyada, çevrilmemiş tetikleyicide veya ilk hatada durur.
 
 `build_validate.py`, kaynak alanlarını ve üretilen yamaları karşılaştırır. LF/CRLF seçenekleri aynı kaynak metin için desteklenir. FU'nun yamaladığı alanlar ilgili yama değerinden kontrol edilir. FU kopyasında bulunmayan temel oyun alanları ayrı kaynak kayıtlarıyla izlenir.
